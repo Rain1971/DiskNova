@@ -672,7 +672,7 @@ fn delete(ui: &mut Ui, p: &Palette, d: &Disk, number: u32, name: &str) -> Outcom
 }
 
 fn first_aid(ui: &mut Ui, p: &Palette, d: &Disk, number: Option<u32>, name: &str, mounted: bool) -> Outcome {
-    head(ui, p, Icon::FirstAid, p.ok, &tr!("Primeros auxilios para «{name}»", name = name), t("Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."));
+    head(ui, p, Icon::FirstAid, p.ok, &tr!("Comprobar y reparar «{name}»", name = name), t("Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."));
     // Cada botón se habilita solo si el motor admite esa operación; si no, se dice por qué.
     let check = ops::validate(d, &Op::Check { number, repair: false }).err();
     let repair = ops::validate(d, &Op::Check { number, repair: true }).err();
@@ -748,7 +748,7 @@ fn shortcuts(ui: &mut Ui, p: &Palette) -> Outcome {
         ("F2", tkey("Cambiar nombre")),
         (tkey("Supr"), tkey("Eliminar la partición (en Archivos, lo seleccionado)")),
         ("Ctrl+M", tkey("Montar o desmontar")),
-        ("Ctrl+K", tkey("Primeros auxilios")),
+        ("Ctrl+K", tkey("Comprobar y reparar")),
         ("Ctrl+1 · 2 · 3 · 4", tkey("Resumen, Uso del espacio, Sectores y Archivos")),
         (tkey("Arriba · Abajo"), tkey("Recorrer discos y particiones (en Archivos, la lista)")),
         ("Tab", tkey("En Archivos, pasar al otro panel")),

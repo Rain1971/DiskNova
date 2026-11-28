@@ -50,7 +50,7 @@ Está escrita en Rust. La ventana es translúcida: en compositores que desenfoca
 | **Cambiar nombre** | Etiqueta del volumen |
 | **Eliminar** | Borra la partición y deja su espacio libre |
 | **Montar / Desmontar / Expulsar / Desconectar imagen** | Sin contraseña para discos externos |
-| **Primeros auxilios** | Comprueba el sistema de archivos y, si hace falta, lo repara |
+| **Comprobar y reparar** | Comprueba el sistema de archivos y, si hace falta, lo repara |
 | **Marcar como arranque / Quitar marca de arranque** | Solo en discos MBR |
 | **Guardar / restaurar la tabla** | Copia de seguridad de la tabla de particiones en un archivo |
 
@@ -338,7 +338,7 @@ Las pestañas **Resumen**, **Espacio** (uso del espacio) y **Sectores** cambian 
 |------|-----------|
 | **Archivo** | Abrir imagen de disco · Actualizar · Salir |
 | **Disco** | Borrar disco · Crear imagen del disco (o de la partición seleccionada) · Restaurar imagen en el disco · Clonar en otro disco · Guardar tabla de particiones · Restaurar tabla de particiones · Expulsar (o Desconectar imagen) |
-| **Partición** | Nueva partición · Formatear · Redimensionar · Cambiar nombre · Eliminar · Montar (o Desmontar) · Abrir carpeta · Primeros auxilios · Marcar como arranque (o Quitar marca de arranque; solo en discos MBR) |
+| **Partición** | Nueva partición · Formatear · Redimensionar · Cambiar nombre · Eliminar · Montar (o Desmontar) · Abrir carpeta · Comprobar y reparar · Marcar como arranque (o Quitar marca de arranque; solo en discos MBR) |
 | **Herramientas** | Estado de salud (SMART) · Prueba de velocidad · Explorar la superficie · Recuperar archivos borrados |
 | **Ver** | Resumen · Uso del espacio · Sectores · Archivos · Tema claro (o Tema oscuro) · Color de acento · Idioma |
 | **Ayuda** | Atajos de teclado · Acerca de DiskNova |
@@ -363,7 +363,7 @@ En la pestaña **Archivos**, el botón derecho sobre la lista ofrece: Copiar · 
 | `F2` | Cambiar nombre |
 | `Supr` | Eliminar la partición |
 | `Ctrl+M` | Montar o desmontar |
-| `Ctrl+K` | Primeros auxilios |
+| `Ctrl+K` | Comprobar y reparar |
 | `Ctrl+1` · `2` · `3` · `4` | Resumen, Uso del espacio, Sectores y Archivos |
 | `↑` · `↓` | Recorrer discos y particiones |
 | `Re Pág` · `Av Pág` | Sector anterior o siguiente |

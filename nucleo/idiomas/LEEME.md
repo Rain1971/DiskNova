@@ -120,7 +120,7 @@ Los meses abreviados («ene», «feb»…) y el orden de la fecha
 usan fecha numérica.
 
 **Anchos.** Los nombres de las pestañas de vista y de los botones de la barra de
-herramientas («Nueva partición», «Borrar disco», «Primeros auxilios»…) tienen que ser
+herramientas («Nueva partición», «Borrar disco», «Comprobar»…) tienen que ser
 cortos: con la ventana inicial (1180 px) deben caber todos sin que ninguno pase al botón
 «Más». Lo comprueba `default_width_shows_every_tool_in_every_language` (en `src/app.rs`)
 con las traducciones de cada catálogo; si falla, se acorta la traducción del botón (en

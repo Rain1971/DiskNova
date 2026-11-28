@@ -882,7 +882,7 @@ impl App {
         }
         self.item(ui, acts, Icon::Folder, t("Abrir carpeta"), "", Act::OpenFolder);
         w::menu_separator(ui, &p);
-        self.item(ui, acts, Icon::FirstAid, t("Primeros auxilios…"), "Ctrl+K", Act::FirstAid);
+        self.item(ui, acts, Icon::FirstAid, t("Comprobar y reparar…"), "Ctrl+K", Act::FirstAid);
         if self.disk().is_some_and(|d| d.table == Table::Mbr) {
             self.item(ui, acts, Icon::Flag, if boot { t("Quitar marca de arranque") } else { t("Marcar como arranque") }, "", Act::ToggleBoot);
         }
@@ -1164,7 +1164,7 @@ impl App {
             let name = if image { t("Desconectar imagen") } else { t("Expulsar") };
             tools.push((Icon::Eject, name, name, "Ctrl+E", Act::Eject));
         }
-        tools.push((Icon::FirstAid, t("Primeros auxilios"), t("Primeros auxilios…"), "Ctrl+K", Act::FirstAid));
+        tools.push((Icon::FirstAid, t("Comprobar"), t("Comprobar y reparar…"), "Ctrl+K", Act::FirstAid));
         tools.push((Icon::Save, t("Crear imagen"), self.image_menu_name(), "Ctrl+I", Act::CreateImage));
 
         let views = VIEWS.map(|(icon, name)| (icon, t(name)));
@@ -1628,7 +1628,7 @@ mod tests {
     fn default_width_shows_views_and_every_tool() {
         let mut b = Bench::new(1180.0, 760.0);
         let row = 1180.0 - b.app.settings.sidebar_width - 22.0 - 14.0;
-        for tools in [["Nueva partición", "Formatear", "Redimensionar", "Eliminar", "Desmontar", "Primeros auxilios", "Crear imagen"], ["Nueva partición", "Borrar disco", "Redimensionar", "Eliminar", "Montar", "Primeros auxilios", "Crear imagen"]] {
+        for tools in [["Nueva partición", "Formatear", "Redimensionar", "Eliminar", "Desmontar", "Comprobar", "Crear imagen"], ["Nueva partición", "Borrar disco", "Redimensionar", "Eliminar", "Montar", "Comprobar", "Crear imagen"]] {
             let (views, compact, widths, more) = b.measure(|ui, p| (w::segmented_width(ui, p, &VIEWS, false), w::segmented_width(ui, p, &VIEWS, true), tools.map(|n| w::tool_button_width(ui, p, n)), w::tool_button_width(ui, p, MORE)));
             assert_eq!(toolbar_fit(row, views, compact, &widths, more), ToolbarFit { compact_views: false, shown: 7 }, "{tools:?}");
         }
@@ -1649,7 +1649,7 @@ mod tests {
             let views = VIEWS.map(|(icon, name)| (icon, translate(lang, name)));
             for second in ["Formatear", "Borrar disco"] {
                 for fifth in ["Montar", "Desmontar", "Expulsar"] {
-                    let tools = ["Nueva partición", second, "Redimensionar", "Eliminar", fifth, "Primeros auxilios", "Crear imagen"].map(|name| translate(lang, name));
+                    let tools = ["Nueva partición", second, "Redimensionar", "Eliminar", fifth, "Comprobar", "Crear imagen"].map(|name| translate(lang, name));
                     let (full, compact, widths, more) = b.measure(|ui, p| (w::segmented_width(ui, p, &views, false), w::segmented_width(ui, p, &views, true), tools.map(|n| w::tool_button_width(ui, p, n)), w::tool_button_width(ui, p, translate(lang, MORE))));
                     let fit = toolbar_fit(row, full, compact, &widths, more);
                     if fit != (ToolbarFit { compact_views: false, shown: 7 }) {

@@ -323,8 +323,8 @@ msgstr "Ouvrir le dossier"
 
 #: src/app.rs:885
 #: src/app.rs:1167
-msgid "Primeros auxilios…"
-msgstr "Premiers secours…"
+msgid "Comprobar y reparar…"
+msgstr "Vérifier et réparer…"
 
 #: src/app.rs:887
 msgid "Quitar marca de arranque"
@@ -490,9 +490,9 @@ msgid "Eliminar"
 msgstr "Supprimer"
 
 #: src/app.rs:1167
-#: src/sheets.rs:751
-msgid "Primeros auxilios"
-msgstr "Premiers secours"
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "Vérifier"
 
 #: src/app.rs:1168
 #: src/image_sheet.rs:320
@@ -1591,8 +1591,8 @@ msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador d
 msgstr "Le nom est l’étiquette sous laquelle le volume apparaît dans le gestionnaire de fichiers."
 
 #: src/sheets.rs:675
-msgid "Primeros auxilios para «{name}»"
-msgstr "Premiers secours pour « {name} »"
+msgid "Comprobar y reparar «{name}»"
+msgstr "Vérifier et réparer pour « {name} »"
 
 #: src/sheets.rs:675
 msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
@@ -1601,10 +1601,6 @@ msgstr "Vérifie si le système de fichiers comporte des erreurs. La vérificati
 #: src/sheets.rs:682
 msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
 msgstr "Pour réparer, il faut démonter le volume ; ce sera fait automatiquement."
-
-#: src/sheets.rs:688
-msgid "Comprobar"
-msgstr "Vérifier"
 
 #: src/sheets.rs:691
 msgid "Reparar"
@@ -1649,6 +1645,10 @@ msgstr "Supprimer la partition (dans Fichiers, la sélection)"
 #: src/sheets.rs:750
 msgid "Montar o desmontar"
 msgstr "Monter ou démonter"
+
+#: src/sheets.rs:751
+msgid "Comprobar y reparar"
+msgstr "Vérifier et réparer"
 
 #: src/sheets.rs:752
 msgid "Resumen, Uso del espacio, Sectores y Archivos"
@@ -4565,378 +4565,378 @@ msgstr "PHOTOS"
 msgid "Memoria USB de demostración"
 msgstr "Clé USB (démo)"
 
-#: nucleo/src/sys.rs:836
+#: nucleo/src/sys.rs:835
 msgid "Falta el programa «{program}». Instala el paquete {package}."
 msgstr "Le programme « {program} » est absent. Installez le paquet {package}."
 
-#: nucleo/src/sys.rs:837
+#: nucleo/src/sys.rs:836
 msgid "Falta el programa «{program}»."
 msgstr "Le programme « {program} » est absent."
 
-#: nucleo/src/sys.rs:962
+#: nucleo/src/sys.rs:961
 msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
 msgstr "Le service de disques du système (programme « udisksctl ») est absent. Installez le paquet udisks2."
 
-#: nucleo/src/sys.rs:970
+#: nucleo/src/sys.rs:969
 msgid "«{device}» no es un dispositivo válido."
 msgstr "« {device} » n’est pas un périphérique valide."
 
-#: nucleo/src/sys.rs:973
+#: nucleo/src/sys.rs:972
 msgid "{device} ya no está conectado."
 msgstr "{device} n’est plus connecté."
 
-#: nucleo/src/sys.rs:1197
+#: nucleo/src/sys.rs:1196
 msgid "No se ha podido montar {device}: se ha cancelado la autorización."
 msgstr "Impossible de monter {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1198
+#: nucleo/src/sys.rs:1197
 msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
 msgstr "Impossible de démonter {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1199
+#: nucleo/src/sys.rs:1198
 msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
 msgstr "Impossible de fermer le volume chiffré de {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1200
+#: nucleo/src/sys.rs:1199
 msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
 msgstr "Impossible d’éjecter {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1201
+#: nucleo/src/sys.rs:1200
 msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
 msgstr "Impossible de connecter l’image {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1202
+#: nucleo/src/sys.rs:1201
 msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
 msgstr "Impossible de déconnecter l’image {device} : l’autorisation a été annulée."
 
-#: nucleo/src/sys.rs:1205
+#: nucleo/src/sys.rs:1204
 msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission de monter {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1206
+#: nucleo/src/sys.rs:1205
 msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission de démonter {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1207
+#: nucleo/src/sys.rs:1206
 msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission de fermer le volume chiffré de {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1208
+#: nucleo/src/sys.rs:1207
 msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission d’éjecter {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1209
+#: nucleo/src/sys.rs:1208
 msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission de connecter l’image {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1210
+#: nucleo/src/sys.rs:1209
 msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "Vous n’avez pas la permission de déconnecter l’image {device}. Saisissez le mot de passe administrateur lorsqu’il est demandé ou adressez-vous à la personne qui administre l’ordinateur."
 
-#: nucleo/src/sys.rs:1213
+#: nucleo/src/sys.rs:1212
 msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible de monter {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1214
+#: nucleo/src/sys.rs:1213
 msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible de démonter {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1215
+#: nucleo/src/sys.rs:1214
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible de fermer le volume chiffré de {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1216
+#: nucleo/src/sys.rs:1215
 msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible d’éjecter {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1217
+#: nucleo/src/sys.rs:1216
 msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible de connecter l’image {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1218
+#: nucleo/src/sys.rs:1217
 msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Impossible de déconnecter l’image {device} : le système ne l’autorise pas (permission refusée)."
 
-#: nucleo/src/sys.rs:1220
+#: nucleo/src/sys.rs:1219
 msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
 msgstr "{device} est en cours d’utilisation. Fermez les programmes et les fenêtres qui ont ouvert des fichiers qui s’y trouvent, puis réessayez."
 
-#: nucleo/src/sys.rs:1221
+#: nucleo/src/sys.rs:1220
 msgid "{device} ya está montado."
 msgstr "{device} est déjà monté."
 
-#: nucleo/src/sys.rs:1222
+#: nucleo/src/sys.rs:1221
 msgid "{device} no está montado."
 msgstr "{device} n’est pas monté."
 
-#: nucleo/src/sys.rs:1223
+#: nucleo/src/sys.rs:1222
 msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
 msgstr "{device} n’est plus connecté ou ne contient aucun média. Actualisez la liste des disques."
 
-#: nucleo/src/sys.rs:1224
+#: nucleo/src/sys.rs:1223
 msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
 msgstr "{device} ne contient aucun système de fichiers pouvant être monté. S’il est chiffré, déverrouillez-le d’abord ; s’il est vide, formatez-le."
 
-#: nucleo/src/sys.rs:1226
+#: nucleo/src/sys.rs:1225
 msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
 msgstr "Le système ne sait pas lire le format de {device}. Sa prise en charge n’est peut-être pas installée (par exemple, les paquets ntfs-3g ou exfatprogs)."
 
-#: nucleo/src/sys.rs:1229
+#: nucleo/src/sys.rs:1228
 msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible de monter {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1230
+#: nucleo/src/sys.rs:1229
 msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible de démonter {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1231
+#: nucleo/src/sys.rs:1230
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible de fermer le volume chiffré de {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1232
+#: nucleo/src/sys.rs:1231
 msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible d’éjecter {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1233
+#: nucleo/src/sys.rs:1232
 msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible de connecter l’image {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1234
+#: nucleo/src/sys.rs:1233
 msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Impossible de déconnecter l’image {device} : le système de fichiers semble endommagé. Essayez de le vérifier et de le réparer."
 
-#: nucleo/src/sys.rs:1236
+#: nucleo/src/sys.rs:1235
 msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
 msgstr "Le service de disques du système (udisks2) ne répond pas. Vérifiez qu’il est installé et en cours d’exécution."
 
-#: nucleo/src/sys.rs:1238
+#: nucleo/src/sys.rs:1237
 msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible de monter {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1239
+#: nucleo/src/sys.rs:1238
 msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible de démonter {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1240
+#: nucleo/src/sys.rs:1239
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible de fermer le volume chiffré de {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1241
+#: nucleo/src/sys.rs:1240
 msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible d’éjecter {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1242
+#: nucleo/src/sys.rs:1241
 msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible de connecter l’image {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1243
+#: nucleo/src/sys.rs:1242
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Impossible de déconnecter l’image {device} : le périphérique a mis trop de temps à répondre. Réessayez."
 
-#: nucleo/src/sys.rs:1246
+#: nucleo/src/sys.rs:1245
 msgid "No se ha podido montar {device}: el dispositivo no lo admite."
 msgstr "Impossible de monter {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1247
+#: nucleo/src/sys.rs:1246
 msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
 msgstr "Impossible de démonter {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1248
+#: nucleo/src/sys.rs:1247
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
 msgstr "Impossible de fermer le volume chiffré de {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1249
+#: nucleo/src/sys.rs:1248
 msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
 msgstr "Impossible d’éjecter {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1250
+#: nucleo/src/sys.rs:1249
 msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
 msgstr "Impossible de connecter l’image {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1251
+#: nucleo/src/sys.rs:1250
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
 msgstr "Impossible de déconnecter l’image {device} : le périphérique ne le permet pas."
 
-#: nucleo/src/sys.rs:1257
+#: nucleo/src/sys.rs:1256
 msgid "No se ha podido montar {device}."
 msgstr "Impossible de monter {device}."
 
-#: nucleo/src/sys.rs:1258
+#: nucleo/src/sys.rs:1257
 msgid "No se ha podido desmontar {device}."
 msgstr "Impossible de démonter {device}."
 
-#: nucleo/src/sys.rs:1259
+#: nucleo/src/sys.rs:1258
 msgid "No se ha podido cerrar el volumen cifrado de {device}."
 msgstr "Impossible de fermer le volume chiffré de {device}."
 
-#: nucleo/src/sys.rs:1260
+#: nucleo/src/sys.rs:1259
 msgid "No se ha podido expulsar {device}."
 msgstr "Impossible d’éjecter {device}."
 
-#: nucleo/src/sys.rs:1261
+#: nucleo/src/sys.rs:1260
 msgid "No se ha podido conectar la imagen {device}."
 msgstr "Impossible de connecter l’image {device}."
 
-#: nucleo/src/sys.rs:1262
+#: nucleo/src/sys.rs:1261
 msgid "No se ha podido desconectar la imagen {device}."
 msgstr "Impossible de déconnecter l’image {device}."
 
-#: nucleo/src/sys.rs:1266
+#: nucleo/src/sys.rs:1265
 msgid "No se ha podido montar {device}: {detail}"
 msgstr "Impossible de monter {device} : {detail}"
 
-#: nucleo/src/sys.rs:1267
+#: nucleo/src/sys.rs:1266
 msgid "No se ha podido desmontar {device}: {detail}"
 msgstr "Impossible de démonter {device} : {detail}"
 
-#: nucleo/src/sys.rs:1268
+#: nucleo/src/sys.rs:1267
 msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
 msgstr "Impossible de fermer le volume chiffré de {device} : {detail}"
 
-#: nucleo/src/sys.rs:1269
+#: nucleo/src/sys.rs:1268
 msgid "No se ha podido expulsar {device}: {detail}"
 msgstr "Impossible d’éjecter {device} : {detail}"
 
-#: nucleo/src/sys.rs:1270
+#: nucleo/src/sys.rs:1269
 msgid "No se ha podido conectar la imagen {device}: {detail}"
 msgstr "Impossible de connecter l’image {device} : {detail}"
 
-#: nucleo/src/sys.rs:1271
+#: nucleo/src/sys.rs:1270
 msgid "No se ha podido desconectar la imagen {device}: {detail}"
 msgstr "Impossible de déconnecter l’image {device} : {detail}"
 
-#: nucleo/src/sys.rs:1319
+#: nucleo/src/sys.rs:1318
 msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
 msgstr "{device} est un espace d’échange : il ne contient pas de fichiers et ne peut pas être monté."
 
-#: nucleo/src/sys.rs:1326
+#: nucleo/src/sys.rs:1325
 msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
 msgstr "{device} a été monté, mais son dossier de montage n’a pas pu être déterminé. Actualisez la liste des disques."
 
-#: nucleo/src/sys.rs:1355
+#: nucleo/src/sys.rs:1354
 msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
 msgstr "Monté en lecture seule : le volume n’accepte pas l’écriture pour le moment (il n’a pas été fermé correctement la dernière fois ou l’adaptateur refuse les écritures). Vous pouvez consulter et copier son contenu."
 
-#: nucleo/src/sys.rs:1367
+#: nucleo/src/sys.rs:1366
 msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
 msgstr "{device} sert actuellement d’espace d’échange et ne peut pas être démonté ici."
 
-#: nucleo/src/sys.rs:1369
+#: nucleo/src/sys.rs:1368
 msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
 msgstr "{device} est monté sur « {mountpoint} » et le système en a besoin pour fonctionner : il ne peut pas être démonté."
 
-#: nucleo/src/sys.rs:1385
+#: nucleo/src/sys.rs:1384
 msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
 msgstr "{device} n’est pas monté en tant que tel, mais il a des volumes montés ({list}). Démontez-les un par un."
 
-#: nucleo/src/sys.rs:1419
+#: nucleo/src/sys.rs:1418
 msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
 msgstr "{device} est encore monté dans plusieurs dossiers. Fermez-les et réessayez."
 
-#: nucleo/src/sys.rs:1452
+#: nucleo/src/sys.rs:1451
 msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
 msgstr "Impossible d’éjecter {disk} : il contient un espace d’échange en cours d’utilisation."
 
-#: nucleo/src/sys.rs:1453
+#: nucleo/src/sys.rs:1452
 msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
 msgstr "Impossible de déconnecter {disk} : il contient un espace d’échange en cours d’utilisation."
 
-#: nucleo/src/sys.rs:1455
+#: nucleo/src/sys.rs:1454
 msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "Impossible d’éjecter {disk} : il contient « {mountpoint} », dont le système a besoin pour fonctionner."
 
-#: nucleo/src/sys.rs:1458
+#: nucleo/src/sys.rs:1457
 msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "Impossible de déconnecter {disk} : il contient « {mountpoint} », dont le système a besoin pour fonctionner."
 
-#: nucleo/src/sys.rs:1506
+#: nucleo/src/sys.rs:1505
 msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
 msgstr "{disk} est une image disque : déconnectez-la au lieu de l’éjecter."
 
-#: nucleo/src/sys.rs:1510
+#: nucleo/src/sys.rs:1509
 msgid "{disk} es una partición. Para expulsar, indica el disco entero."
 msgstr "{disk} est une partition. Pour éjecter, indiquez le disque entier."
 
-#: nucleo/src/sys.rs:1517
+#: nucleo/src/sys.rs:1516
 msgid "{disk} es un disco interno y no se puede expulsar."
 msgstr "{disk} est un disque interne et ne peut pas être éjecté."
 
-#: nucleo/src/sys.rs:1560
+#: nucleo/src/sys.rs:1559
 msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "L’image est déjà connectée en lecture seule en tant que {device}. Déconnectez-la et reconnectez-la."
 
-#: nucleo/src/sys.rs:1562
+#: nucleo/src/sys.rs:1561
 msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "L’image est déjà connectée en lecture et écriture en tant que {device}. Déconnectez-la et reconnectez-la."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1589
 msgid "No tienes permiso para leer «{file}»."
 msgstr "Vous n’avez pas la permission de lire « {file} »."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1591
-#: nucleo/src/sys.rs:1593
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1592
 msgid "No se puede abrir «{file}»: {error}"
 msgstr "Impossible d’ouvrir « {file} » : {error}"
 
-#: nucleo/src/sys.rs:1575
+#: nucleo/src/sys.rs:1574
 msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
 msgstr "Vous n’avez pas la permission d’écrire dans « {file} ». Connectez l’image en lecture seule."
 
-#: nucleo/src/sys.rs:1577
+#: nucleo/src/sys.rs:1576
 msgid "No se puede abrir «{file}» para escribir en él: {error}"
 msgstr "Impossible d’ouvrir « {file} » en écriture : {error}"
 
-#: nucleo/src/sys.rs:1589
+#: nucleo/src/sys.rs:1588
 msgid "No existe el archivo «{file}»."
 msgstr "Le fichier « {file} » n’existe pas."
 
-#: nucleo/src/sys.rs:1595
+#: nucleo/src/sys.rs:1594
 msgid "«{file}» es una carpeta, no una imagen de disco."
 msgstr "« {file} » est un dossier, pas une image disque."
 
-#: nucleo/src/sys.rs:1598
+#: nucleo/src/sys.rs:1597
 msgid "«{file}» no es un archivo de imagen de disco."
 msgstr "« {file} » n’est pas un fichier d’image disque."
 
-#: nucleo/src/sys.rs:1601
+#: nucleo/src/sys.rs:1600
 msgid "El archivo «{file}» está vacío: no es una imagen de disco."
 msgstr "Le fichier « {file} » est vide : ce n’est pas une image disque."
 
-#: nucleo/src/sys.rs:1613
+#: nucleo/src/sys.rs:1612
 msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
 msgstr "Le nom de « {file} » contient des caractères qui ne peuvent pas être utilisés. Renommez le fichier et réessayez."
 
-#: nucleo/src/sys.rs:1623
+#: nucleo/src/sys.rs:1622
 msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
 msgstr "L’image a été connectée, mais le périphérique correspondant n’a pas pu être déterminé. Actualisez la liste des disques."
 
-#: nucleo/src/sys.rs:1635
+#: nucleo/src/sys.rs:1634
 msgid "{device} no es una imagen de disco conectada."
 msgstr "{device} n’est pas une image disque connectée."
 
-#: nucleo/src/sys.rs:1653
+#: nucleo/src/sys.rs:1652
 msgid "La carpeta «{path}» no existe o ya no está montada."
 msgstr "Le dossier « {path} » n’existe pas ou n’est plus monté."
 
-#: nucleo/src/sys.rs:1655
+#: nucleo/src/sys.rs:1654
 msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
 msgstr "Impossible d’ouvrir le dossier : le programme « xdg-open » est absent. Installez le paquet xdg-utils."
 
-#: nucleo/src/sys.rs:1663
+#: nucleo/src/sys.rs:1662
 msgid "No se ha podido abrir la carpeta «{path}»: {error}"
 msgstr "Impossible d’ouvrir le dossier « {path} » : {error}"
 
-#: nucleo/src/sys.rs:1672
+#: nucleo/src/sys.rs:1671
 msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
 msgstr "Aucun gestionnaire de fichiers n’est installé pour ouvrir « {path} »."
 
-#: nucleo/src/sys.rs:1673
+#: nucleo/src/sys.rs:1672
 msgid "La carpeta «{path}» ya no existe."
 msgstr "Le dossier « {path} » n’existe plus."
 
-#: nucleo/src/sys.rs:1674
+#: nucleo/src/sys.rs:1673
 msgid "No se ha podido abrir la carpeta «{path}»."
 msgstr "Impossible d’ouvrir le dossier « {path} »."
 

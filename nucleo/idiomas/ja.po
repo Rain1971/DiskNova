@@ -323,8 +323,8 @@ msgstr "フォルダーを開く"
 
 #: src/app.rs:885
 #: src/app.rs:1167
-msgid "Primeros auxilios…"
-msgstr "First Aid…"
+msgid "Comprobar y reparar…"
+msgstr "検査と修復…"
 
 #: src/app.rs:887
 msgid "Quitar marca de arranque"
@@ -490,9 +490,9 @@ msgid "Eliminar"
 msgstr "削除"
 
 #: src/app.rs:1167
-#: src/sheets.rs:751
-msgid "Primeros auxilios"
-msgstr "First Aid"
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "検査"
 
 #: src/app.rs:1168
 #: src/image_sheet.rs:320
@@ -1591,8 +1591,8 @@ msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador d
 msgstr "名前は、ファイルマネージャーでボリュームに表示されるラベルです。"
 
 #: src/sheets.rs:675
-msgid "Primeros auxilios para «{name}»"
-msgstr "「{name}」の First Aid"
+msgid "Comprobar y reparar «{name}»"
+msgstr "「{name}」の検査と修復"
 
 #: src/sheets.rs:675
 msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
@@ -1601,10 +1601,6 @@ msgstr "ファイルシステムにエラーがないか検査します。検査
 #: src/sheets.rs:682
 msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
 msgstr "修復するにはボリュームのマウント解除が必要です。自動的に行われます。"
-
-#: src/sheets.rs:688
-msgid "Comprobar"
-msgstr "検査"
 
 #: src/sheets.rs:691
 msgid "Reparar"
@@ -1649,6 +1645,10 @@ msgstr "パーティションを削除（「ファイル」では選択したも
 #: src/sheets.rs:750
 msgid "Montar o desmontar"
 msgstr "マウントまたはマウント解除"
+
+#: src/sheets.rs:751
+msgid "Comprobar y reparar"
+msgstr "検査と修復"
 
 #: src/sheets.rs:752
 msgid "Resumen, Uso del espacio, Sectores y Archivos"
@@ -4565,378 +4565,378 @@ msgstr "PHOTOS"
 msgid "Memoria USB de demostración"
 msgstr "USB メモリ（デモ）"
 
-#: nucleo/src/sys.rs:836
+#: nucleo/src/sys.rs:835
 msgid "Falta el programa «{program}». Instala el paquete {package}."
 msgstr "「{program}」プログラムがありません。{package} パッケージをインストールしてください。"
 
-#: nucleo/src/sys.rs:837
+#: nucleo/src/sys.rs:836
 msgid "Falta el programa «{program}»."
 msgstr "「{program}」プログラムがありません。"
 
-#: nucleo/src/sys.rs:962
+#: nucleo/src/sys.rs:961
 msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
 msgstr "システムのディスクサービス（「udisksctl」プログラム）がありません。udisks2 パッケージをインストールしてください。"
 
-#: nucleo/src/sys.rs:970
+#: nucleo/src/sys.rs:969
 msgid "«{device}» no es un dispositivo válido."
 msgstr "「{device}」は有効なデバイスではありません。"
 
-#: nucleo/src/sys.rs:973
+#: nucleo/src/sys.rs:972
 msgid "{device} ya no está conectado."
 msgstr "{device} はもう接続されていません。"
 
-#: nucleo/src/sys.rs:1197
+#: nucleo/src/sys.rs:1196
 msgid "No se ha podido montar {device}: se ha cancelado la autorización."
 msgstr "{device} をマウントできませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1198
+#: nucleo/src/sys.rs:1197
 msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
 msgstr "{device} をマウント解除できませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1199
+#: nucleo/src/sys.rs:1198
 msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1200
+#: nucleo/src/sys.rs:1199
 msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
 msgstr "{device} を取り出せませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1201
+#: nucleo/src/sys.rs:1200
 msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
 msgstr "イメージ {device} を接続できませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1202
+#: nucleo/src/sys.rs:1201
 msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
 msgstr "イメージ {device} を取り外せませんでした：認証がキャンセルされました。"
 
-#: nucleo/src/sys.rs:1205
+#: nucleo/src/sys.rs:1204
 msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} をマウントする権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1206
+#: nucleo/src/sys.rs:1205
 msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} をマウント解除する権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1207
+#: nucleo/src/sys.rs:1206
 msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} の暗号化ボリュームを閉じる権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1208
+#: nucleo/src/sys.rs:1207
 msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} を取り出す権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1209
+#: nucleo/src/sys.rs:1208
 msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "イメージ {device} を接続する権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1210
+#: nucleo/src/sys.rs:1209
 msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "イメージ {device} を取り外す権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
 
-#: nucleo/src/sys.rs:1213
+#: nucleo/src/sys.rs:1212
 msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} をマウントできませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1214
+#: nucleo/src/sys.rs:1213
 msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} をマウント解除できませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1215
+#: nucleo/src/sys.rs:1214
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1216
+#: nucleo/src/sys.rs:1215
 msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} を取り出せませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1217
+#: nucleo/src/sys.rs:1216
 msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "イメージ {device} を接続できませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1218
+#: nucleo/src/sys.rs:1217
 msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "イメージ {device} を取り外せませんでした：システムが許可していません（アクセス拒否）。"
 
-#: nucleo/src/sys.rs:1220
+#: nucleo/src/sys.rs:1219
 msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
 msgstr "{device} は使用中です。このデバイスのファイルを開いているプログラムやウィンドウを閉じて、もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1221
+#: nucleo/src/sys.rs:1220
 msgid "{device} ya está montado."
 msgstr "{device} はすでにマウントされています。"
 
-#: nucleo/src/sys.rs:1222
+#: nucleo/src/sys.rs:1221
 msgid "{device} no está montado."
 msgstr "{device} はマウントされていません。"
 
-#: nucleo/src/sys.rs:1223
+#: nucleo/src/sys.rs:1222
 msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
 msgstr "{device} はもう接続されていないか、メディアが入っていません。ディスクの一覧を再読み込みしてください。"
 
-#: nucleo/src/sys.rs:1224
+#: nucleo/src/sys.rs:1223
 msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
 msgstr "{device} には、マウントできるファイルシステムが含まれていません。暗号化されている場合は先にロックを解除し、空の場合はフォーマットしてください。"
 
-#: nucleo/src/sys.rs:1226
+#: nucleo/src/sys.rs:1225
 msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
 msgstr "システムが {device} のフォーマットを読み取れません。対応するパッケージ（ntfs-3g や exfatprogs など）がインストールされていない可能性があります。"
 
-#: nucleo/src/sys.rs:1229
+#: nucleo/src/sys.rs:1228
 msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} をマウントできませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1230
+#: nucleo/src/sys.rs:1229
 msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} をマウント解除できませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1231
+#: nucleo/src/sys.rs:1230
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1232
+#: nucleo/src/sys.rs:1231
 msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} を取り出せませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1233
+#: nucleo/src/sys.rs:1232
 msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "イメージ {device} を接続できませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1234
+#: nucleo/src/sys.rs:1233
 msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "イメージ {device} を取り外せませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
 
-#: nucleo/src/sys.rs:1236
+#: nucleo/src/sys.rs:1235
 msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
 msgstr "システムのディスクサービス（udisks2）が応答しません。インストールされ、実行されているか確認してください。"
 
-#: nucleo/src/sys.rs:1238
+#: nucleo/src/sys.rs:1237
 msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} をマウントできませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1239
+#: nucleo/src/sys.rs:1238
 msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} をマウント解除できませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1240
+#: nucleo/src/sys.rs:1239
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1241
+#: nucleo/src/sys.rs:1240
 msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} を取り出せませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1242
+#: nucleo/src/sys.rs:1241
 msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "イメージ {device} を接続できませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1243
+#: nucleo/src/sys.rs:1242
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "イメージ {device} を取り外せませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1246
+#: nucleo/src/sys.rs:1245
 msgid "No se ha podido montar {device}: el dispositivo no lo admite."
 msgstr "{device} をマウントできませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1247
+#: nucleo/src/sys.rs:1246
 msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
 msgstr "{device} をマウント解除できませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1248
+#: nucleo/src/sys.rs:1247
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1249
+#: nucleo/src/sys.rs:1248
 msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
 msgstr "{device} を取り出せませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1250
+#: nucleo/src/sys.rs:1249
 msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
 msgstr "イメージ {device} を接続できませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1251
+#: nucleo/src/sys.rs:1250
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
 msgstr "イメージ {device} を取り外せませんでした：デバイスが対応していません。"
 
-#: nucleo/src/sys.rs:1257
+#: nucleo/src/sys.rs:1256
 msgid "No se ha podido montar {device}."
 msgstr "{device} をマウントできませんでした。"
 
-#: nucleo/src/sys.rs:1258
+#: nucleo/src/sys.rs:1257
 msgid "No se ha podido desmontar {device}."
 msgstr "{device} をマウント解除できませんでした。"
 
-#: nucleo/src/sys.rs:1259
+#: nucleo/src/sys.rs:1258
 msgid "No se ha podido cerrar el volumen cifrado de {device}."
 msgstr "{device} の暗号化ボリュームを閉じられませんでした。"
 
-#: nucleo/src/sys.rs:1260
+#: nucleo/src/sys.rs:1259
 msgid "No se ha podido expulsar {device}."
 msgstr "{device} を取り出せませんでした。"
 
-#: nucleo/src/sys.rs:1261
+#: nucleo/src/sys.rs:1260
 msgid "No se ha podido conectar la imagen {device}."
 msgstr "イメージ {device} を接続できませんでした。"
 
-#: nucleo/src/sys.rs:1262
+#: nucleo/src/sys.rs:1261
 msgid "No se ha podido desconectar la imagen {device}."
 msgstr "イメージ {device} を取り外せませんでした。"
 
-#: nucleo/src/sys.rs:1266
+#: nucleo/src/sys.rs:1265
 msgid "No se ha podido montar {device}: {detail}"
 msgstr "{device} をマウントできませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1267
+#: nucleo/src/sys.rs:1266
 msgid "No se ha podido desmontar {device}: {detail}"
 msgstr "{device} をマウント解除できませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1268
+#: nucleo/src/sys.rs:1267
 msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
 msgstr "{device} の暗号化ボリュームを閉じられませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1269
+#: nucleo/src/sys.rs:1268
 msgid "No se ha podido expulsar {device}: {detail}"
 msgstr "{device} を取り出せませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1270
+#: nucleo/src/sys.rs:1269
 msgid "No se ha podido conectar la imagen {device}: {detail}"
 msgstr "イメージ {device} を接続できませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1271
+#: nucleo/src/sys.rs:1270
 msgid "No se ha podido desconectar la imagen {device}: {detail}"
 msgstr "イメージ {device} を取り外せませんでした：{detail}"
 
-#: nucleo/src/sys.rs:1319
+#: nucleo/src/sys.rs:1318
 msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
 msgstr "{device} はスワップ領域です。ファイルは含まれておらず、マウントできません。"
 
-#: nucleo/src/sys.rs:1326
+#: nucleo/src/sys.rs:1325
 msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
 msgstr "{device} をマウントしましたが、マウント先のフォルダーを特定できませんでした。ディスクの一覧を再読み込みしてください。"
 
-#: nucleo/src/sys.rs:1355
+#: nucleo/src/sys.rs:1354
 msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
 msgstr "読み取り専用でマウントしました。このボリュームは現在書き込みできません（前回正しく閉じられなかったか、アダプターが書き込みを拒否しています）。内容の表示とコピーはできます。"
 
-#: nucleo/src/sys.rs:1367
+#: nucleo/src/sys.rs:1366
 msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
 msgstr "{device} はスワップ領域として使用中のため、ここからはマウント解除できません。"
 
-#: nucleo/src/sys.rs:1369
+#: nucleo/src/sys.rs:1368
 msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
 msgstr "{device} は「{mountpoint}」にマウントされており、システムの動作に必要なため、マウント解除できません。"
 
-#: nucleo/src/sys.rs:1385
+#: nucleo/src/sys.rs:1384
 msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
 msgstr "{device} 自体はマウントされていませんが、マウントされているボリュームがあります（{list}）。1 つずつマウント解除してください。"
 
-#: nucleo/src/sys.rs:1419
+#: nucleo/src/sys.rs:1418
 msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
 msgstr "{device} はまだ複数のフォルダーにマウントされています。それらを閉じて、もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1452
+#: nucleo/src/sys.rs:1451
 msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
 msgstr "{disk} を取り出せません：使用中のスワップ領域が含まれています。"
 
-#: nucleo/src/sys.rs:1453
+#: nucleo/src/sys.rs:1452
 msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
 msgstr "{disk} を取り外せません：使用中のスワップ領域が含まれています。"
 
-#: nucleo/src/sys.rs:1455
+#: nucleo/src/sys.rs:1454
 msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "{disk} を取り出せません：システムの動作に必要な「{mountpoint}」が含まれています。"
 
-#: nucleo/src/sys.rs:1458
+#: nucleo/src/sys.rs:1457
 msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "{disk} を取り外せません：システムの動作に必要な「{mountpoint}」が含まれています。"
 
-#: nucleo/src/sys.rs:1506
+#: nucleo/src/sys.rs:1505
 msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
 msgstr "{disk} はディスクイメージです。取り出しではなく、取り外しを行ってください。"
 
-#: nucleo/src/sys.rs:1510
+#: nucleo/src/sys.rs:1509
 msgid "{disk} es una partición. Para expulsar, indica el disco entero."
 msgstr "{disk} はパーティションです。取り出すには、ディスク全体を指定してください。"
 
-#: nucleo/src/sys.rs:1517
+#: nucleo/src/sys.rs:1516
 msgid "{disk} es un disco interno y no se puede expulsar."
 msgstr "{disk} は内蔵ディスクのため、取り出せません。"
 
-#: nucleo/src/sys.rs:1560
+#: nucleo/src/sys.rs:1559
 msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "このイメージは、すでに {device} として読み取り専用モードで接続されています。取り外してから接続し直してください。"
 
-#: nucleo/src/sys.rs:1562
+#: nucleo/src/sys.rs:1561
 msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "このイメージは、すでに {device} として読み書きモードで接続されています。取り外してから接続し直してください。"
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1589
 msgid "No tienes permiso para leer «{file}»."
 msgstr "「{file}」を読み取る権限がありません。"
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1591
-#: nucleo/src/sys.rs:1593
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1592
 msgid "No se puede abrir «{file}»: {error}"
 msgstr "「{file}」を開けません：{error}"
 
-#: nucleo/src/sys.rs:1575
+#: nucleo/src/sys.rs:1574
 msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
 msgstr "「{file}」への書き込み権限がありません。読み取り専用モードで接続してください。"
 
-#: nucleo/src/sys.rs:1577
+#: nucleo/src/sys.rs:1576
 msgid "No se puede abrir «{file}» para escribir en él: {error}"
 msgstr "「{file}」を書き込み用に開けません：{error}"
 
-#: nucleo/src/sys.rs:1589
+#: nucleo/src/sys.rs:1588
 msgid "No existe el archivo «{file}»."
 msgstr "ファイル「{file}」は存在しません。"
 
-#: nucleo/src/sys.rs:1595
+#: nucleo/src/sys.rs:1594
 msgid "«{file}» es una carpeta, no una imagen de disco."
 msgstr "「{file}」はフォルダーで、ディスクイメージではありません。"
 
-#: nucleo/src/sys.rs:1598
+#: nucleo/src/sys.rs:1597
 msgid "«{file}» no es un archivo de imagen de disco."
 msgstr "「{file}」はディスクイメージファイルではありません。"
 
-#: nucleo/src/sys.rs:1601
+#: nucleo/src/sys.rs:1600
 msgid "El archivo «{file}» está vacío: no es una imagen de disco."
 msgstr "ファイル「{file}」は空で、ディスクイメージではありません。"
 
-#: nucleo/src/sys.rs:1613
+#: nucleo/src/sys.rs:1612
 msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
 msgstr "「{file}」の名前に使用できない文字が含まれています。名前を変更して、もう一度お試しください。"
 
-#: nucleo/src/sys.rs:1623
+#: nucleo/src/sys.rs:1622
 msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
 msgstr "イメージは接続されましたが、どのデバイスかを特定できませんでした。ディスクの一覧を再読み込みしてください。"
 
-#: nucleo/src/sys.rs:1635
+#: nucleo/src/sys.rs:1634
 msgid "{device} no es una imagen de disco conectada."
 msgstr "{device} は接続されたディスクイメージではありません。"
 
-#: nucleo/src/sys.rs:1653
+#: nucleo/src/sys.rs:1652
 msgid "La carpeta «{path}» no existe o ya no está montada."
 msgstr "フォルダー「{path}」は存在しないか、もうマウントされていません。"
 
-#: nucleo/src/sys.rs:1655
+#: nucleo/src/sys.rs:1654
 msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
 msgstr "フォルダーを開けません：「xdg-open」プログラムがありません。xdg-utils パッケージをインストールしてください。"
 
-#: nucleo/src/sys.rs:1663
+#: nucleo/src/sys.rs:1662
 msgid "No se ha podido abrir la carpeta «{path}»: {error}"
 msgstr "フォルダー「{path}」を開けませんでした：{error}"
 
-#: nucleo/src/sys.rs:1672
+#: nucleo/src/sys.rs:1671
 msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
 msgstr "「{path}」を開くためのファイルマネージャーがインストールされていません。"
 
-#: nucleo/src/sys.rs:1673
+#: nucleo/src/sys.rs:1672
 msgid "La carpeta «{path}» ya no existe."
 msgstr "フォルダー「{path}」はもう存在しません。"
 
-#: nucleo/src/sys.rs:1674
+#: nucleo/src/sys.rs:1673
 msgid "No se ha podido abrir la carpeta «{path}»."
 msgstr "フォルダー「{path}」を開けませんでした。"
 

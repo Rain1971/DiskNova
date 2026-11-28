@@ -323,8 +323,8 @@ msgstr "Open Folder"
 
 #: src/app.rs:885
 #: src/app.rs:1167
-msgid "Primeros auxilios…"
-msgstr "First Aid…"
+msgid "Comprobar y reparar…"
+msgstr "Check and Repair…"
 
 #: src/app.rs:887
 msgid "Quitar marca de arranque"
@@ -490,9 +490,9 @@ msgid "Eliminar"
 msgstr "Delete"
 
 #: src/app.rs:1167
-#: src/sheets.rs:751
-msgid "Primeros auxilios"
-msgstr "First Aid"
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "Check"
 
 #: src/app.rs:1168
 #: src/image_sheet.rs:320
@@ -1591,8 +1591,8 @@ msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador d
 msgstr "The name is the label the volume appears under in the file manager."
 
 #: src/sheets.rs:675
-msgid "Primeros auxilios para «{name}»"
-msgstr "First Aid for “{name}”"
+msgid "Comprobar y reparar «{name}»"
+msgstr "Check and Repair “{name}”"
 
 #: src/sheets.rs:675
 msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
@@ -1601,10 +1601,6 @@ msgstr "Checks the file system for errors. Checking doesn’t modify anything; r
 #: src/sheets.rs:682
 msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
 msgstr "The volume must be unmounted for repair; this is done automatically."
-
-#: src/sheets.rs:688
-msgid "Comprobar"
-msgstr "Check"
 
 #: src/sheets.rs:691
 msgid "Reparar"
@@ -1649,6 +1645,10 @@ msgstr "Delete the partition (in Files, the selection)"
 #: src/sheets.rs:750
 msgid "Montar o desmontar"
 msgstr "Mount or unmount"
+
+#: src/sheets.rs:751
+msgid "Comprobar y reparar"
+msgstr "Check and Repair"
 
 #: src/sheets.rs:752
 msgid "Resumen, Uso del espacio, Sectores y Archivos"
@@ -4565,378 +4565,378 @@ msgstr "PHOTOS"
 msgid "Memoria USB de demostración"
 msgstr "Demo USB Drive"
 
-#: nucleo/src/sys.rs:836
+#: nucleo/src/sys.rs:835
 msgid "Falta el programa «{program}». Instala el paquete {package}."
 msgstr "The “{program}” program is missing. Install the {package} package."
 
-#: nucleo/src/sys.rs:837
+#: nucleo/src/sys.rs:836
 msgid "Falta el programa «{program}»."
 msgstr "The “{program}” program is missing."
 
-#: nucleo/src/sys.rs:962
+#: nucleo/src/sys.rs:961
 msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
 msgstr "The system disk service is missing (the “udisksctl” program). Install the udisks2 package."
 
-#: nucleo/src/sys.rs:970
+#: nucleo/src/sys.rs:969
 msgid "«{device}» no es un dispositivo válido."
 msgstr "“{device}” is not a valid device."
 
-#: nucleo/src/sys.rs:973
+#: nucleo/src/sys.rs:972
 msgid "{device} ya no está conectado."
 msgstr "{device} is no longer connected."
 
-#: nucleo/src/sys.rs:1197
+#: nucleo/src/sys.rs:1196
 msgid "No se ha podido montar {device}: se ha cancelado la autorización."
 msgstr "Couldn’t mount {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1198
+#: nucleo/src/sys.rs:1197
 msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
 msgstr "Couldn’t unmount {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1199
+#: nucleo/src/sys.rs:1198
 msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
 msgstr "Couldn’t close the encrypted volume on {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1200
+#: nucleo/src/sys.rs:1199
 msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
 msgstr "Couldn’t eject {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1201
+#: nucleo/src/sys.rs:1200
 msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
 msgstr "Couldn’t attach the image {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1202
+#: nucleo/src/sys.rs:1201
 msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
 msgstr "Couldn’t detach the image {device}: authorization was canceled."
 
-#: nucleo/src/sys.rs:1205
+#: nucleo/src/sys.rs:1204
 msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to mount {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1206
+#: nucleo/src/sys.rs:1205
 msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to unmount {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1207
+#: nucleo/src/sys.rs:1206
 msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to close the encrypted volume on {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1208
+#: nucleo/src/sys.rs:1207
 msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to eject {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1209
+#: nucleo/src/sys.rs:1208
 msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to attach the image {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1210
+#: nucleo/src/sys.rs:1209
 msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "You don’t have permission to detach the image {device}. Enter the administrator password when asked, or talk to whoever manages the computer."
 
-#: nucleo/src/sys.rs:1213
+#: nucleo/src/sys.rs:1212
 msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t mount {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1214
+#: nucleo/src/sys.rs:1213
 msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t unmount {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1215
+#: nucleo/src/sys.rs:1214
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t close the encrypted volume on {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1216
+#: nucleo/src/sys.rs:1215
 msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t eject {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1217
+#: nucleo/src/sys.rs:1216
 msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t attach the image {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1218
+#: nucleo/src/sys.rs:1217
 msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "Couldn’t detach the image {device}: the system doesn’t allow it (permission denied)."
 
-#: nucleo/src/sys.rs:1220
+#: nucleo/src/sys.rs:1219
 msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
 msgstr "{device} is in use. Close the programs and windows that have its files open and try again."
 
-#: nucleo/src/sys.rs:1221
+#: nucleo/src/sys.rs:1220
 msgid "{device} ya está montado."
 msgstr "{device} is already mounted."
 
-#: nucleo/src/sys.rs:1222
+#: nucleo/src/sys.rs:1221
 msgid "{device} no está montado."
 msgstr "{device} is not mounted."
 
-#: nucleo/src/sys.rs:1223
+#: nucleo/src/sys.rs:1222
 msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
 msgstr "{device} is no longer connected or has no media. Refresh the disk list."
 
-#: nucleo/src/sys.rs:1224
+#: nucleo/src/sys.rs:1223
 msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
 msgstr "{device} doesn’t contain a file system that can be mounted. If it is encrypted, unlock it first; if it is empty, format it."
 
-#: nucleo/src/sys.rs:1226
+#: nucleo/src/sys.rs:1225
 msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
 msgstr "The system can’t read the format of {device}. Support for it may need to be installed (for example, the ntfs-3g or exfatprogs packages)."
 
-#: nucleo/src/sys.rs:1229
+#: nucleo/src/sys.rs:1228
 msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t mount {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1230
+#: nucleo/src/sys.rs:1229
 msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t unmount {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1231
+#: nucleo/src/sys.rs:1230
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t close the encrypted volume on {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1232
+#: nucleo/src/sys.rs:1231
 msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t eject {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1233
+#: nucleo/src/sys.rs:1232
 msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t attach the image {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1234
+#: nucleo/src/sys.rs:1233
 msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "Couldn’t detach the image {device}: the file system appears to be damaged. Try checking and repairing it."
 
-#: nucleo/src/sys.rs:1236
+#: nucleo/src/sys.rs:1235
 msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
 msgstr "The system disk service (udisks2) is not responding. Check that it is installed and running."
 
-#: nucleo/src/sys.rs:1238
+#: nucleo/src/sys.rs:1237
 msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t mount {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1239
+#: nucleo/src/sys.rs:1238
 msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t unmount {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1240
+#: nucleo/src/sys.rs:1239
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t close the encrypted volume on {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1241
+#: nucleo/src/sys.rs:1240
 msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t eject {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1242
+#: nucleo/src/sys.rs:1241
 msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t attach the image {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1243
+#: nucleo/src/sys.rs:1242
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "Couldn’t detach the image {device}: the device took too long to respond. Try again."
 
-#: nucleo/src/sys.rs:1246
+#: nucleo/src/sys.rs:1245
 msgid "No se ha podido montar {device}: el dispositivo no lo admite."
 msgstr "Couldn’t mount {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1247
+#: nucleo/src/sys.rs:1246
 msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
 msgstr "Couldn’t unmount {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1248
+#: nucleo/src/sys.rs:1247
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
 msgstr "Couldn’t close the encrypted volume on {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1249
+#: nucleo/src/sys.rs:1248
 msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
 msgstr "Couldn’t eject {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1250
+#: nucleo/src/sys.rs:1249
 msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
 msgstr "Couldn’t attach the image {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1251
+#: nucleo/src/sys.rs:1250
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
 msgstr "Couldn’t detach the image {device}: the device doesn’t support it."
 
-#: nucleo/src/sys.rs:1257
+#: nucleo/src/sys.rs:1256
 msgid "No se ha podido montar {device}."
 msgstr "Couldn’t mount {device}."
 
-#: nucleo/src/sys.rs:1258
+#: nucleo/src/sys.rs:1257
 msgid "No se ha podido desmontar {device}."
 msgstr "Couldn’t unmount {device}."
 
-#: nucleo/src/sys.rs:1259
+#: nucleo/src/sys.rs:1258
 msgid "No se ha podido cerrar el volumen cifrado de {device}."
 msgstr "Couldn’t close the encrypted volume on {device}."
 
-#: nucleo/src/sys.rs:1260
+#: nucleo/src/sys.rs:1259
 msgid "No se ha podido expulsar {device}."
 msgstr "Couldn’t eject {device}."
 
-#: nucleo/src/sys.rs:1261
+#: nucleo/src/sys.rs:1260
 msgid "No se ha podido conectar la imagen {device}."
 msgstr "Couldn’t attach the image {device}."
 
-#: nucleo/src/sys.rs:1262
+#: nucleo/src/sys.rs:1261
 msgid "No se ha podido desconectar la imagen {device}."
 msgstr "Couldn’t detach the image {device}."
 
-#: nucleo/src/sys.rs:1266
+#: nucleo/src/sys.rs:1265
 msgid "No se ha podido montar {device}: {detail}"
 msgstr "Couldn’t mount {device}: {detail}"
 
-#: nucleo/src/sys.rs:1267
+#: nucleo/src/sys.rs:1266
 msgid "No se ha podido desmontar {device}: {detail}"
 msgstr "Couldn’t unmount {device}: {detail}"
 
-#: nucleo/src/sys.rs:1268
+#: nucleo/src/sys.rs:1267
 msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
 msgstr "Couldn’t close the encrypted volume on {device}: {detail}"
 
-#: nucleo/src/sys.rs:1269
+#: nucleo/src/sys.rs:1268
 msgid "No se ha podido expulsar {device}: {detail}"
 msgstr "Couldn’t eject {device}: {detail}"
 
-#: nucleo/src/sys.rs:1270
+#: nucleo/src/sys.rs:1269
 msgid "No se ha podido conectar la imagen {device}: {detail}"
 msgstr "Couldn’t attach the image {device}: {detail}"
 
-#: nucleo/src/sys.rs:1271
+#: nucleo/src/sys.rs:1270
 msgid "No se ha podido desconectar la imagen {device}: {detail}"
 msgstr "Couldn’t detach the image {device}: {detail}"
 
-#: nucleo/src/sys.rs:1319
+#: nucleo/src/sys.rs:1318
 msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
 msgstr "{device} is swap space: it doesn’t contain files and can’t be mounted."
 
-#: nucleo/src/sys.rs:1326
+#: nucleo/src/sys.rs:1325
 msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
 msgstr "{device} was mounted, but its folder couldn’t be determined. Refresh the disk list."
 
-#: nucleo/src/sys.rs:1355
+#: nucleo/src/sys.rs:1354
 msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
 msgstr "Mounted read-only: the volume can’t be written to right now (it wasn’t closed properly last time, or the adapter rejects writes). You can view and copy its contents."
 
-#: nucleo/src/sys.rs:1367
+#: nucleo/src/sys.rs:1366
 msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
 msgstr "{device} is being used as swap space and can’t be unmounted from here."
 
-#: nucleo/src/sys.rs:1369
+#: nucleo/src/sys.rs:1368
 msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
 msgstr "{device} is mounted at “{mountpoint}” and the system needs it to run: it can’t be unmounted."
 
-#: nucleo/src/sys.rs:1385
+#: nucleo/src/sys.rs:1384
 msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
 msgstr "{device} itself is not mounted, but it has mounted volumes ({list}). Unmount them one by one."
 
-#: nucleo/src/sys.rs:1419
+#: nucleo/src/sys.rs:1418
 msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
 msgstr "{device} is still mounted in several folders. Close them and try again."
 
-#: nucleo/src/sys.rs:1452
+#: nucleo/src/sys.rs:1451
 msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
 msgstr "Can’t eject {disk}: it contains swap space in use."
 
-#: nucleo/src/sys.rs:1453
+#: nucleo/src/sys.rs:1452
 msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
 msgstr "Can’t detach {disk}: it contains swap space in use."
 
-#: nucleo/src/sys.rs:1455
+#: nucleo/src/sys.rs:1454
 msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "Can’t eject {disk}: it contains “{mountpoint}”, which the system needs to run."
 
-#: nucleo/src/sys.rs:1458
+#: nucleo/src/sys.rs:1457
 msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "Can’t detach {disk}: it contains “{mountpoint}”, which the system needs to run."
 
-#: nucleo/src/sys.rs:1506
+#: nucleo/src/sys.rs:1505
 msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
 msgstr "{disk} is a disk image: detach it instead of ejecting it."
 
-#: nucleo/src/sys.rs:1510
+#: nucleo/src/sys.rs:1509
 msgid "{disk} es una partición. Para expulsar, indica el disco entero."
 msgstr "{disk} is a partition. To eject, specify the whole disk."
 
-#: nucleo/src/sys.rs:1517
+#: nucleo/src/sys.rs:1516
 msgid "{disk} es un disco interno y no se puede expulsar."
 msgstr "{disk} is an internal disk and can’t be ejected."
 
-#: nucleo/src/sys.rs:1560
+#: nucleo/src/sys.rs:1559
 msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "The image is already attached read-only as {device}. Detach it and attach it again."
 
-#: nucleo/src/sys.rs:1562
+#: nucleo/src/sys.rs:1561
 msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "The image is already attached read-write as {device}. Detach it and attach it again."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1589
 msgid "No tienes permiso para leer «{file}»."
 msgstr "You don’t have permission to read “{file}”."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1591
-#: nucleo/src/sys.rs:1593
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1592
 msgid "No se puede abrir «{file}»: {error}"
 msgstr "Can’t open “{file}”: {error}"
 
-#: nucleo/src/sys.rs:1575
+#: nucleo/src/sys.rs:1574
 msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
 msgstr "You don’t have write permission for “{file}”. Attach it read-only."
 
-#: nucleo/src/sys.rs:1577
+#: nucleo/src/sys.rs:1576
 msgid "No se puede abrir «{file}» para escribir en él: {error}"
 msgstr "Can’t open “{file}” for writing: {error}"
 
-#: nucleo/src/sys.rs:1589
+#: nucleo/src/sys.rs:1588
 msgid "No existe el archivo «{file}»."
 msgstr "The file “{file}” doesn’t exist."
 
-#: nucleo/src/sys.rs:1595
+#: nucleo/src/sys.rs:1594
 msgid "«{file}» es una carpeta, no una imagen de disco."
 msgstr "“{file}” is a folder, not a disk image."
 
-#: nucleo/src/sys.rs:1598
+#: nucleo/src/sys.rs:1597
 msgid "«{file}» no es un archivo de imagen de disco."
 msgstr "“{file}” is not a disk image file."
 
-#: nucleo/src/sys.rs:1601
+#: nucleo/src/sys.rs:1600
 msgid "El archivo «{file}» está vacío: no es una imagen de disco."
 msgstr "The file “{file}” is empty: it is not a disk image."
 
-#: nucleo/src/sys.rs:1613
+#: nucleo/src/sys.rs:1612
 msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
 msgstr "The name of “{file}” has characters that can’t be used. Rename it and try again."
 
-#: nucleo/src/sys.rs:1623
+#: nucleo/src/sys.rs:1622
 msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
 msgstr "The image was attached, but its device couldn’t be determined. Refresh the disk list."
 
-#: nucleo/src/sys.rs:1635
+#: nucleo/src/sys.rs:1634
 msgid "{device} no es una imagen de disco conectada."
 msgstr "{device} is not an attached disk image."
 
-#: nucleo/src/sys.rs:1653
+#: nucleo/src/sys.rs:1652
 msgid "La carpeta «{path}» no existe o ya no está montada."
 msgstr "The folder “{path}” doesn’t exist or is no longer mounted."
 
-#: nucleo/src/sys.rs:1655
+#: nucleo/src/sys.rs:1654
 msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
 msgstr "Can’t open the folder: the “xdg-open” program is missing. Install the xdg-utils package."
 
-#: nucleo/src/sys.rs:1663
+#: nucleo/src/sys.rs:1662
 msgid "No se ha podido abrir la carpeta «{path}»: {error}"
 msgstr "Couldn’t open the folder “{path}”: {error}"
 
-#: nucleo/src/sys.rs:1672
+#: nucleo/src/sys.rs:1671
 msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
 msgstr "There is no file manager installed to open “{path}”."
 
-#: nucleo/src/sys.rs:1673
+#: nucleo/src/sys.rs:1672
 msgid "La carpeta «{path}» ya no existe."
 msgstr "The folder “{path}” no longer exists."
 
-#: nucleo/src/sys.rs:1674
+#: nucleo/src/sys.rs:1673
 msgid "No se ha podido abrir la carpeta «{path}»."
 msgstr "Couldn’t open the folder “{path}”."
 

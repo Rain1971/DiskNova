@@ -323,7 +323,7 @@ msgstr "폴더 열기"
 
 #: src/app.rs:885
 #: src/app.rs:1167
-msgid "Primeros auxilios…"
+msgid "Comprobar y reparar…"
 msgstr "검사/복구…"
 
 #: src/app.rs:887
@@ -490,9 +490,9 @@ msgid "Eliminar"
 msgstr "삭제"
 
 #: src/app.rs:1167
-#: src/sheets.rs:751
-msgid "Primeros auxilios"
-msgstr "검사/복구"
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "검사"
 
 #: src/app.rs:1168
 #: src/image_sheet.rs:320
@@ -1591,7 +1591,7 @@ msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador d
 msgstr "이름은 파일 관리자에서 볼륨에 표시되는 레이블입니다."
 
 #: src/sheets.rs:675
-msgid "Primeros auxilios para «{name}»"
+msgid "Comprobar y reparar «{name}»"
 msgstr "‘{name}’ 검사/복구"
 
 #: src/sheets.rs:675
@@ -1601,10 +1601,6 @@ msgstr "파일 시스템에 오류가 있는지 검사합니다. 검사는 아�
 #: src/sheets.rs:682
 msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
 msgstr "복구하려면 볼륨을 마운트 해제해야 하며, 자동으로 수행됩니다."
-
-#: src/sheets.rs:688
-msgid "Comprobar"
-msgstr "검사"
 
 #: src/sheets.rs:691
 msgid "Reparar"
@@ -1649,6 +1645,10 @@ msgstr "파티션 삭제(파일 탭에서는 선택한 항목)"
 #: src/sheets.rs:750
 msgid "Montar o desmontar"
 msgstr "마운트 또는 마운트 해제"
+
+#: src/sheets.rs:751
+msgid "Comprobar y reparar"
+msgstr "검사/복구"
 
 #: src/sheets.rs:752
 msgid "Resumen, Uso del espacio, Sectores y Archivos"
@@ -4565,378 +4565,378 @@ msgstr "사진"
 msgid "Memoria USB de demostración"
 msgstr "데모용 USB 메모리"
 
-#: nucleo/src/sys.rs:836
+#: nucleo/src/sys.rs:835
 msgid "Falta el programa «{program}». Instala el paquete {package}."
 msgstr "‘{program}’ 프로그램이 없습니다. {package} 패키지를 설치하세요."
 
-#: nucleo/src/sys.rs:837
+#: nucleo/src/sys.rs:836
 msgid "Falta el programa «{program}»."
 msgstr "‘{program}’ 프로그램이 없습니다."
 
-#: nucleo/src/sys.rs:962
+#: nucleo/src/sys.rs:961
 msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
 msgstr "시스템의 디스크 서비스(‘udisksctl’ 프로그램)가 없습니다. udisks2 패키지를 설치하세요."
 
-#: nucleo/src/sys.rs:970
+#: nucleo/src/sys.rs:969
 msgid "«{device}» no es un dispositivo válido."
 msgstr "‘{device}’은(는) 유효한 장치가 아닙니다."
 
-#: nucleo/src/sys.rs:973
+#: nucleo/src/sys.rs:972
 msgid "{device} ya no está conectado."
 msgstr "{device}이(가) 더 이상 연결되어 있지 않습니다."
 
-#: nucleo/src/sys.rs:1197
+#: nucleo/src/sys.rs:1196
 msgid "No se ha podido montar {device}: se ha cancelado la autorización."
 msgstr "{device}을(를) 마운트할 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1198
+#: nucleo/src/sys.rs:1197
 msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1199
+#: nucleo/src/sys.rs:1198
 msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1200
+#: nucleo/src/sys.rs:1199
 msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
 msgstr "{device}을(를) 꺼낼 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1201
+#: nucleo/src/sys.rs:1200
 msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
 msgstr "{device} 이미지를 연결할 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1202
+#: nucleo/src/sys.rs:1201
 msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 인증이 취소되었습니다."
 
-#: nucleo/src/sys.rs:1205
+#: nucleo/src/sys.rs:1204
 msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device}을(를) 마운트할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1206
+#: nucleo/src/sys.rs:1205
 msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device}을(를) 마운트 해제할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1207
+#: nucleo/src/sys.rs:1206
 msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device}의 암호화된 볼륨을 닫을 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1208
+#: nucleo/src/sys.rs:1207
 msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device}을(를) 꺼낼 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1209
+#: nucleo/src/sys.rs:1208
 msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} 이미지를 연결할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1210
+#: nucleo/src/sys.rs:1209
 msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
 msgstr "{device} 이미지의 연결을 해제할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
 
-#: nucleo/src/sys.rs:1213
+#: nucleo/src/sys.rs:1212
 msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device}을(를) 마운트할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1214
+#: nucleo/src/sys.rs:1213
 msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1215
+#: nucleo/src/sys.rs:1214
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1216
+#: nucleo/src/sys.rs:1215
 msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device}을(를) 꺼낼 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1217
+#: nucleo/src/sys.rs:1216
 msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} 이미지를 연결할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1218
+#: nucleo/src/sys.rs:1217
 msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
 
-#: nucleo/src/sys.rs:1220
+#: nucleo/src/sys.rs:1219
 msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
 msgstr "{device}이(가) 사용 중입니다. 이 장치의 파일을 열어 둔 프로그램과 창을 닫은 뒤 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1221
+#: nucleo/src/sys.rs:1220
 msgid "{device} ya está montado."
 msgstr "{device}은(는) 이미 마운트되어 있습니다."
 
-#: nucleo/src/sys.rs:1222
+#: nucleo/src/sys.rs:1221
 msgid "{device} no está montado."
 msgstr "{device}은(는) 마운트되어 있지 않습니다."
 
-#: nucleo/src/sys.rs:1223
+#: nucleo/src/sys.rs:1222
 msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
 msgstr "{device}이(가) 더 이상 연결되어 있지 않거나 미디어가 없습니다. 디스크 목록을 새로 고치세요."
 
-#: nucleo/src/sys.rs:1224
+#: nucleo/src/sys.rs:1223
 msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
 msgstr "{device}에 마운트할 수 있는 파일 시스템이 없습니다. 암호화되어 있다면 먼저 잠금을 해제하고, 비어 있다면 포맷하세요."
 
-#: nucleo/src/sys.rs:1226
+#: nucleo/src/sys.rs:1225
 msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
 msgstr "시스템이 {device}의 포맷을 읽을 수 없습니다. 해당 포맷의 지원 패키지(예: ntfs-3g 또는 exfatprogs)를 설치해야 할 수 있습니다."
 
-#: nucleo/src/sys.rs:1229
+#: nucleo/src/sys.rs:1228
 msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device}을(를) 마운트할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1230
+#: nucleo/src/sys.rs:1229
 msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1231
+#: nucleo/src/sys.rs:1230
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1232
+#: nucleo/src/sys.rs:1231
 msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device}을(를) 꺼낼 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1233
+#: nucleo/src/sys.rs:1232
 msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} 이미지를 연결할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1234
+#: nucleo/src/sys.rs:1233
 msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
 
-#: nucleo/src/sys.rs:1236
+#: nucleo/src/sys.rs:1235
 msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
 msgstr "시스템의 디스크 서비스(udisks2)가 응답하지 않습니다. 설치되어 실행 중인지 확인하세요."
 
-#: nucleo/src/sys.rs:1238
+#: nucleo/src/sys.rs:1237
 msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device}을(를) 마운트할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1239
+#: nucleo/src/sys.rs:1238
 msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1240
+#: nucleo/src/sys.rs:1239
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1241
+#: nucleo/src/sys.rs:1240
 msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device}을(를) 꺼낼 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1242
+#: nucleo/src/sys.rs:1241
 msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} 이미지를 연결할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1243
+#: nucleo/src/sys.rs:1242
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1246
+#: nucleo/src/sys.rs:1245
 msgid "No se ha podido montar {device}: el dispositivo no lo admite."
 msgstr "{device}을(를) 마운트할 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1247
+#: nucleo/src/sys.rs:1246
 msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1248
+#: nucleo/src/sys.rs:1247
 msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1249
+#: nucleo/src/sys.rs:1248
 msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
 msgstr "{device}을(를) 꺼낼 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1250
+#: nucleo/src/sys.rs:1249
 msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
 msgstr "{device} 이미지를 연결할 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1251
+#: nucleo/src/sys.rs:1250
 msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 장치가 지원하지 않습니다."
 
-#: nucleo/src/sys.rs:1257
+#: nucleo/src/sys.rs:1256
 msgid "No se ha podido montar {device}."
 msgstr "{device}을(를) 마운트할 수 없습니다."
 
-#: nucleo/src/sys.rs:1258
+#: nucleo/src/sys.rs:1257
 msgid "No se ha podido desmontar {device}."
 msgstr "{device}을(를) 마운트 해제할 수 없습니다."
 
-#: nucleo/src/sys.rs:1259
+#: nucleo/src/sys.rs:1258
 msgid "No se ha podido cerrar el volumen cifrado de {device}."
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다."
 
-#: nucleo/src/sys.rs:1260
+#: nucleo/src/sys.rs:1259
 msgid "No se ha podido expulsar {device}."
 msgstr "{device}을(를) 꺼낼 수 없습니다."
 
-#: nucleo/src/sys.rs:1261
+#: nucleo/src/sys.rs:1260
 msgid "No se ha podido conectar la imagen {device}."
 msgstr "{device} 이미지를 연결할 수 없습니다."
 
-#: nucleo/src/sys.rs:1262
+#: nucleo/src/sys.rs:1261
 msgid "No se ha podido desconectar la imagen {device}."
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다."
 
-#: nucleo/src/sys.rs:1266
+#: nucleo/src/sys.rs:1265
 msgid "No se ha podido montar {device}: {detail}"
 msgstr "{device}을(를) 마운트할 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1267
+#: nucleo/src/sys.rs:1266
 msgid "No se ha podido desmontar {device}: {detail}"
 msgstr "{device}을(를) 마운트 해제할 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1268
+#: nucleo/src/sys.rs:1267
 msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
 msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1269
+#: nucleo/src/sys.rs:1268
 msgid "No se ha podido expulsar {device}: {detail}"
 msgstr "{device}을(를) 꺼낼 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1270
+#: nucleo/src/sys.rs:1269
 msgid "No se ha podido conectar la imagen {device}: {detail}"
 msgstr "{device} 이미지를 연결할 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1271
+#: nucleo/src/sys.rs:1270
 msgid "No se ha podido desconectar la imagen {device}: {detail}"
 msgstr "{device} 이미지의 연결을 해제할 수 없습니다: {detail}"
 
-#: nucleo/src/sys.rs:1319
+#: nucleo/src/sys.rs:1318
 msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
 msgstr "{device}은(는) 스왑 메모리입니다. 파일이 들어 있지 않으며 마운트할 수 없습니다."
 
-#: nucleo/src/sys.rs:1326
+#: nucleo/src/sys.rs:1325
 msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
 msgstr "{device}을(를) 마운트했지만 어느 폴더에 마운트되었는지 알 수 없습니다. 디스크 목록을 새로 고치세요."
 
-#: nucleo/src/sys.rs:1355
+#: nucleo/src/sys.rs:1354
 msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
 msgstr "읽기 전용으로 마운트했습니다. 지금은 볼륨에 쓸 수 없습니다(지난번에 제대로 닫히지 않았거나 어댑터가 쓰기를 거부함). 내용을 보고 복사할 수는 있습니다."
 
-#: nucleo/src/sys.rs:1367
+#: nucleo/src/sys.rs:1366
 msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
 msgstr "{device}은(는) 스왑 메모리로 사용 중이므로 여기서는 마운트 해제할 수 없습니다."
 
-#: nucleo/src/sys.rs:1369
+#: nucleo/src/sys.rs:1368
 msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
 msgstr "{device}은(는) ‘{mountpoint}’에 마운트되어 있고 시스템 동작에 필요하므로 마운트 해제할 수 없습니다."
 
-#: nucleo/src/sys.rs:1385
+#: nucleo/src/sys.rs:1384
 msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
 msgstr "{device} 자체는 마운트되어 있지 않지만 마운트된 볼륨이 있습니다({list}). 하나씩 마운트 해제하세요."
 
-#: nucleo/src/sys.rs:1419
+#: nucleo/src/sys.rs:1418
 msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
 msgstr "{device}이(가) 아직 여러 폴더에 마운트되어 있습니다. 폴더를 닫은 뒤 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1452
+#: nucleo/src/sys.rs:1451
 msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
 msgstr "{disk}을(를) 꺼낼 수 없습니다. 사용 중인 스왑 메모리가 들어 있습니다."
 
-#: nucleo/src/sys.rs:1453
+#: nucleo/src/sys.rs:1452
 msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
 msgstr "{disk}의 연결을 해제할 수 없습니다. 사용 중인 스왑 메모리가 들어 있습니다."
 
-#: nucleo/src/sys.rs:1455
+#: nucleo/src/sys.rs:1454
 msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "{disk}을(를) 꺼낼 수 없습니다. 시스템 동작에 필요한 ‘{mountpoint}’이(가) 들어 있습니다."
 
-#: nucleo/src/sys.rs:1458
+#: nucleo/src/sys.rs:1457
 msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
 msgstr "{disk}의 연결을 해제할 수 없습니다. 시스템 동작에 필요한 ‘{mountpoint}’이(가) 들어 있습니다."
 
-#: nucleo/src/sys.rs:1506
+#: nucleo/src/sys.rs:1505
 msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
 msgstr "{disk}은(는) 디스크 이미지입니다. 꺼내지 말고 연결을 해제하세요."
 
-#: nucleo/src/sys.rs:1510
+#: nucleo/src/sys.rs:1509
 msgid "{disk} es una partición. Para expulsar, indica el disco entero."
 msgstr "{disk}은(는) 파티션입니다. 꺼내려면 디스크 전체를 지정하세요."
 
-#: nucleo/src/sys.rs:1517
+#: nucleo/src/sys.rs:1516
 msgid "{disk} es un disco interno y no se puede expulsar."
 msgstr "{disk}은(는) 내장 디스크이므로 꺼낼 수 없습니다."
 
-#: nucleo/src/sys.rs:1560
+#: nucleo/src/sys.rs:1559
 msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "이미지가 이미 읽기 전용 모드로 {device}(으)로 연결되어 있습니다. 연결을 해제한 뒤 다시 연결하세요."
 
-#: nucleo/src/sys.rs:1562
+#: nucleo/src/sys.rs:1561
 msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
 msgstr "이미지가 이미 읽기/쓰기 모드로 {device}(으)로 연결되어 있습니다. 연결을 해제한 뒤 다시 연결하세요."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1589
 msgid "No tienes permiso para leer «{file}»."
 msgstr "‘{file}’을(를) 읽을 권한이 없습니다."
 
-#: nucleo/src/sys.rs:1570
-#: nucleo/src/sys.rs:1591
-#: nucleo/src/sys.rs:1593
+#: nucleo/src/sys.rs:1569
+#: nucleo/src/sys.rs:1590
+#: nucleo/src/sys.rs:1592
 msgid "No se puede abrir «{file}»: {error}"
 msgstr "‘{file}’을(를) 열 수 없습니다: {error}"
 
-#: nucleo/src/sys.rs:1575
+#: nucleo/src/sys.rs:1574
 msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
 msgstr "‘{file}’에 쓸 권한이 없습니다. 읽기 전용 모드로 연결하세요."
 
-#: nucleo/src/sys.rs:1577
+#: nucleo/src/sys.rs:1576
 msgid "No se puede abrir «{file}» para escribir en él: {error}"
 msgstr "‘{file}’을(를) 쓰기용으로 열 수 없습니다: {error}"
 
-#: nucleo/src/sys.rs:1589
+#: nucleo/src/sys.rs:1588
 msgid "No existe el archivo «{file}»."
 msgstr "‘{file}’ 파일이 없습니다."
 
-#: nucleo/src/sys.rs:1595
+#: nucleo/src/sys.rs:1594
 msgid "«{file}» es una carpeta, no una imagen de disco."
 msgstr "‘{file}’은(는) 디스크 이미지가 아니라 폴더입니다."
 
-#: nucleo/src/sys.rs:1598
+#: nucleo/src/sys.rs:1597
 msgid "«{file}» no es un archivo de imagen de disco."
 msgstr "‘{file}’은(는) 디스크 이미지 파일이 아닙니다."
 
-#: nucleo/src/sys.rs:1601
+#: nucleo/src/sys.rs:1600
 msgid "El archivo «{file}» está vacío: no es una imagen de disco."
 msgstr "‘{file}’ 파일이 비어 있습니다. 디스크 이미지가 아닙니다."
 
-#: nucleo/src/sys.rs:1613
+#: nucleo/src/sys.rs:1612
 msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
 msgstr "‘{file}’의 이름에 사용할 수 없는 문자가 있습니다. 이름을 변경한 뒤 다시 시도하세요."
 
-#: nucleo/src/sys.rs:1623
+#: nucleo/src/sys.rs:1622
 msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
 msgstr "이미지를 연결했지만 어느 장치로 연결되었는지 알 수 없습니다. 디스크 목록을 새로 고치세요."
 
-#: nucleo/src/sys.rs:1635
+#: nucleo/src/sys.rs:1634
 msgid "{device} no es una imagen de disco conectada."
 msgstr "{device}은(는) 연결된 디스크 이미지가 아닙니다."
 
-#: nucleo/src/sys.rs:1653
+#: nucleo/src/sys.rs:1652
 msgid "La carpeta «{path}» no existe o ya no está montada."
 msgstr "‘{path}’ 폴더가 없거나 더 이상 마운트되어 있지 않습니다."
 
-#: nucleo/src/sys.rs:1655
+#: nucleo/src/sys.rs:1654
 msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
 msgstr "폴더를 열 수 없습니다. ‘xdg-open’ 프로그램이 없습니다. xdg-utils 패키지를 설치하세요."
 
-#: nucleo/src/sys.rs:1663
+#: nucleo/src/sys.rs:1662
 msgid "No se ha podido abrir la carpeta «{path}»: {error}"
 msgstr "‘{path}’ 폴더를 열 수 없습니다: {error}"
 
-#: nucleo/src/sys.rs:1672
+#: nucleo/src/sys.rs:1671
 msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
 msgstr "‘{path}’을(를) 열 파일 관리자가 설치되어 있지 않습니다."
 
-#: nucleo/src/sys.rs:1673
+#: nucleo/src/sys.rs:1672
 msgid "La carpeta «{path}» ya no existe."
 msgstr "‘{path}’ 폴더가 더 이상 존재하지 않습니다."
 
-#: nucleo/src/sys.rs:1674
+#: nucleo/src/sys.rs:1673
 msgid "No se ha podido abrir la carpeta «{path}»."
 msgstr "‘{path}’ 폴더를 열 수 없습니다."
 
