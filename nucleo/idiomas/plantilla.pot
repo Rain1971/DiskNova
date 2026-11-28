@@ -1,0 +1,5673 @@
+# Textos de DiskNova. El idioma de origen (msgid) es el español.
+# Archivo generado por nucleo/examples/extraer_textos.rs: no se edita a mano.
+msgid ""
+msgstr ""
+"Project-Id-Version: DiskNova\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs:137
+msgid "Más"
+msgstr ""
+
+#: src/app.rs:143
+#: src/app.rs:927
+msgid "Resumen"
+msgstr ""
+
+#: src/app.rs:143
+msgid "Espacio"
+msgstr ""
+
+#: src/app.rs:143
+#: src/app.rs:929
+msgid "Sectores"
+msgstr ""
+
+#: src/app.rs:143
+#: src/app.rs:930
+msgid "Archivos"
+msgstr ""
+
+#: src/app.rs:204
+#: nucleo/src/model.rs:219
+#: nucleo/src/model.rs:459
+msgid "Extendida"
+msgstr ""
+
+#: src/app.rs:406
+msgid "Selecciona primero un disco."
+msgstr ""
+
+#: src/app.rs:408
+#: src/files_view.rs:512
+msgid "Hay una operación en curso."
+msgstr ""
+
+#: src/app.rs:413
+msgid "Es un disco de demostración: no se puede modificar."
+msgstr ""
+
+#: src/app.rs:416
+msgid "El disco es de solo lectura."
+msgstr ""
+
+#: src/app.rs:420
+#: src/app.rs:516
+#: src/sectors.rs:107
+msgid "No disponible en un disco de demostración."
+msgstr ""
+
+#: src/app.rs:430
+msgid "Este disco contiene el sistema en uso: no se puede borrar desde aquí."
+msgstr ""
+
+#: src/app.rs:431
+msgid "Este disco contiene el sistema en uso: no se puede sobrescribir con una imagen."
+msgstr ""
+
+#: src/app.rs:432
+msgid "Este disco contiene el sistema en uso: no se puede cambiar su tabla de particiones."
+msgstr ""
+
+#: src/app.rs:439
+msgid "Hace falta otro disco como destino."
+msgstr ""
+
+#: src/app.rs:445
+msgid "El disco no tiene tabla de particiones."
+msgstr ""
+
+#: src/app.rs:452
+msgid "El disco está en uso por el sistema."
+msgstr ""
+
+#: src/app.rs:456
+msgid "Solo se pueden expulsar discos externos e imágenes."
+msgstr ""
+
+#: src/app.rs:461
+#: src/overview.rs:123
+msgid "El disco no tiene tabla de particiones. Usa «Borrar disco» para prepararlo."
+msgstr ""
+
+#: src/app.rs:464
+msgid "No queda espacio libre en el disco."
+msgstr ""
+
+#: src/app.rs:467
+msgid "Un disco MBR admite como máximo 4 particiones primarias."
+msgstr ""
+
+#: src/app.rs:475
+msgid "Selecciona una partición, no un hueco libre."
+msgstr ""
+
+#: src/app.rs:475
+msgid "Selecciona una partición."
+msgstr ""
+
+#: src/app.rs:479
+msgid "La partición extendida solo contiene a las lógicas."
+msgstr ""
+
+#: src/app.rs:482
+msgid "La partición es de solo lectura."
+msgstr ""
+
+#: src/app.rs:488
+msgid "El disco no tiene particiones: usa «Borrar disco»."
+msgstr ""
+
+#: src/app.rs:491
+#: src/app.rs:535
+msgid "Está en uso por el sistema."
+msgstr ""
+
+#: src/app.rs:494
+msgid "Contiene un volumen cifrado o LVM abierto. Ciérralo antes: desmóntalo o bloquéalo desde el explorador de archivos."
+msgstr ""
+
+#: src/app.rs:499
+msgid "Solo se redimensionan particiones."
+msgstr ""
+
+#: src/app.rs:503
+msgid "Este tipo de volumen no admite nombre."
+msgstr ""
+
+#: src/app.rs:505
+msgid "No tiene formato: formatéalo antes de ponerle nombre."
+msgstr ""
+
+#: src/app.rs:513
+msgid "Ya está montado."
+msgstr ""
+
+#: src/app.rs:520
+msgid "Está cifrado. Desbloquéalo desde el explorador de archivos: esta aplicación no abre volúmenes cifrados."
+msgstr ""
+
+#: src/app.rs:522
+msgid "Está cifrado y ya desbloqueado: su contenido se monta desde el explorador de archivos."
+msgstr ""
+
+#: src/app.rs:526
+msgid "No contiene un sistema de archivos que se pueda montar."
+msgstr ""
+
+#: src/app.rs:532
+msgid "No está montado."
+msgstr ""
+
+#: src/app.rs:541
+msgid "Móntalo primero."
+msgstr ""
+
+#: src/app.rs:547
+msgid "La marca de arranque solo existe en discos MBR."
+msgstr ""
+
+#: src/app.rs:623
+msgid "Montando…"
+msgstr ""
+
+#: src/app.rs:624
+msgid "{note} Carpeta: {path}"
+msgstr ""
+
+#: src/app.rs:625
+#: src/app.rs:1125
+#: src/overview.rs:133
+msgid "Montado en {path}"
+msgstr ""
+
+#: src/app.rs:629
+msgid "Desmontando…"
+msgstr ""
+
+#: src/app.rs:629
+msgid "Desmontado"
+msgstr ""
+
+#: src/app.rs:641
+msgid "Desconectando la imagen…"
+msgstr ""
+
+#: src/app.rs:641
+msgid "Expulsando…"
+msgstr ""
+
+#: src/app.rs:650
+msgid "Imagen «{name}» desconectada"
+msgstr ""
+
+#: src/app.rs:653
+msgid "Ya puedes desconectar «{name}»"
+msgstr ""
+
+#: src/app.rs:674
+msgid "Esa imagen ya está abierta."
+msgstr ""
+
+#: src/app.rs:679
+msgid "Abriendo la imagen…"
+msgstr ""
+
+#: src/app.rs:682
+msgid "Imagen abierta"
+msgstr ""
+
+#: src/app.rs:837
+msgid "Crear imagen de la partición"
+msgstr ""
+
+#: src/app.rs:839
+msgid "Crear imagen del disco"
+msgstr ""
+
+#: src/app.rs:846
+msgid "Crear imagen de la partición…"
+msgstr ""
+
+#: src/app.rs:848
+msgid "Crear imagen del disco…"
+msgstr ""
+
+#: src/app.rs:855
+#: src/app.rs:1157
+msgid "Borrar disco…"
+msgstr ""
+
+#: src/app.rs:858
+msgid "Restaurar imagen en el disco…"
+msgstr ""
+
+#: src/app.rs:859
+msgid "Clonar en otro disco…"
+msgstr ""
+
+#: src/app.rs:861
+msgid "Guardar tabla de particiones…"
+msgstr ""
+
+#: src/app.rs:862
+msgid "Restaurar tabla de particiones…"
+msgstr ""
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Desconectar imagen"
+msgstr ""
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Expulsar"
+msgstr ""
+
+#: src/app.rs:871
+#: src/app.rs:1153
+#: src/overview.rs:416
+msgid "Nueva partición…"
+msgstr ""
+
+#: src/app.rs:873
+#: src/app.rs:1155
+msgid "Formatear…"
+msgstr ""
+
+#: src/app.rs:874
+#: src/app.rs:1159
+msgid "Redimensionar…"
+msgstr ""
+
+#: src/app.rs:875
+#: src/files_view.rs:1055
+msgid "Cambiar nombre…"
+msgstr ""
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+msgid "Eliminar…"
+msgstr ""
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+#: src/sheets.rs:749
+msgid "Supr"
+msgstr ""
+
+#: src/app.rs:879
+#: src/app.rs:1162
+#: src/app.rs:1162
+msgid "Desmontar"
+msgstr ""
+
+#: src/app.rs:881
+#: src/app.rs:1162
+#: src/app.rs:1162
+#: src/overview.rs:351
+#: src/usage_view.rs:143
+msgid "Montar"
+msgstr ""
+
+#: src/app.rs:883
+#: src/tool_sheets.rs:449
+msgid "Abrir carpeta"
+msgstr ""
+
+#: src/app.rs:885
+#: src/app.rs:1167
+msgid "Primeros auxilios…"
+msgstr ""
+
+#: src/app.rs:887
+msgid "Quitar marca de arranque"
+msgstr ""
+
+#: src/app.rs:887
+msgid "Marcar como arranque"
+msgstr ""
+
+#: src/app.rs:901
+#: nucleo/src/tools.rs:935
+msgid "Archivo"
+msgstr ""
+
+#: src/app.rs:903
+msgid "Abrir imagen de disco…"
+msgstr ""
+
+#: src/app.rs:905
+#: src/files_view.rs:1058
+msgid "Actualizar"
+msgstr ""
+
+#: src/app.rs:907
+#: src/sheets.rs:760
+msgid "Salir"
+msgstr ""
+
+#: src/app.rs:909
+msgid "Disco"
+msgstr ""
+
+#: src/app.rs:913
+msgid "Partición"
+msgstr ""
+
+#: src/app.rs:917
+msgid "Herramientas"
+msgstr ""
+
+#: src/app.rs:919
+msgid "Estado de salud (SMART)"
+msgstr ""
+
+#: src/app.rs:920
+msgid "Prueba de velocidad"
+msgstr ""
+
+#: src/app.rs:921
+msgid "Explorar la superficie"
+msgstr ""
+
+#: src/app.rs:923
+msgid "Recuperar archivos borrados…"
+msgstr ""
+
+#: src/app.rs:925
+msgid "Ver"
+msgstr ""
+
+#: src/app.rs:928
+msgid "Uso del espacio"
+msgstr ""
+
+#: src/app.rs:933
+msgid "Tema claro"
+msgstr ""
+
+#: src/app.rs:935
+msgid "Tema oscuro"
+msgstr ""
+
+#: src/app.rs:938
+msgid "Color de acento"
+msgstr ""
+
+#: src/app.rs:958
+msgid "Idioma"
+msgstr ""
+
+#: src/app.rs:960
+msgid "Automático"
+msgstr ""
+
+#: src/app.rs:974
+msgid "Ayuda"
+msgstr ""
+
+#: src/app.rs:976
+#: src/sheets.rs:737
+msgid "Atajos de teclado"
+msgstr ""
+
+#: src/app.rs:978
+msgid "Acerca de {name}"
+msgstr ""
+
+#: src/app.rs:1014
+#: src/files_view.rs:1027
+msgid "Actualizar (F5)"
+msgstr ""
+
+#: src/app.rs:1026
+msgid "Modo demostración"
+msgstr ""
+
+#: src/app.rs:1028
+msgid "Acceso a los discos autorizado"
+msgstr ""
+
+#: src/app.rs:1030
+msgid "Leer o cambiar pide contraseña"
+msgstr ""
+
+#: src/app.rs:1043
+msgid "Leyendo los discos…"
+msgstr ""
+
+#: src/app.rs:1048
+msgid "Internos"
+msgstr ""
+
+#: src/app.rs:1049
+msgid "Externos"
+msgstr ""
+
+#: src/app.rs:1050
+#: src/image_sheet.rs:252
+#: src/sheets.rs:123
+msgid "Imágenes de disco"
+msgstr ""
+
+#: src/app.rs:1067
+msgid "No se ha encontrado ningún disco"
+msgstr ""
+
+#: src/app.rs:1153
+#: src/sheets.rs:540
+msgid "Nueva partición"
+msgstr ""
+
+#: src/app.rs:1155
+#: src/sheets.rs:580
+#: src/sheets.rs:746
+msgid "Formatear"
+msgstr ""
+
+#: src/app.rs:1157
+msgid "Borrar disco"
+msgstr ""
+
+#: src/app.rs:1159
+#: src/sheets.rs:625
+#: src/sheets.rs:747
+msgid "Redimensionar"
+msgstr ""
+
+#: src/app.rs:1160
+#: src/files_view.rs:827
+#: src/files_view.rs:997
+#: src/sheets.rs:664
+msgid "Eliminar"
+msgstr ""
+
+#: src/app.rs:1167
+#: src/sheets.rs:751
+msgid "Primeros auxilios"
+msgstr ""
+
+#: src/app.rs:1168
+#: src/image_sheet.rs:320
+msgid "Crear imagen"
+msgstr ""
+
+#: src/app.rs:1180
+msgid "Más acciones"
+msgstr ""
+
+#: src/app.rs:1230
+msgid "No se han podido leer los discos"
+msgstr ""
+
+#: src/app.rs:1233
+msgid "Reintentar"
+msgstr ""
+
+#: src/app.rs:1251
+msgid "No hay ningún disco seleccionado"
+msgstr ""
+
+#: src/app.rs:1252
+msgid "Conecta un disco o abre una imagen con Archivo → Abrir imagen de disco."
+msgstr ""
+
+#: src/app.rs:1368
+msgid "Hay una operación en curso: espera a que termine, o detenla, antes de cerrar."
+msgstr ""
+
+#: src/files_view.rs:35
+#: nucleo/src/model.rs:206
+msgid "Carpeta personal"
+msgstr ""
+
+#: src/files_view.rs:37
+msgid "Equipo"
+msgstr ""
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres copiar."
+msgstr ""
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres mover."
+msgstr ""
+
+#: src/files_view.rs:522
+msgid "La carpeta del otro panel no se puede abrir."
+msgstr ""
+
+#: src/files_view.rs:525
+msgid "Los dos paneles muestran la misma carpeta."
+msgstr ""
+
+#: src/files_view.rs:531
+msgid "Esta carpeta no se puede abrir."
+msgstr ""
+
+#: src/files_view.rs:537
+msgid "Selecciona el elemento al que quieres cambiar el nombre."
+msgstr ""
+
+#: src/files_view.rs:538
+msgid "Selecciona un solo elemento."
+msgstr ""
+
+#: src/files_view.rs:542
+msgid "Selecciona lo que quieres eliminar."
+msgstr ""
+
+#: src/files_view.rs:564
+msgid "Carpeta nueva"
+msgstr ""
+
+#: src/files_view.rs:597
+msgid "No se puede mover"
+msgstr ""
+
+#: src/files_view.rs:597
+msgid "No se puede copiar"
+msgstr ""
+
+#: src/files_view.rs:619
+#: nucleo/src/files.rs:61
+msgid "Operación cancelada."
+msgstr ""
+
+#: src/files_view.rs:623
+#: src/image_sheet.rs:378
+msgid "Copia detenida"
+msgstr ""
+
+#: src/files_view.rs:624
+msgid "Traslado detenido"
+msgstr ""
+
+#: src/files_view.rs:625
+msgid "Eliminación detenida"
+msgstr ""
+
+#: src/files_view.rs:629
+#: src/files_view.rs:630
+#: src/image_sheet.rs:380
+#: src/sheets.rs:167
+msgid "No se ha podido completar"
+msgstr ""
+
+#: src/files_view.rs:631
+msgid "Terminado con incidencias"
+msgstr ""
+
+#: src/files_view.rs:657
+msgid "Preparando el traslado…"
+msgstr ""
+
+#: src/files_view.rs:657
+msgid "Preparando la copia…"
+msgstr ""
+
+#: src/files_view.rs:658
+msgid "Contando los archivos y comprobando el destino."
+msgstr ""
+
+#: src/files_view.rs:662
+#: src/files_view.rs:862
+#: src/sheets.rs:384
+#: src/sheets.rs:694
+#: src/tool_sheets.rs:232
+msgid "Cancelar"
+msgstr ""
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elemento a «{dest}»"
+msgstr ""
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elementos a «{dest}»"
+msgstr ""
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elemento a «{dest}»"
+msgstr ""
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elementos a «{dest}»"
+msgstr ""
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elemento"
+msgstr ""
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elementos"
+msgstr ""
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elemento"
+msgstr ""
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elementos"
+msgstr ""
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivo"
+msgstr ""
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivos"
+msgstr ""
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+msgid "Deteniendo…"
+msgstr ""
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+#: src/usage_view.rs:173
+msgid "Detener"
+msgstr ""
+
+#: src/files_view.rs:734
+#: src/files_view.rs:734
+msgid "{names} y {n} más"
+msgstr ""
+
+#: src/files_view.rs:744
+#: src/files_view.rs:1241
+#: src/overview.rs:331
+#: src/overview.rs:362
+#: src/sheets.rs:442
+msgid "Nombre"
+msgstr ""
+
+#: src/files_view.rs:771
+#: src/files_view.rs:995
+msgid "Nueva carpeta"
+msgstr ""
+
+#: src/files_view.rs:771
+msgid "Se creará en «{folder}»."
+msgstr ""
+
+#: src/files_view.rs:774
+#: src/sheets.rs:553
+msgid "Crear"
+msgstr ""
+
+#: src/files_view.rs:792
+#: src/files_view.rs:996
+#: src/sheets.rs:642
+#: src/sheets.rs:748
+msgid "Cambiar nombre"
+msgstr ""
+
+#: src/files_view.rs:792
+msgid "Nombre nuevo para «{name}»."
+msgstr ""
+
+#: src/files_view.rs:795
+#: src/sheets.rs:649
+msgid "Guardar"
+msgstr ""
+
+#: src/files_view.rs:815
+#: src/sheets.rs:659
+msgid "¿Eliminar «{name}»?"
+msgstr ""
+
+#: src/files_view.rs:816
+msgid "La carpeta se eliminará para siempre, con todo lo que contiene. No hay papelera: no se puede deshacer."
+msgstr ""
+
+#: src/files_view.rs:816
+msgid "Se eliminará para siempre. No hay papelera: no se puede deshacer."
+msgstr ""
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elemento?"
+msgstr ""
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elementos?"
+msgstr ""
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre, con todo lo que contienen las carpetas. No hay papelera: no se puede deshacer."
+msgstr ""
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre. No hay papelera: no se puede deshacer."
+msgstr ""
+
+#: src/files_view.rs:840
+msgid "«{name}» ya existe en el destino"
+msgstr ""
+
+#: src/files_view.rs:841
+msgid "{n} elemento ya existe en el destino"
+msgstr ""
+
+#: src/files_view.rs:841
+msgid "{n} elementos ya existen en el destino"
+msgstr ""
+
+#: src/files_view.rs:843
+msgid "En «{dest}» ya hay elementos con el mismo nombre. Reemplazar los sustituye (las carpetas se fusionan), Conservar ambos trae los nuevos con otro nombre y Omitir los deja como están."
+msgstr ""
+
+#: src/files_view.rs:853
+msgid "Conservar ambos"
+msgstr ""
+
+#: src/files_view.rs:856
+msgid "Reemplazar"
+msgstr ""
+
+#: src/files_view.rs:859
+msgid "Omitir"
+msgstr ""
+
+#: src/files_view.rs:993
+#: src/files_view.rs:1052
+msgid "Copiar"
+msgstr ""
+
+#: src/files_view.rs:993
+msgid "Copia lo seleccionado a la carpeta del otro panel"
+msgstr ""
+
+#: src/files_view.rs:994
+#: src/files_view.rs:1053
+msgid "Mover"
+msgstr ""
+
+#: src/files_view.rs:994
+msgid "Mueve lo seleccionado a la carpeta del otro panel"
+msgstr ""
+
+#: src/files_view.rs:995
+msgid "Crea una carpeta en el panel activo (Ctrl+N)"
+msgstr ""
+
+#: src/files_view.rs:996
+msgid "Cambia el nombre del elemento seleccionado (F2)"
+msgstr ""
+
+#: src/files_view.rs:997
+msgid "Elimina lo seleccionado para siempre (Supr)"
+msgstr ""
+
+#: src/files_view.rs:1038
+msgid "Mostrar ocultos (activado)"
+msgstr ""
+
+#: src/files_view.rs:1038
+#: src/files_view.rs:1057
+msgid "Mostrar ocultos"
+msgstr ""
+
+#: src/files_view.rs:1054
+msgid "Nueva carpeta…"
+msgstr ""
+
+#: src/files_view.rs:1101
+msgid "{n} elemento"
+msgstr ""
+
+#: src/files_view.rs:1101
+msgid "{n} elementos"
+msgstr ""
+
+#: src/files_view.rs:1102
+msgid "{n} elemento · {free} libres"
+msgstr ""
+
+#: src/files_view.rs:1102
+msgid "{n} elementos · {free} libres"
+msgstr ""
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionado de {total}"
+msgstr ""
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionados de {total}"
+msgstr ""
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionado de {total} · {free} libres"
+msgstr ""
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionados de {total} · {free} libres"
+msgstr ""
+
+#: src/files_view.rs:1170
+#: src/sheets.rs:606
+msgid "{size} libres"
+msgstr ""
+
+#: src/files_view.rs:1178
+msgid "Sin montar"
+msgstr ""
+
+#: src/files_view.rs:1180
+msgid "Montar «{name}»"
+msgstr ""
+
+#: src/files_view.rs:1218
+msgid "Subir un nivel (Retroceso)"
+msgstr ""
+
+#: src/files_view.rs:1242
+#: src/image_sheet.rs:263
+#: src/overview.rs:364
+#: src/overview.rs:432
+#: src/sheets.rs:547
+msgid "Tamaño"
+msgstr ""
+
+#: src/files_view.rs:1244
+msgid "Modificado"
+msgstr ""
+
+#: src/files_view.rs:1275
+#: src/usage_view.rs:330
+#: src/usage_view.rs:426
+msgid "Carpeta vacía"
+msgstr ""
+
+#: src/files_view.rs:1355
+msgid "Enlace simbólico"
+msgstr ""
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para abrir esta carpeta"
+msgstr ""
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para leer este archivo"
+msgstr ""
+
+#: src/image_sheet.rs:55
+msgid "«{name}» contiene un volumen cifrado o un grupo LVM abierto. Ciérralo o desactívalo antes de sobrescribir el disco."
+msgstr ""
+
+#: src/image_sheet.rs:73
+msgid ""
+"{error}\n"
+"Los volúmenes de este disco que estaban montados se han quedado desmontados."
+msgstr ""
+
+#: src/image_sheet.rs:127
+#: src/jobs.rs:134
+#: src/sectors.rs:105
+#: src/tool_sheets.rs:89
+#: src/tool_sheets.rs:581
+msgid "Esperando autorización…"
+msgstr ""
+
+#: src/image_sheet.rs:182
+#: src/image_sheet.rs:301
+msgid "El disco de destino ha cambiado o se ha desconectado. Vuelve a elegirlo."
+msgstr ""
+
+#: src/image_sheet.rs:229
+msgid "Guarda en un archivo una copia exacta de esta partición ({size}). Contiene solo la partición, no el disco entero ni su tabla de particiones."
+msgstr ""
+
+#: src/image_sheet.rs:231
+msgid "Guarda en un archivo una copia exacta del disco entero ({size}). Sirve como copia de seguridad o para restaurarla después en otro disco."
+msgstr ""
+
+#: src/image_sheet.rs:233
+msgid "Crear una imagen de «{name}»"
+msgstr ""
+
+#: src/image_sheet.rs:234
+msgid "Guardar en"
+msgstr ""
+
+#: src/image_sheet.rs:235
+#: src/image_sheet.rs:250
+msgid "Ningún archivo elegido"
+msgstr ""
+
+#: src/image_sheet.rs:236
+#: src/image_sheet.rs:251
+msgid "Elegir…"
+msgstr ""
+
+#: src/image_sheet.rs:238
+msgid "Guardar la imagen de disco"
+msgstr ""
+
+#: src/image_sheet.rs:248
+msgid "Restaurar una imagen en «{name}»"
+msgstr ""
+
+#: src/image_sheet.rs:248
+msgid "El contenido actual del disco ({size}) se sustituirá por el de la imagen. Esta acción no se puede deshacer."
+msgstr ""
+
+#: src/image_sheet.rs:249
+msgid "Imagen"
+msgstr ""
+
+#: src/image_sheet.rs:252
+msgid "Imagen que restaurar"
+msgstr ""
+
+#: src/image_sheet.rs:252
+#: src/sheets.rs:112
+#: src/sheets.rs:124
+msgid "Todos los archivos"
+msgstr ""
+
+#: src/image_sheet.rs:264
+msgid "{size} (el disco tiene {disk_size})"
+msgstr ""
+
+#: src/image_sheet.rs:272
+#: src/image_sheet.rs:306
+msgid "Verificar la copia al terminar"
+msgstr ""
+
+#: src/image_sheet.rs:276
+msgid "Clonar «{name}»"
+msgstr ""
+
+#: src/image_sheet.rs:276
+msgid "Copia el disco entero, sector a sector, en otro disco. Todo lo que haya en el disco de destino se perderá."
+msgstr ""
+
+#: src/image_sheet.rs:278
+msgid "Destino"
+msgstr ""
+
+#: src/image_sheet.rs:279
+msgid "Elige un disco"
+msgstr ""
+
+#: src/image_sheet.rs:321
+#: src/sheets.rs:708
+msgid "Restaurar"
+msgstr ""
+
+#: src/image_sheet.rs:322
+msgid "Clonar"
+msgstr ""
+
+#: src/image_sheet.rs:337
+msgid "Creando la imagen"
+msgstr ""
+
+#: src/image_sheet.rs:338
+msgid "Restaurando la imagen"
+msgstr ""
+
+#: src/image_sheet.rs:339
+msgid "Clonando el disco"
+msgstr ""
+
+#: src/image_sheet.rs:348
+msgid "Verificando · {done} de {total}"
+msgstr ""
+
+#: src/image_sheet.rs:350
+#: src/tool_sheets.rs:424
+msgid "{done} de {total}"
+msgstr ""
+
+#: src/image_sheet.rs:356
+msgid "{speed} MB/s · quedan {time}"
+msgstr ""
+
+#: src/image_sheet.rs:376
+msgid "La imagen incompleta se ha borrado."
+msgstr ""
+
+#: src/image_sheet.rs:376
+msgid "El disco de destino ha quedado a medias: su contenido no es válido."
+msgstr ""
+
+#: src/image_sheet.rs:381
+#: nucleo/src/imaging.rs:317
+msgid "Terminado"
+msgstr ""
+
+#: src/image_sheet.rs:381
+msgid "La copia se ha completado."
+msgstr ""
+
+#: src/image_sheet.rs:385
+#: src/sheets.rs:726
+msgid "Aceptar"
+msgstr ""
+
+#: src/jobs.rs:40
+msgid "No se pudo localizar el programa: {error}"
+msgstr ""
+
+#: src/jobs.rs:55
+msgid "No se pudo iniciar el proceso auxiliar."
+msgstr ""
+
+#: src/jobs.rs:140
+#: nucleo/src/imaging.rs:302
+msgid "Preparando…"
+msgstr ""
+
+#: src/main.rs:44
+msgid ""
+"{name} {version} — utilidad de discos\n"
+"\n"
+"Uso: disknova [opciones] [imagen]\n"
+"\n"
+"  imagen       Archivo de imagen de disco que se abre al arrancar\n"
+"  --demo       Muestra discos de demostración (no toca ningún disco real)\n"
+"  --version    Muestra la versión\n"
+"  --help       Muestra esta ayuda"
+msgstr ""
+
+#: src/overview.rs:13
+msgid "Sí"
+msgstr ""
+
+#: src/overview.rs:13
+msgid "No"
+msgstr ""
+
+#: src/overview.rs:27
+msgid "{size} ({count} bytes)"
+msgstr ""
+
+#: src/overview.rs:41
+msgid "Disco de demostración. Sirve para probar la aplicación: ninguna operación lo modifica."
+msgstr ""
+
+#: src/overview.rs:59
+#: src/overview.rs:152
+msgid "Espacio libre"
+msgstr ""
+
+#: src/overview.rs:59
+msgid "{size} sin asignar en {disk}"
+msgstr ""
+
+#: src/overview.rs:76
+msgid "En uso por el sistema"
+msgstr ""
+
+#: src/overview.rs:76
+msgid "Contiene el sistema que está en marcha: no se puede borrar ni desmontar desde aquí."
+msgstr ""
+
+#: src/overview.rs:80
+msgid "Montado"
+msgstr ""
+
+#: src/overview.rs:84
+#: src/overview.rs:336
+msgid "Solo lectura"
+msgstr ""
+
+#: src/overview.rs:87
+#: src/overview.rs:335
+msgid "Externo"
+msgstr ""
+
+#: src/overview.rs:112
+#: nucleo/src/model.rs:26
+msgid "Sin tabla de particiones"
+msgstr ""
+
+#: src/overview.rs:147
+#: src/overview.rs:264
+msgid "Libre"
+msgstr ""
+
+#: src/overview.rs:152
+msgid "Espacio libre (zona lógica)"
+msgstr ""
+
+#: src/overview.rs:255
+#: src/overview.rs:323
+msgid "Capacidad"
+msgstr ""
+
+#: src/overview.rs:257
+msgid "{percent} % usado"
+msgstr ""
+
+#: src/overview.rs:264
+msgid "Usado"
+msgstr ""
+
+#: src/overview.rs:264
+msgid "Total"
+msgstr ""
+
+#: src/overview.rs:317
+#: src/overview.rs:360
+#: src/overview.rs:392
+msgid "Dispositivo"
+msgstr ""
+
+#: src/overview.rs:318
+msgid "Modelo"
+msgstr ""
+
+#: src/overview.rs:319
+msgid "Número de serie"
+msgstr ""
+
+#: src/overview.rs:320
+msgid "Firmware"
+msgstr ""
+
+#: src/overview.rs:321
+msgid "Conexión"
+msgstr ""
+
+#: src/overview.rs:322
+msgid "Tipo"
+msgstr ""
+
+#: src/overview.rs:322
+#: nucleo/src/model.rs:49
+#: nucleo/src/model.rs:312
+msgid "Imagen de disco"
+msgstr ""
+
+#: src/overview.rs:322
+msgid "Disco duro (HDD)"
+msgstr ""
+
+#: src/overview.rs:322
+msgid "Estado sólido (SSD)"
+msgstr ""
+
+#: src/overview.rs:324
+#: src/sheets.rs:112
+msgid "Tabla de particiones"
+msgstr ""
+
+#: src/overview.rs:327
+msgid "Particiones"
+msgstr ""
+
+#: src/overview.rs:328
+msgid "Sin asignar"
+msgstr ""
+
+#: src/overview.rs:330
+#: src/overview.rs:361
+msgid "Sistema de archivos"
+msgstr ""
+
+#: src/overview.rs:332
+#: src/overview.rs:363
+msgid "Montado en"
+msgstr ""
+
+#: src/overview.rs:334
+msgid "Tamaño de sector"
+msgstr ""
+
+#: src/overview.rs:334
+msgid "{size} bytes"
+msgstr ""
+
+#: src/overview.rs:334
+msgid "{size} bytes (físico {physical})"
+msgstr ""
+
+#: src/overview.rs:338
+msgid "Archivo de imagen"
+msgstr ""
+
+#: src/overview.rs:340
+msgid "Información del disco"
+msgstr ""
+
+#: src/overview.rs:349
+msgid "Monta el volumen para ver cuánto espacio tiene ocupado."
+msgstr ""
+
+#: src/overview.rs:363
+msgid "Intercambio activo"
+msgstr ""
+
+#: src/overview.rs:365
+msgid "Tipo de partición"
+msgstr ""
+
+#: src/overview.rs:366
+msgid "Nombre de la partición"
+msgstr ""
+
+#: src/overview.rs:367
+msgid "Número"
+msgstr ""
+
+#: src/overview.rs:368
+msgid "{number} (lógica)"
+msgstr ""
+
+#: src/overview.rs:369
+msgid "{number} (extendida)"
+msgstr ""
+
+#: src/overview.rs:370
+msgid "{number} (primaria)"
+msgstr ""
+
+#: src/overview.rs:373
+#: src/overview.rs:433
+msgid "Inicio"
+msgstr ""
+
+#: src/overview.rs:373
+#: src/overview.rs:374
+#: src/overview.rs:433
+#: src/overview.rs:434
+msgid "{size} (sector {sector})"
+msgstr ""
+
+#: src/overview.rs:374
+#: src/overview.rs:434
+msgid "Fin"
+msgstr ""
+
+#: src/overview.rs:376
+msgid "UUID de la partición"
+msgstr ""
+
+#: src/overview.rs:379
+#: nucleo/src/model.rs:205
+msgid "Arranque"
+msgstr ""
+
+#: src/overview.rs:381
+msgid "Información del volumen"
+msgstr ""
+
+#: src/overview.rs:385
+msgid "Contiene"
+msgstr ""
+
+#: src/overview.rs:389
+msgid "Volumen cifrado abierto"
+msgstr ""
+
+#: src/overview.rs:390
+msgid "Volumen lógico LVM"
+msgstr ""
+
+#: src/overview.rs:396
+msgid "{size} · {fs} · montado en {path}"
+msgstr ""
+
+#: src/overview.rs:411
+msgid "Espacio sin asignar"
+msgstr ""
+
+#: src/overview.rs:412
+msgid "Puedes crear aquí una partición nueva o ampliar la partición anterior."
+msgstr ""
+
+#: src/overview.rs:435
+msgid "Zona"
+msgstr ""
+
+#: src/overview.rs:435
+msgid "Dentro de la partición extendida"
+msgstr ""
+
+#: src/overview.rs:435
+msgid "Primaria"
+msgstr ""
+
+#: src/overview.rs:437
+msgid "Información del hueco"
+msgstr ""
+
+#: src/sectors.rs:97
+msgid "Visor de sectores"
+msgstr ""
+
+#: src/sectors.rs:98
+msgid "Muestra el contenido en bruto de «{name}», byte a byte. Solo lectura."
+msgstr ""
+
+#: src/sectors.rs:108
+msgid "Leer sectores"
+msgstr ""
+
+#: src/sectors.rs:170
+msgid "Primer sector"
+msgstr ""
+
+#: src/sectors.rs:173
+msgid "Sector anterior (Re Pág)"
+msgstr ""
+
+#: src/sectors.rs:176
+msgid "Sector siguiente (Av Pág)"
+msgstr ""
+
+#: src/sectors.rs:179
+msgid "Último sector"
+msgstr ""
+
+#: src/sectors.rs:183
+msgid "Sector {number}"
+msgstr ""
+
+#: src/sectors.rs:184
+msgid "de {total} · {size} bytes · desplazamiento {offset}"
+msgstr ""
+
+#: src/sectors.rs:187
+msgid "Ir"
+msgstr ""
+
+#: src/sectors.rs:188
+msgid "Nº de sector"
+msgstr ""
+
+#: src/sectors.rs:195
+msgid "El último sector es el {number}."
+msgstr ""
+
+#: src/sectors.rs:196
+msgid "Escribe un número de sector (decimal, o hexadecimal con 0x)."
+msgstr ""
+
+#: src/sectors.rs:226
+msgid "Leyendo…"
+msgstr ""
+
+#: src/sheets.rs:112
+msgid "Copia de la tabla de particiones"
+msgstr ""
+
+#: src/sheets.rs:122
+msgid "Abrir imagen de disco"
+msgstr ""
+
+#: src/sheets.rs:133
+msgid "Guardar la tabla de particiones"
+msgstr ""
+
+#: src/sheets.rs:137
+msgid "Guardando la tabla de particiones…"
+msgstr ""
+
+#: src/sheets.rs:161
+msgid "Hecho"
+msgstr ""
+
+#: src/sheets.rs:163
+msgid "Operación terminada"
+msgstr ""
+
+#: src/sheets.rs:205
+msgid "El disco ha cambiado o se ha desconectado: la acción se ha cancelado."
+msgstr ""
+
+#: src/sheets.rs:264
+msgid "No se puede hacer"
+msgstr ""
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Ocultar detalles"
+msgstr ""
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Mostrar detalles"
+msgstr ""
+
+#: src/sheets.rs:314
+msgid "No desconectes el disco ni cierres la aplicación."
+msgstr ""
+
+#: src/sheets.rs:426
+msgid "El formato habitual de Linux. No se lee desde Windows ni macOS."
+msgstr ""
+
+#: src/sheets.rs:427
+msgid "Compatible con casi todo. Los archivos no pueden pasar de 4 GB."
+msgstr ""
+
+#: src/sheets.rs:428
+msgid "Para memorias y discos externos: funciona en Linux, Windows y macOS."
+msgstr ""
+
+#: src/sheets.rs:429
+msgid "El formato de Windows. Linux lo lee y escribe."
+msgstr ""
+
+#: src/sheets.rs:430
+msgid "Formato moderno de Linux con instantáneas y compresión."
+msgstr ""
+
+#: src/sheets.rs:431
+msgid "Formato de Linux pensado para archivos muy grandes."
+msgstr ""
+
+#: src/sheets.rs:432
+msgid "Memoria de intercambio para Linux."
+msgstr ""
+
+#: src/sheets.rs:433
+msgid "Se crea la partición vacía, sin formato."
+msgstr ""
+
+#: src/sheets.rs:444
+msgid "Sin nombre"
+msgstr ""
+
+#: src/sheets.rs:457
+msgid "Máximo {n} carácter"
+msgstr ""
+
+#: src/sheets.rs:457
+msgid "Máximo {n} caracteres"
+msgstr ""
+
+#: src/sheets.rs:491
+msgid "Mínimo {size}"
+msgstr ""
+
+#: src/sheets.rs:492
+msgid "Máximo {size}"
+msgstr ""
+
+#: src/sheets.rs:506
+msgid "¿Borrar «{name}»?"
+msgstr ""
+
+#: src/sheets.rs:506
+msgid "Se eliminarán todas las particiones y todos los datos del disco ({size}). Esta acción no se puede deshacer."
+msgstr ""
+
+#: src/sheets.rs:508
+#: src/sheets.rs:542
+#: src/sheets.rs:565
+msgid "Formato"
+msgstr ""
+
+#: src/sheets.rs:511
+msgid "El disco queda vacío: solo con la tabla de particiones, sin ninguna partición."
+msgstr ""
+
+#: src/sheets.rs:514
+msgid "Esquema"
+msgstr ""
+
+#: src/sheets.rs:521
+msgid "GPT es el esquema actual: recomendado salvo para equipos muy antiguos."
+msgstr ""
+
+#: src/sheets.rs:521
+msgid "MBR solo hace falta para equipos antiguos; admite hasta 2 TB."
+msgstr ""
+
+#: src/sheets.rs:528
+msgid "Borrar"
+msgstr ""
+
+#: src/sheets.rs:540
+msgid "Se creará en el espacio libre de «{name}» ({size} disponibles)."
+msgstr ""
+
+#: src/sheets.rs:563
+msgid "¿Formatear «{name}»?"
+msgstr ""
+
+#: src/sheets.rs:563
+msgid "Se borrará todo su contenido. Las demás particiones del disco no se tocan. Esta acción no se puede deshacer."
+msgstr ""
+
+#: src/sheets.rs:573
+msgid "No hay ningún formato disponible: faltan los programas que los crean. Pasa el ratón por cada formato de la lista para ver cuál instalar."
+msgstr ""
+
+#: src/sheets.rs:592
+msgid "Redimensionar «{name}»"
+msgstr ""
+
+#: src/sheets.rs:592
+msgid "Cambia el tamaño conservando los datos. Conviene tener una copia de seguridad antes de reducir una partición."
+msgstr ""
+
+#: src/sheets.rs:608
+msgid "Tamaño nuevo"
+msgstr ""
+
+#: src/sheets.rs:609
+msgid "Tamaño actual"
+msgstr ""
+
+#: src/sheets.rs:612
+msgid "{size} · {used} ocupados"
+msgstr ""
+
+#: src/sheets.rs:623
+msgid "Reducir mueve datos y puede tardar. No interrumpas la operación."
+msgstr ""
+
+#: src/sheets.rs:638
+msgid "Esta partición no tiene formato: el nombre se guarda en la tabla de particiones del disco."
+msgstr ""
+
+#: src/sheets.rs:640
+msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador de archivos."
+msgstr ""
+
+#: src/sheets.rs:675
+msgid "Primeros auxilios para «{name}»"
+msgstr ""
+
+#: src/sheets.rs:675
+msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
+msgstr ""
+
+#: src/sheets.rs:682
+msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
+msgstr ""
+
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr ""
+
+#: src/sheets.rs:691
+msgid "Reparar"
+msgstr ""
+
+#: src/sheets.rs:703
+msgid "¿Restaurar la tabla de particiones?"
+msgstr ""
+
+#: src/sheets.rs:703
+msgid "Se sustituirá la tabla de «{name}» por la guardada en {file}. Los datos no se mueven: si las particiones ya no están donde dice la copia, dejarán de ser accesibles."
+msgstr ""
+
+#: src/sheets.rs:737
+msgid "En la pestaña Archivos, los atajos de discos y particiones no actúan."
+msgstr ""
+
+#: src/sheets.rs:741
+msgid "Actualizar la lista de discos"
+msgstr ""
+
+#: src/sheets.rs:742
+msgid "Abrir una imagen de disco"
+msgstr ""
+
+#: src/sheets.rs:743
+msgid "Crear imagen del disco o de la partición seleccionada"
+msgstr ""
+
+#: src/sheets.rs:744
+msgid "Expulsar el disco o desconectar la imagen"
+msgstr ""
+
+#: src/sheets.rs:745
+msgid "Nueva partición (en Archivos, nueva carpeta)"
+msgstr ""
+
+#: src/sheets.rs:749
+msgid "Eliminar la partición (en Archivos, lo seleccionado)"
+msgstr ""
+
+#: src/sheets.rs:750
+msgid "Montar o desmontar"
+msgstr ""
+
+#: src/sheets.rs:752
+msgid "Resumen, Uso del espacio, Sectores y Archivos"
+msgstr ""
+
+#: src/sheets.rs:753
+msgid "Arriba · Abajo"
+msgstr ""
+
+#: src/sheets.rs:753
+msgid "Recorrer discos y particiones (en Archivos, la lista)"
+msgstr ""
+
+#: src/sheets.rs:754
+msgid "En Archivos, pasar al otro panel"
+msgstr ""
+
+#: src/sheets.rs:755
+msgid "Intro · Retroceso"
+msgstr ""
+
+#: src/sheets.rs:755
+msgid "En Archivos, entrar en la carpeta o subir un nivel"
+msgstr ""
+
+#: src/sheets.rs:756
+msgid "En Archivos, seleccionar todo"
+msgstr ""
+
+#: src/sheets.rs:757
+msgid "Re Pág · Av Pág"
+msgstr ""
+
+#: src/sheets.rs:757
+msgid "Sector anterior o siguiente"
+msgstr ""
+
+#: src/sheets.rs:758
+msgid "Cerrar la hoja abierta"
+msgstr ""
+
+#: src/sheets.rs:759
+msgid "Ver esta lista de atajos"
+msgstr ""
+
+#: src/sheets.rs:779
+#: src/sheets.rs:807
+#: src/tool_sheets.rs:197
+#: src/tool_sheets.rs:445
+#: src/tool_sheets.rs:569
+msgid "Cerrar"
+msgstr ""
+
+#: src/sheets.rs:799
+msgid "Versión {version}"
+msgstr ""
+
+#: src/sheets.rs:801
+msgid "Utilidad de discos para Linux: particiones, formato, imágenes de disco, diagnóstico y recuperación de archivos."
+msgstr ""
+
+#: src/sheets.rs:803
+msgid "Creado por Rafael Salas"
+msgstr ""
+
+#: src/sheets.rs:804
+msgid "Software libre bajo licencia MIT"
+msgstr ""
+
+#: src/sheets.rs:805
+msgid "No se conecta a Internet ni envía ningún dato."
+msgstr ""
+
+#: src/theme.rs:12
+msgid "Violeta"
+msgstr ""
+
+#: src/theme.rs:13
+msgid "Azul"
+msgstr ""
+
+#: src/theme.rs:14
+msgid "Turquesa"
+msgstr ""
+
+#: src/theme.rs:15
+msgid "Verde"
+msgstr ""
+
+#: src/theme.rs:16
+msgid "Naranja"
+msgstr ""
+
+#: src/theme.rs:17
+msgid "Rosa"
+msgstr ""
+
+#: src/tool_sheets.rs:78
+msgid "Para leer el estado de salud hace falta el programa «smartctl». {hint}"
+msgstr ""
+
+#: src/tool_sheets.rs:226
+msgid "Estado de salud de «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:226
+msgid "Leyendo el autodiagnóstico del disco…"
+msgstr ""
+
+#: src/tool_sheets.rs:239
+msgid "No se ha podido leer el estado de salud"
+msgstr ""
+
+#: src/tool_sheets.rs:243
+msgid "«{name}» no informa de su estado"
+msgstr ""
+
+#: src/tool_sheets.rs:248
+msgid "Buen estado: «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:249
+msgid "El disco avisa de un fallo: «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:250
+msgid "Estado de salud: «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:256
+#: nucleo/src/tools.rs:2749
+#: nucleo/src/tools.rs:2872
+#: nucleo/src/tools.rs:2966
+msgid "Temperatura"
+msgstr ""
+
+#: src/tool_sheets.rs:259
+msgid "Encendido"
+msgstr ""
+
+#: src/tool_sheets.rs:259
+msgid "{n} día"
+msgstr ""
+
+#: src/tool_sheets.rs:259
+msgid "{n} días"
+msgstr ""
+
+#: src/tool_sheets.rs:262
+msgid "Arranques"
+msgstr ""
+
+#: src/tool_sheets.rs:265
+#: nucleo/src/tools.rs:2873
+msgid "Desgaste"
+msgstr ""
+
+#: src/tool_sheets.rs:268
+msgid "Escrito"
+msgstr ""
+
+#: src/tool_sheets.rs:271
+msgid "Leído"
+msgstr ""
+
+#: src/tool_sheets.rs:274
+#: nucleo/src/tools.rs:2730
+msgid "Sectores reasignados"
+msgstr ""
+
+#: src/tool_sheets.rs:277
+msgid "Sectores pendientes"
+msgstr ""
+
+#: src/tool_sheets.rs:281
+msgid "Todos los atributos"
+msgstr ""
+
+#: src/tool_sheets.rs:301
+msgid "No se ha podido medir la velocidad"
+msgstr ""
+
+#: src/tool_sheets.rs:304
+msgid "Velocidad de lectura de «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:304
+msgid "Prueba terminada. Solo se ha leído: no se ha escrito nada en el disco."
+msgstr ""
+
+#: src/tool_sheets.rs:311
+msgid "Secuencial (1 MB)"
+msgstr ""
+
+#: src/tool_sheets.rs:312
+msgid "Aleatoria (4 KB)"
+msgstr ""
+
+#: src/tool_sheets.rs:313
+msgid "Operaciones"
+msgstr ""
+
+#: src/tool_sheets.rs:316
+msgid "No se ha podido evitar la caché del sistema: las cifras pueden salir más altas que las reales."
+msgstr ""
+
+#: src/tool_sheets.rs:339
+msgid "No se ha podido explorar la superficie"
+msgstr ""
+
+#: src/tool_sheets.rs:344
+msgid "Leyendo todo el disco para localizar zonas lentas o ilegibles. {done} de {total} · {speed} MB/s"
+msgstr ""
+
+#: src/tool_sheets.rs:348
+msgid "Se ha encontrado {n} sector ilegible. Conviene copiar los datos a otro disco cuanto antes."
+msgstr ""
+
+#: src/tool_sheets.rs:349
+msgid "Se han encontrado {n} sectores ilegibles. Conviene copiar los datos a otro disco cuanto antes."
+msgstr ""
+
+#: src/tool_sheets.rs:352
+msgid "Exploración detenida al {percent} %. En la parte leída no hay sectores ilegibles."
+msgstr ""
+
+#: src/tool_sheets.rs:354
+msgid "No se ha encontrado ningún sector ilegible."
+msgstr ""
+
+#: src/tool_sheets.rs:363
+msgid "Superficie de «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloque lento"
+msgstr ""
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloques lentos"
+msgstr ""
+
+#: src/tool_sheets.rs:403
+msgid "Sectores ilegibles (de {size} bytes): {list} y {extra} más"
+msgstr ""
+
+#: src/tool_sheets.rs:405
+msgid "Sectores ilegibles (de {size} bytes): {list}"
+msgstr ""
+
+#: src/tool_sheets.rs:424
+msgid "Guardando los archivos recuperados"
+msgstr ""
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivo guardado"
+msgstr ""
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivos guardados"
+msgstr ""
+
+#: src/tool_sheets.rs:431
+msgid "Están en {path}."
+msgstr ""
+
+#: src/tool_sheets.rs:438
+msgid "No se han podido guardar los archivos"
+msgstr ""
+
+#: src/tool_sheets.rs:453
+msgid "Volver a la lista"
+msgstr ""
+
+#: src/tool_sheets.rs:464
+msgid "Recuperar archivos de «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:464
+msgid "Busca en todo el volumen archivos borrados reconociéndolos por su contenido. No se recuperan los nombres ni las carpetas originales, y un archivo que estuviera fragmentado puede salir incompleto."
+msgstr ""
+
+#: src/tool_sheets.rs:465
+msgid "Tipos que buscar"
+msgstr ""
+
+#: src/tool_sheets.rs:481
+msgid "Buscar"
+msgstr ""
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivo encontrado"
+msgstr ""
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivos encontrados"
+msgstr ""
+
+#: src/tool_sheets.rs:498
+msgid "Buscando en «{name}»"
+msgstr ""
+
+#: src/tool_sheets.rs:506
+msgid "No se ha podido buscar"
+msgstr ""
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivo encontrado."
+msgstr ""
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivos encontrados."
+msgstr ""
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloque no se ha podido leer."
+msgstr ""
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloques no se han podido leer."
+msgstr ""
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivo recuperable"
+msgstr ""
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivos recuperables"
+msgstr ""
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivo · {size}"
+msgstr ""
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivos · {size}"
+msgstr ""
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivo · {size}"
+msgstr ""
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivos · {size}"
+msgstr ""
+
+#: src/tool_sheets.rs:566
+msgid "Guardar en…"
+msgstr ""
+
+#: src/tool_sheets.rs:606
+msgid "Carpeta donde guardar los archivos recuperados"
+msgstr ""
+
+#: src/tool_sheets.rs:612
+msgid "El disco ya no está abierto. Repite la búsqueda."
+msgstr ""
+
+#: src/usage_view.rs:131
+msgid "¿Qué ocupa el espacio?"
+msgstr ""
+
+#: src/usage_view.rs:132
+msgid "Analiza {path} para ver el tamaño de cada carpeta."
+msgstr ""
+
+#: src/usage_view.rs:134
+msgid "Analizar"
+msgstr ""
+
+#: src/usage_view.rs:140
+msgid "Selecciona un volumen montado"
+msgstr ""
+
+#: src/usage_view.rs:141
+msgid "El análisis recorre las carpetas del volumen, así que tiene que estar montado."
+msgstr ""
+
+#: src/usage_view.rs:148
+msgid "Elegir una carpeta…"
+msgstr ""
+
+#: src/usage_view.rs:149
+msgid "Carpeta que analizar"
+msgstr ""
+
+#: src/usage_view.rs:164
+msgid "Analizando…"
+msgstr ""
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivo"
+msgstr ""
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivos"
+msgstr ""
+
+#: src/usage_view.rs:168
+msgid "{n} carpeta"
+msgstr ""
+
+#: src/usage_view.rs:168
+msgid "{n} carpetas"
+msgstr ""
+
+#: src/usage_view.rs:225
+msgid "{size} · {files} · análisis parcial"
+msgstr ""
+
+#: src/usage_view.rs:227
+msgid "{size} · {files} · {errors} sin permiso"
+msgstr ""
+
+#: src/usage_view.rs:280
+msgid "Analizar de nuevo"
+msgstr ""
+
+#: src/usage_view.rs:286
+msgid "Abrir esta carpeta en el explorador de archivos"
+msgstr ""
+
+#: src/usage_view.rs:289
+msgid "Subir un nivel"
+msgstr ""
+
+#: src/usage_view.rs:292
+msgid "Cerrar el análisis"
+msgstr ""
+
+#: src/usage_view.rs:340
+msgid "Archivos de esta carpeta"
+msgstr ""
+
+#: src/usage_view.rs:341
+msgid "Otras carpetas"
+msgstr ""
+
+#: src/usage_view.rs:391
+msgid "Carpetas"
+msgstr ""
+
+#: src/usage_view.rs:391
+msgid "Grandes"
+msgstr ""
+
+#: src/usage_view.rs:391
+msgid "Tipos"
+msgstr ""
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivo más pequeño"
+msgstr ""
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivos más pequeños"
+msgstr ""
+
+#: src/usage_view.rs:434
+msgid "Pulsa para abrir su carpeta"
+msgstr ""
+
+#: src/usage_view.rs:439
+msgid "No hay archivos"
+msgstr ""
+
+#: src/usage_view.rs:445
+msgid "Sin extensión"
+msgstr ""
+
+#: nucleo/src/files.rs:63
+#: nucleo/src/tools.rs:329
+msgid "Se ha producido un error interno y la tarea no ha podido terminar."
+msgstr ""
+
+#: nucleo/src/files.rs:94
+#: nucleo/src/imaging.rs:1061
+msgid "La carpeta «{dir}» no existe."
+msgstr ""
+
+#: nucleo/src/files.rs:95
+msgid "No tienes permiso para ver la carpeta «{dir}»."
+msgstr ""
+
+#: nucleo/src/files.rs:96
+#: nucleo/src/imaging.rs:1060
+msgid "«{dir}» no es una carpeta."
+msgstr ""
+
+#: nucleo/src/files.rs:97
+msgid "No se puede abrir la carpeta «{dir}»: {reason}."
+msgstr ""
+
+#: nucleo/src/files.rs:269
+msgid "Escribe un nombre."
+msgstr ""
+
+#: nucleo/src/files.rs:272
+msgid "«.» y «..» no se pueden usar como nombre."
+msgstr ""
+
+#: nucleo/src/files.rs:275
+msgid "El nombre no puede contener una barra («/»)."
+msgstr ""
+
+#: nucleo/src/files.rs:278
+msgid "El nombre contiene un carácter que no está permitido."
+msgstr ""
+
+#: nucleo/src/files.rs:281
+msgid "El nombre es demasiado largo."
+msgstr ""
+
+#: nucleo/src/files.rs:292
+#: nucleo/src/files.rs:309
+msgid "Ya existe un elemento llamado «{name}» en esta carpeta."
+msgstr ""
+
+#: nucleo/src/files.rs:293
+msgid "No se ha podido crear la carpeta «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/files.rs:302
+msgid "«{path}» no se puede renombrar."
+msgstr ""
+
+#: nucleo/src/files.rs:308
+msgid "No se ha podido cambiar el nombre de «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/files.rs:408
+#: nucleo/src/ops.rs:1310
+msgid "no tienes permiso"
+msgstr ""
+
+#: nucleo/src/files.rs:409
+msgid "ya no existe"
+msgstr ""
+
+#: nucleo/src/files.rs:410
+msgid "no queda espacio libre"
+msgstr ""
+
+#: nucleo/src/files.rs:411
+msgid "has agotado tu cuota de espacio"
+msgstr ""
+
+#: nucleo/src/files.rs:412
+msgid "el sistema de archivos es de solo lectura"
+msgstr ""
+
+#: nucleo/src/files.rs:413
+msgid "el nombre o la ruta son demasiado largos"
+msgstr ""
+
+#: nucleo/src/files.rs:414
+msgid "la carpeta no está vacía"
+msgstr ""
+
+#: nucleo/src/files.rs:415
+msgid "ya existe un elemento con ese nombre"
+msgstr ""
+
+#: nucleo/src/files.rs:416
+msgid "está en uso"
+msgstr ""
+
+#: nucleo/src/files.rs:417
+msgid "el disco ha dado un error de lectura o de escritura"
+msgstr ""
+
+#: nucleo/src/files.rs:418
+msgid "es demasiado grande para el sistema de archivos de destino"
+msgstr ""
+
+#: nucleo/src/files.rs:419
+msgid "hay demasiados enlaces simbólicos encadenados"
+msgstr ""
+
+#: nucleo/src/files.rs:420
+msgid "el sistema de archivos no admite ese nombre o esa operación"
+msgstr ""
+
+#: nucleo/src/files.rs:421
+msgid "una parte de la ruta no es una carpeta"
+msgstr ""
+
+#: nucleo/src/files.rs:422
+#: nucleo/src/ops.rs:1314
+msgid "es una carpeta"
+msgstr ""
+
+#: nucleo/src/files.rs:423
+msgid "hay demasiados archivos abiertos"
+msgstr ""
+
+#: nucleo/src/files.rs:424
+msgid "no queda memoria"
+msgstr ""
+
+#: nucleo/src/files.rs:425
+msgid "está en otro sistema de archivos"
+msgstr ""
+
+#: nucleo/src/files.rs:426
+msgid "es un programa que se está ejecutando"
+msgstr ""
+
+#: nucleo/src/files.rs:427
+msgid "error {code} del sistema"
+msgstr ""
+
+#: nucleo/src/files.rs:428
+msgid "error inesperado del sistema"
+msgstr ""
+
+#: nucleo/src/files.rs:474
+msgid "No hay ningún elemento seleccionado."
+msgstr ""
+
+#: nucleo/src/files.rs:477
+msgid "La carpeta de destino «{dest}» no existe."
+msgstr ""
+
+#: nucleo/src/files.rs:478
+#: nucleo/src/files.rs:483
+msgid "No se puede usar «{dest}» como destino: {reason}."
+msgstr ""
+
+#: nucleo/src/files.rs:481
+msgid "El destino «{dest}» no es una carpeta."
+msgstr ""
+
+#: nucleo/src/files.rs:486
+msgid "El destino «{dest}» es de solo lectura: no se puede escribir en él."
+msgstr ""
+
+#: nucleo/src/files.rs:489
+#: nucleo/src/tools.rs:2486
+msgid "No tienes permiso para escribir en «{dest}»."
+msgstr ""
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede mover."
+msgstr ""
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede copiar."
+msgstr ""
+
+#: nucleo/src/files.rs:501
+msgid "«{item}» ya no existe."
+msgstr ""
+
+#: nucleo/src/files.rs:502
+msgid "No se puede leer «{item}»: {reason}."
+msgstr ""
+
+#: nucleo/src/files.rs:505
+msgid "No se puede mover la carpeta «{name}» dentro de sí misma."
+msgstr ""
+
+#: nucleo/src/files.rs:505
+msgid "No se puede copiar la carpeta «{name}» dentro de sí misma."
+msgstr ""
+
+#: nucleo/src/files.rs:509
+msgid "«{name}» ya está en la carpeta de destino."
+msgstr ""
+
+#: nucleo/src/files.rs:533
+msgid "No hay espacio suficiente en el destino: hacen falta {needed} y quedan {free} libres."
+msgstr ""
+
+#: nucleo/src/files.rs:764
+msgid "No se ha podido iniciar la tarea: el sistema no permite crear más hilos."
+msgstr ""
+
+#: nucleo/src/files.rs:823
+msgid "«{path}»: {reason}"
+msgstr ""
+
+#: nucleo/src/files.rs:858
+msgid "No se ha copiado nada."
+msgstr ""
+
+#: nucleo/src/files.rs:859
+msgid "Se ha copiado {n} elemento."
+msgstr ""
+
+#: nucleo/src/files.rs:859
+msgid "Se han copiado {n} elementos."
+msgstr ""
+
+#: nucleo/src/files.rs:860
+msgid "No se ha movido nada."
+msgstr ""
+
+#: nucleo/src/files.rs:861
+msgid "Se ha movido {n} elemento."
+msgstr ""
+
+#: nucleo/src/files.rs:861
+msgid "Se han movido {n} elementos."
+msgstr ""
+
+#: nucleo/src/files.rs:862
+msgid "No se ha eliminado nada."
+msgstr ""
+
+#: nucleo/src/files.rs:863
+msgid "Se ha eliminado {n} elemento."
+msgstr ""
+
+#: nucleo/src/files.rs:863
+msgid "Se han eliminado {n} elementos."
+msgstr ""
+
+#: nucleo/src/files.rs:870
+msgid "La operación se ha detenido antes de terminar."
+msgstr ""
+
+#: nucleo/src/files.rs:874
+msgid "{n} se ha dejado como estaba porque ya existía en el destino."
+msgstr ""
+
+#: nucleo/src/files.rs:874
+msgid "{n} se han dejado como estaban porque ya existían en el destino."
+msgstr ""
+
+#: nucleo/src/files.rs:877
+msgid "{n} elemento no se ha podido tratar."
+msgstr ""
+
+#: nucleo/src/files.rs:877
+msgid "{n} elementos no se han podido tratar."
+msgstr ""
+
+#: nucleo/src/files.rs:904
+#: nucleo/src/files.rs:1068
+msgid "La carpeta de destino «{dest}» ya no está disponible."
+msgstr ""
+
+#: nucleo/src/files.rs:929
+msgid "no es un elemento que se pueda copiar o mover"
+msgstr ""
+
+#: nucleo/src/files.rs:935
+#: nucleo/src/files.rs:997
+#: nucleo/src/files.rs:1033
+#: nucleo/src/files.rs:1245
+msgid "no se ha podido leer ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:940
+msgid "una carpeta no se puede copiar ni mover dentro de sí misma"
+msgstr ""
+
+#: nucleo/src/files.rs:944
+msgid "hay demasiados elementos con ese nombre en el destino"
+msgstr ""
+
+#: nucleo/src/files.rs:947
+msgid "ya está en la carpeta de destino"
+msgstr ""
+
+#: nucleo/src/files.rs:1018
+msgid "es una tubería y no se copia"
+msgstr ""
+
+#: nucleo/src/files.rs:1020
+msgid "es un socket y no se copia"
+msgstr ""
+
+#: nucleo/src/files.rs:1022
+msgid "es un archivo de dispositivo y no se copia"
+msgstr ""
+
+#: nucleo/src/files.rs:1040
+msgid "no se ha podido escribir en el destino ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1054
+msgid "el origen y el destino son el mismo elemento y se deja como está"
+msgstr ""
+
+#: nucleo/src/files.rs:1057
+msgid "su destino es la propia carpeta de origen y se deja como está"
+msgstr ""
+
+#: nucleo/src/files.rs:1087
+msgid "no se ha podido crear la carpeta en el destino ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1101
+#: nucleo/src/files.rs:1300
+msgid "no se ha podido leer entera ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1108
+#: nucleo/src/files.rs:1290
+msgid "no se ha podido abrir ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1158
+msgid "ha cambiado mientras se copiaba y ya no es un archivo normal"
+msgstr ""
+
+#: nucleo/src/files.rs:1269
+msgid "no se ha quitado del origen porque no se pudo copiar entero"
+msgstr ""
+
+#: nucleo/src/files.rs:1278
+msgid "no se ha podido mover ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1310
+msgid "su contenido se ha movido, pero la carpeta no se ha podido quitar ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1324
+msgid "se ha copiado, pero no se ha podido quitar del origen ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1332
+msgid "se ha copiado, pero no se ha podido quitar del origen"
+msgstr ""
+
+#: nucleo/src/files.rs:1375
+#: nucleo/src/files.rs:1395
+#: nucleo/src/files.rs:1492
+msgid "no se ha podido eliminar ({reason})"
+msgstr ""
+
+#: nucleo/src/files.rs:1406
+msgid "es otro sistema de archivos montado aquí y no se toca"
+msgstr ""
+
+#: nucleo/src/files.rs:1420
+msgid "ha cambiado mientras se eliminaba y se deja como está"
+msgstr ""
+
+#: nucleo/src/files.rs:1457
+msgid "en el destino ya hay un archivo con ese nombre y no se sustituye por una carpeta"
+msgstr ""
+
+#: nucleo/src/files.rs:1459
+msgid "en el destino ya hay una carpeta con ese nombre y no se sustituye por un archivo"
+msgstr ""
+
+#: nucleo/src/files.rs:1466
+msgid "El destino se ha quedado sin espacio libre."
+msgstr ""
+
+#: nucleo/src/files.rs:1467
+msgid "Has agotado tu cuota de espacio en el destino."
+msgstr ""
+
+#: nucleo/src/files.rs:1468
+msgid "El destino es de solo lectura: no se puede escribir en él."
+msgstr ""
+
+#: nucleo/src/files.rs:1489
+msgid "no es un elemento que se pueda eliminar"
+msgstr ""
+
+#: nucleo/src/files.rs:1491
+msgid "su nombre no es válido"
+msgstr ""
+
+#: nucleo/src/files.rs:1499
+msgid "la raíz del sistema no se puede eliminar"
+msgstr ""
+
+#: nucleo/src/files.rs:1503
+msgid "es tu carpeta personal y no se puede eliminar entera"
+msgstr ""
+
+#: nucleo/src/files.rs:1506
+msgid "contiene tu carpeta personal y no se puede eliminar"
+msgstr ""
+
+#: nucleo/src/files.rs:1510
+msgid "es un punto de montaje: desmonta el volumen en lugar de eliminarlo"
+msgstr ""
+
+#: nucleo/src/helper.rs:85
+msgid "Se ha perdido la conexión con el proceso auxiliar. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr ""
+
+#: nucleo/src/helper.rs:99
+#: nucleo/src/helper.rs:109
+msgid "búfer de control insuficiente"
+msgstr ""
+
+#: nucleo/src/helper.rs:178
+#: nucleo/src/helper.rs:216
+msgid "mensaje incompleto"
+msgstr ""
+
+#: nucleo/src/helper.rs:189
+#: nucleo/src/helper.rs:212
+msgid "mensaje demasiado grande"
+msgstr ""
+
+#: nucleo/src/helper.rs:252
+msgid "No se pudieron generar datos aleatorios (/dev/urandom): {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:275
+msgid "[…salida anterior omitida…]"
+msgstr ""
+
+#: nucleo/src/helper.rs:306
+msgid "Argumentos del proceso auxiliar no válidos."
+msgstr ""
+
+#: nucleo/src/helper.rs:331
+msgid "La variable PKEXEC_UID no contiene un usuario válido."
+msgstr ""
+
+#: nucleo/src/helper.rs:341
+msgid "El otro extremo del canal no es el usuario que ha pedido la autorización."
+msgstr ""
+
+#: nucleo/src/helper.rs:348
+msgid "La entrada del proceso auxiliar no es el canal de la aplicación. Este modo solo lo usa la propia aplicación."
+msgstr ""
+
+#: nucleo/src/helper.rs:355
+msgid "No se pudo comprobar quién está al otro lado del canal: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:357
+msgid "No se pudo abrir /dev/null: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:361
+msgid "No se pudo cerrar la entrada estándar: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:390
+msgid "No se pudo preparar una carpeta de trabajo vacía para el proceso auxiliar: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:396
+msgid "No se pudo saludar a la aplicación: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:400
+msgid "respuesta inesperada"
+msgstr ""
+
+#: nucleo/src/helper.rs:401
+msgid "La aplicación ha rechazado la conexión: {reason}"
+msgstr ""
+
+#: nucleo/src/helper.rs:403
+#: nucleo/src/helper.rs:914
+msgid "La aplicación ha cerrado la conexión."
+msgstr ""
+
+#: nucleo/src/helper.rs:404
+msgid "La aplicación no ha respondido al saludo: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:417
+msgid "Petición ilegible."
+msgstr ""
+
+#: nucleo/src/helper.rs:434
+msgid "Idioma desconocido."
+msgstr ""
+
+#: nucleo/src/helper.rs:437
+msgid "Petición desconocida."
+msgstr ""
+
+#: nucleo/src/helper.rs:449
+#: nucleo/src/helper.rs:713
+#: nucleo/src/helper.rs:862
+msgid "El programa «{name}» no está permitido."
+msgstr ""
+
+#: nucleo/src/helper.rs:451
+msgid "El programa «{name}» no está instalado."
+msgstr ""
+
+#: nucleo/src/helper.rs:453
+msgid "«{name}» no es un programa binario, así que no se puede ejecutar con privilegios."
+msgstr ""
+
+#: nucleo/src/helper.rs:681
+msgid "Esa forma de usar «{program}» no está permitida."
+msgstr ""
+
+#: nucleo/src/helper.rs:696
+msgid "«{path}» no es un disco de /dev, así que no se puede usar con «{program}»."
+msgstr ""
+
+#: nucleo/src/helper.rs:699
+#: nucleo/src/helper.rs:958
+msgid "La ruta «{path}» no es válida."
+msgstr ""
+
+#: nucleo/src/helper.rs:716
+msgid "El argumento «{arg}» no es válido: no se admiten rutas con «..»."
+msgstr ""
+
+#: nucleo/src/helper.rs:804
+#: nucleo/src/helper.rs:1133
+msgid "No se pudo ejecutar {program}: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:851
+msgid "No se pudo esperar a {program}: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:859
+msgid "Falta el nombre del programa."
+msgstr ""
+
+#: nucleo/src/helper.rs:871
+#: nucleo/src/helper.rs:875
+msgid "Los argumentos del programa no son válidos."
+msgstr ""
+
+#: nucleo/src/helper.rs:880
+msgid "La entrada del programa no es válida."
+msgstr ""
+
+#: nucleo/src/helper.rs:942
+#: nucleo/src/helper.rs:962
+msgid "Solo se pueden abrir con privilegios los discos de /dev, y «{path}» no lo es."
+msgstr ""
+
+#: nucleo/src/helper.rs:970
+msgid "Falta la ruta del dispositivo."
+msgstr ""
+
+#: nucleo/src/helper.rs:998
+msgid "Has cancelado la autorización. Sin ella no se pueden hacer cambios en los discos."
+msgstr ""
+
+#: nucleo/src/helper.rs:999
+msgid "No hay ningún agente de autenticación en esta sesión, así que no se puede pedir la contraseña de administrador. Inicia sesión en un escritorio gráfico o instala un agente de polkit y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1000
+msgid "No se ha concedido la autorización: la contraseña no es correcta o tu usuario no tiene permisos de administrador."
+msgstr ""
+
+#: nucleo/src/helper.rs:1001
+msgid "No se ha concedido la autorización de administrador. Detalle: {detail}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1004
+msgid "El proceso auxiliar no se ha podido iniciar (código {code})."
+msgstr ""
+
+#: nucleo/src/helper.rs:1005
+msgid "El proceso auxiliar no se ha podido iniciar (código {code}). Detalle: {detail}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1006
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal)."
+msgstr ""
+
+#: nucleo/src/helper.rs:1007
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal). Detalle: {detail}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1096
+msgid "No se encuentra el ejecutable de la aplicación ({path}): {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1101
+msgid "No se puede pedir la autorización de administrador porque falta el programa «pkexec». Instala el paquete «pkexec» (o «policykit-1») y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1116
+msgid "No se pudo preparar la comunicación con el proceso auxiliar: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1169
+msgid "El proceso auxiliar ha cerrado la comunicación sin identificarse. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1183
+msgid "No se pudo comprobar el estado del proceso auxiliar: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1188
+msgid "No se ha recibido la autorización a tiempo. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1277
+msgid "El proceso auxiliar ha dado una respuesta inesperada. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr ""
+
+#: nucleo/src/helper.rs:1298
+msgid "El proceso auxiliar no ha respondido. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1299
+msgid "El proceso auxiliar ha respondido algo que no se entiende, así que se ha descartado. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1300
+msgid "No se pudo establecer la comunicación con el proceso auxiliar: {error}"
+msgstr ""
+
+#: nucleo/src/helper.rs:1311
+msgid "El proceso auxiliar no se ha identificado correctamente, así que se ha descartado por seguridad. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/helper.rs:1312
+msgid "identificación incorrecta"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "ene"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "feb"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "mar"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "abr"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "may"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "jun"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "jul"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "ago"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "sep"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "oct"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "nov"
+msgstr ""
+
+#: nucleo/src/i18n.rs:552
+msgid "dic"
+msgstr ""
+
+#: nucleo/src/i18n.rs:564
+msgid "{day} {month} {year} {time}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:64
+msgid "No se ha guardado ninguna imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:65
+msgid "La imagen que ya existía con ese nombre no se ha tocado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:66
+msgid "No se ha escrito nada en el disco de destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:68
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a restaurarlo o lo borres."
+msgstr ""
+
+#: nucleo/src/imaging.rs:70
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a clonarlo o lo borres."
+msgstr ""
+
+#: nucleo/src/imaging.rs:71
+msgid "Verificación cancelada. La copia se ha escrito completa en el disco de destino, pero no se ha comprobado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:89
+msgid "Copiando"
+msgstr ""
+
+#: nucleo/src/imaging.rs:90
+msgid "Sincronizando"
+msgstr ""
+
+#: nucleo/src/imaging.rs:91
+msgid "Verificando"
+msgstr ""
+
+#: nucleo/src/imaging.rs:307
+msgid "Ha ocurrido un error interno y la operación se ha interrumpido. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/imaging.rs:322
+msgid "Cancelado"
+msgstr ""
+
+#: nucleo/src/imaging.rs:326
+msgid "Error"
+msgstr ""
+
+#: nucleo/src/imaging.rs:335
+#: nucleo/src/imaging.rs:1050
+msgid "El origen está vacío: no hay nada que guardar."
+msgstr ""
+
+#: nucleo/src/imaging.rs:345
+#: nucleo/src/imaging.rs:1069
+msgid "«{}» no es un archivo normal. Elige otro nombre para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:348
+msgid "El archivo de destino es el mismo que el origen. Elige otro nombre para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:359
+msgid "Creando la imagen…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:362
+msgid "Guardando los últimos datos de la imagen…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:372
+msgid "Imagen creada: {size} guardados en «{path}»."
+msgstr ""
+
+#: nucleo/src/imaging.rs:412
+msgid "Ya hay otra copia en marcha que está guardando «{}». Espera a que termine o elige otro nombre."
+msgstr ""
+
+#: nucleo/src/imaging.rs:415
+msgid "No se puede usar «{}» como archivo provisional porque no es un archivo normal. Elige otro nombre para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:441
+msgid "«{}» es una carpeta, no un archivo de imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:443
+msgid "«{}» no es un archivo de imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:465
+msgid "La imagen «{}» está vacía."
+msgstr ""
+
+#: nucleo/src/imaging.rs:479
+msgid "«{path}» está comprimida ({kind}). Descomprímela primero y elige el archivo de imagen resultante."
+msgstr ""
+
+#: nucleo/src/imaging.rs:484
+msgid "«{path}» es un disco de máquina virtual ({kind}), no una copia directa de un disco. Conviértelo antes a una imagen sin formato (.img) y elige el archivo resultante."
+msgstr ""
+
+#: nucleo/src/imaging.rs:502
+msgid "Escribiendo la imagen en el disco…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:505
+#: nucleo/src/imaging.rs:551
+msgid "Sincronizando: terminando de escribir en el disco…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:511
+msgid "Verificando lo escrito…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:513
+msgid "Imagen restaurada y verificada: {} escritos en el disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:515
+msgid "Imagen restaurada: {} escritos en el disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:524
+#: nucleo/src/imaging.rs:1167
+msgid "El disco de origen está vacío: no hay nada que copiar."
+msgstr ""
+
+#: nucleo/src/imaging.rs:530
+msgid "El disco de origen ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/imaging.rs:538
+#: nucleo/src/imaging.rs:1200
+msgid "Los dos discos usan sectores de distinto tamaño ({source} y {target} bytes), así que una copia exacta no funcionaría en el destino. Crea las particiones en el disco nuevo y copia los archivos."
+msgstr ""
+
+#: nucleo/src/imaging.rs:548
+msgid "Copiando el disco…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:555
+msgid "Verificando la copia…"
+msgstr ""
+
+#: nucleo/src/imaging.rs:557
+msgid "Disco clonado y verificado: {} copiados."
+msgstr ""
+
+#: nucleo/src/imaging.rs:559
+msgid "Disco clonado: {} copiados."
+msgstr ""
+
+#: nucleo/src/imaging.rs:569
+msgid "El disco de destino informa de un tamaño de sector no admitido ({sector} bytes)."
+msgstr ""
+
+#: nucleo/src/imaging.rs:579
+msgid "El origen y el destino son el mismo. Elige un disco de destino distinto."
+msgstr ""
+
+#: nucleo/src/imaging.rs:586
+msgid "El origen y el destino usan el mismo archivo de imagen. Elige un disco de destino distinto."
+msgstr ""
+
+#: nucleo/src/imaging.rs:592
+msgid "El disco de destino ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/imaging.rs:598
+msgid "El disco de destino ha cambiado (su tamaño de sector es {actual} bytes y se esperaban {expected}). Actualiza la lista de discos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/imaging.rs:604
+msgid "La imagen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:606
+msgid "El disco de origen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:612
+msgid "La imagen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:614
+msgid "El disco de origen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:704
+msgid "La verificación ha fallado: lo escrito no coincide con el origen a partir del byte {byte} (sector {sector}). El disco de destino puede estar dañado o ser defectuoso; si el origen estaba en uso durante la copia, desmóntalo y repite la operación."
+msgstr ""
+
+#: nucleo/src/imaging.rs:737
+msgid "El disco de origen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr ""
+
+#: nucleo/src/imaging.rs:738
+msgid "El archivo de imagen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr ""
+
+#: nucleo/src/imaging.rs:739
+msgid "El disco de destino se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr ""
+
+#: nucleo/src/imaging.rs:770
+msgid "Error de escritura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:771
+msgid "Error de escritura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:772
+msgid "Error de escritura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:776
+msgid "Error de lectura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:777
+msgid "Error de lectura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:778
+msgid "Error de lectura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr ""
+
+#: nucleo/src/imaging.rs:783
+msgid "No queda espacio libre en el disco de origen. Libera espacio o elige otro destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:784
+msgid "No queda espacio libre en el archivo de imagen. Libera espacio o elige otro destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:785
+msgid "No queda espacio libre en el disco de destino. Libera espacio o elige otro destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:788
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de origen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:789
+msgid "Se ha alcanzado la cuota de disco al escribir en el archivo de imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:790
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:792
+msgid "El archivo supera el tamaño máximo que admite el sistema de archivos de destino (en FAT32, 4 GB). Elige un destino con exFAT, NTFS o ext4."
+msgstr ""
+
+#: nucleo/src/imaging.rs:794
+msgid "El disco de origen se ha desconectado durante la operación."
+msgstr ""
+
+#: nucleo/src/imaging.rs:795
+msgid "El archivo de imagen se ha desconectado durante la operación."
+msgstr ""
+
+#: nucleo/src/imaging.rs:796
+msgid "El disco de destino se ha desconectado durante la operación."
+msgstr ""
+
+#: nucleo/src/imaging.rs:801
+msgid "No hay permiso para escribir en el disco de origen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:802
+msgid "No hay permiso para escribir en el archivo de imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:803
+msgid "No hay permiso para escribir en el disco de destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:807
+msgid "No hay permiso para leer del disco de origen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:808
+msgid "No hay permiso para leer del archivo de imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:809
+msgid "No hay permiso para leer del disco de destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:814
+msgid "El disco de origen es de solo lectura."
+msgstr ""
+
+#: nucleo/src/imaging.rs:815
+msgid "El archivo de imagen es de solo lectura."
+msgstr ""
+
+#: nucleo/src/imaging.rs:816
+msgid "El disco de destino es de solo lectura."
+msgstr ""
+
+#: nucleo/src/imaging.rs:821
+msgid "Error de escritura en el disco de origen: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:822
+msgid "Error de escritura en el archivo de imagen: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:823
+msgid "Error de escritura en el disco de destino: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:827
+msgid "Error de lectura en el disco de origen: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:828
+msgid "Error de lectura en el archivo de imagen: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:829
+msgid "Error de lectura en el disco de destino: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:839
+msgid "No tienes permiso para guardar «{path}». Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/imaging.rs:840
+msgid "La carpeta de «{path}» no existe."
+msgstr ""
+
+#: nucleo/src/imaging.rs:841
+msgid "No se puede guardar «{path}»: el destino es de solo lectura."
+msgstr ""
+
+#: nucleo/src/imaging.rs:842
+msgid "No queda espacio libre en el destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:843
+msgid "«{path}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:844
+msgid "No se pudo crear «{path}»: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:851
+msgid "No se encuentra la imagen «{path}»."
+msgstr ""
+
+#: nucleo/src/imaging.rs:852
+msgid "No tienes permiso para leer la imagen «{path}»."
+msgstr ""
+
+#: nucleo/src/imaging.rs:853
+msgid "No se pudo abrir la imagen «{path}»: {error}"
+msgstr ""
+
+#: nucleo/src/imaging.rs:941
+msgid "el destino no admite más datos"
+msgstr ""
+
+#: nucleo/src/imaging.rs:1047
+msgid "Es un disco de demostración: no se puede crear una imagen de él."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1053
+msgid "Escribe un nombre de archivo para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1066
+msgid "«{}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1072
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro nombre."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1083
+msgid "La carpeta «{}» está dentro de la partición de la que quieres crear la imagen. Guárdala en otra partición o en otro disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1091
+msgid "La carpeta «{}» está en el mismo disco del que quieres crear la imagen. Guárdala en otro disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1099
+msgid "«{}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1102
+msgid "No tienes permiso para guardar archivos en «{}». Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1107
+msgid "El destino usa FAT32, que no admite archivos de más de 4 GB, y la imagen ocupa {}. Elige un disco con exFAT, NTFS o ext4."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1118
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres. La imagen que ya existe con ese nombre se conserva hasta que la nueva esté completa; si ya no la necesitas, bórrala antes para hacer sitio."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1124
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1136
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro disco de destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1139
+msgid "La imagen está guardada en el mismo disco en el que quieres escribirla. Cópiala antes a otro disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1143
+msgid "La imagen ocupa {size} y el disco solo tiene {capacity}. Hace falta un disco más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1155
+msgid "El disco de origen es de demostración: no se puede clonar."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1158
+msgid "El origen y el destino son el mismo disco. Elige un disco de destino distinto."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1162
+msgid "El origen y el destino son la misma imagen, conectada dos veces. Elige un disco de destino distinto."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1171
+msgid "«{}» contiene el sistema que está en marcha, y una copia hecha mientras se usa no sería fiable. Para clonarlo, arranca el equipo desde otro disco (por ejemplo, un USB de instalación) y hazlo desde allí."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1177
+msgid "«{}» está en uso: tiene volúmenes montados o abiertos. Desmóntalos antes de clonarlo para que la copia sea fiable."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1183
+msgid "El destino es una imagen guardada dentro del disco de origen. Elige otro destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1188
+msgid "El origen es una imagen guardada dentro del disco de destino. Elige otro destino."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1193
+msgid "El disco de origen ({source}) es mayor que el de destino ({target}). Hace falta un disco de destino igual o más grande."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1211
+msgid "Es un disco de demostración: no se puede escribir en él."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1214
+msgid "«{}» es de solo lectura: no se puede escribir en él."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1218
+msgid "«{}» contiene el sistema que está en marcha. No se puede sobrescribir; elige otro disco."
+msgstr ""
+
+#: nucleo/src/imaging.rs:1223
+msgid "«{}» no tiene ningún medio o su tamaño es cero."
+msgstr ""
+
+#: nucleo/src/model.rs:19
+msgid "Sin tabla"
+msgstr ""
+
+#: nucleo/src/model.rs:24
+msgid "Tabla de particiones GUID (GPT)"
+msgstr ""
+
+#: nucleo/src/model.rs:25
+msgid "Registro de arranque maestro (MBR)"
+msgstr ""
+
+#: nucleo/src/model.rs:48
+#: nucleo/src/model.rs:311
+msgid "Tarjeta de memoria"
+msgstr ""
+
+#: nucleo/src/model.rs:50
+msgid "Otro"
+msgstr ""
+
+#: nucleo/src/model.rs:136
+#: nucleo/src/ops.rs:53
+msgid "Sin formato"
+msgstr ""
+
+#: nucleo/src/model.rs:142
+#: nucleo/src/model.rs:200
+msgid "Intercambio"
+msgstr ""
+
+#: nucleo/src/model.rs:143
+msgid "Cifrado LUKS"
+msgstr ""
+
+#: nucleo/src/model.rs:144
+msgid "Volumen físico LVM"
+msgstr ""
+
+#: nucleo/src/model.rs:145
+msgid "Miembro de RAID"
+msgstr ""
+
+#: nucleo/src/model.rs:203
+#: nucleo/src/sys.rs:690
+msgid "Sistema"
+msgstr ""
+
+#: nucleo/src/model.rs:227
+msgid "Volumen de {size}"
+msgstr ""
+
+#: nucleo/src/model.rs:310
+msgid "Unidad USB"
+msgstr ""
+
+#: nucleo/src/model.rs:313
+msgid "Disco {name}"
+msgstr ""
+
+#: nucleo/src/model.rs:442
+msgid "Sistema EFI"
+msgstr ""
+
+#: nucleo/src/model.rs:444
+msgid "Intercambio de Linux"
+msgstr ""
+
+#: nucleo/src/model.rs:448
+msgid "Raíz de Linux (x86-64)"
+msgstr ""
+
+#: nucleo/src/model.rs:449
+msgid "Arranque de Linux"
+msgstr ""
+
+#: nucleo/src/model.rs:450
+msgid "Datos básicos"
+msgstr ""
+
+#: nucleo/src/model.rs:451
+msgid "Reservada de Microsoft"
+msgstr ""
+
+#: nucleo/src/model.rs:452
+msgid "Recuperación de Windows"
+msgstr ""
+
+#: nucleo/src/model.rs:453
+msgid "Arranque BIOS"
+msgstr ""
+
+#: nucleo/src/model.rs:460
+msgid "Protección GPT"
+msgstr ""
+
+#: nucleo/src/ops.rs:47
+msgid "FAT32 (compatible)"
+msgstr ""
+
+#: nucleo/src/ops.rs:52
+msgid "Intercambio (Linux)"
+msgstr ""
+
+#: nucleo/src/ops.rs:66
+msgid "intercambio"
+msgstr ""
+
+#: nucleo/src/ops.rs:67
+msgid "sin formato"
+msgstr ""
+
+#: nucleo/src/ops.rs:202
+msgid "No se puede formatear como {fs} porque falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:220
+msgid "El nombre no puede contener saltos de línea ni caracteres de control."
+msgstr ""
+
+#: nucleo/src/ops.rs:223
+msgid "El nombre no puede empezar por un guion."
+msgstr ""
+
+#: nucleo/src/ops.rs:228
+msgid "El nombre no puede contener «/»."
+msgstr ""
+
+#: nucleo/src/ops.rs:231
+msgid "El nombre no puede ser «..» ni contenerlo como palabra suelta."
+msgstr ""
+
+#: nucleo/src/ops.rs:236
+msgid "En FAT32 el nombre solo admite letras sin tilde, números, espacios, guiones y guiones bajos."
+msgstr ""
+
+#: nucleo/src/ops.rs:239
+msgid "En FAT32 el nombre no puede contener «{symbol}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:245
+msgid "En exFAT el nombre no puede contener «{symbol}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:251
+msgid "En XFS el nombre no puede contener espacios."
+msgstr ""
+
+#: nucleo/src/ops.rs:256
+msgid "En XFS el nombre no puede contener «{symbol}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:269
+msgid "El nombre es demasiado largo: el nombre de una partición admite como máximo {max} caracteres."
+msgstr ""
+
+#: nucleo/src/ops.rs:271
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres."
+msgstr ""
+
+#: nucleo/src/ops.rs:273
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres, y las letras con tilde y la «ñ» cuentan doble."
+msgstr ""
+
+#: nucleo/src/ops.rs:361
+msgid "El disco ha cambiado desde la última lectura; actualiza la lista de discos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:362
+msgid "Esta operación solo se puede hacer sobre un disco conectado. Si es un archivo de imagen, conéctalo antes como disco."
+msgstr ""
+
+#: nucleo/src/ops.rs:363
+msgid "Es un disco de demostración: sirve para ver cómo funciona DiskNova, pero no se puede modificar."
+msgstr ""
+
+#: nucleo/src/ops.rs:364
+msgid "El volumen ha quedado desmontado."
+msgstr ""
+
+#: nucleo/src/ops.rs:365
+msgid "Para hacer la operación se han desmontado volúmenes de este disco, y siguen desmontados."
+msgstr ""
+
+#: nucleo/src/ops.rs:366
+msgid "El volumen se desconectó sin cerrar bien y tiene cambios pendientes de anotar. Móntalo y desmóntalo una vez para que se ponga al día y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:367
+msgid "No se han encontrado errores."
+msgstr ""
+
+#: nucleo/src/ops.rs:368
+msgid "Se han corregido errores."
+msgstr ""
+
+#: nucleo/src/ops.rs:369
+msgid "Hay errores que requieren reparación."
+msgstr ""
+
+#: nucleo/src/ops.rs:370
+msgid "El sistema no ha podido releer la tabla de particiones: desconecta y vuelve a conectar el disco, o reinicia el equipo, para ver los cambios."
+msgstr ""
+
+#: nucleo/src/ops.rs:371
+msgid "En NTFS solo se hace una revisión básica; la comprobación completa se hace desde Windows con «chkdsk /f»."
+msgstr ""
+
+#: nucleo/src/ops.rs:372
+msgid "El volumen está en uso, así que el resultado es orientativo: una comprobación fiable exige tenerlo desmontado."
+msgstr ""
+
+#: nucleo/src/ops.rs:377
+msgid "{text} {note}"
+msgstr ""
+
+#: nucleo/src/ops.rs:382
+msgid "{what}. {error}"
+msgstr ""
+
+#: nucleo/src/ops.rs:387
+msgid "{what}."
+msgstr ""
+
+#: nucleo/src/ops.rs:417
+msgid "La partición {number} ya no existe en este disco. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/ops.rs:445
+msgid "Este disco tiene tabla de particiones: elige una de sus particiones."
+msgstr ""
+
+#: nucleo/src/ops.rs:457
+msgid "partición {number}"
+msgstr ""
+
+#: nucleo/src/ops.rs:469
+msgid "contiene el sistema que está en marcha"
+msgstr ""
+
+#: nucleo/src/ops.rs:476
+msgid "es la memoria de intercambio que el sistema está usando"
+msgstr ""
+
+#: nucleo/src/ops.rs:477
+msgid "el sistema lo está usando en {mountpoint}"
+msgstr ""
+
+#: nucleo/src/ops.rs:478
+msgid "el sistema lo está usando"
+msgstr ""
+
+#: nucleo/src/ops.rs:485
+msgid "un volumen cifrado abierto"
+msgstr ""
+
+#: nucleo/src/ops.rs:487
+msgid "volúmenes LVM activos"
+msgstr ""
+
+#: nucleo/src/ops.rs:489
+msgid "un RAID activo"
+msgstr ""
+
+#: nucleo/src/ops.rs:491
+msgid "otros dispositivos que dependen de él"
+msgstr ""
+
+#: nucleo/src/ops.rs:497
+msgid "{what} ({names})"
+msgstr ""
+
+#: nucleo/src/ops.rs:513
+msgid "No se puede eliminar «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:514
+msgid "No se puede formatear «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:520
+msgid "No se puede eliminar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:521
+msgid "No se puede formatear «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:529
+msgid "«{name}» es de solo lectura y no se puede modificar."
+msgstr ""
+
+#: nucleo/src/ops.rs:549
+msgid "{fs} necesita al menos {min}; aquí solo hay {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:554
+msgid "{fs} no admite volúmenes de más de {max}; este tendría {size}. Elige exFAT, que tampoco tiene problemas de compatibilidad."
+msgstr ""
+
+#: nucleo/src/ops.rs:569
+msgid "El intercambio"
+msgstr ""
+
+#: nucleo/src/ops.rs:570
+msgid "Una partición sin formato"
+msgstr ""
+
+#: nucleo/src/ops.rs:580
+msgid "Borrar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:581
+msgid "Crear partición de {size}"
+msgstr ""
+
+#: nucleo/src/ops.rs:582
+msgid "Eliminar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:586
+msgid "Vaciar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:588
+msgid "Formatear «{name}» como {fs}"
+msgstr ""
+
+#: nucleo/src/ops.rs:602
+msgid "Ampliar «{name}» a {size}"
+msgstr ""
+
+#: nucleo/src/ops.rs:604
+msgid "Reducir «{name}» a {size}"
+msgstr ""
+
+#: nucleo/src/ops.rs:610
+msgid "Quitar el nombre de «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:612
+msgid "Renombrar «{name}» como «{label}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:618
+msgid "Marcar «{name}» como partición de arranque"
+msgstr ""
+
+#: nucleo/src/ops.rs:620
+msgid "Quitar la marca de arranque de «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:626
+msgid "Reparar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:628
+msgid "Comprobar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:631
+msgid "Guardar una copia de la tabla de particiones"
+msgstr ""
+
+#: nucleo/src/ops.rs:632
+msgid "Restaurar la tabla de particiones"
+msgstr ""
+
+#: nucleo/src/ops.rs:649
+msgid "Se borrarán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:652
+msgid "Se borrarán todos los datos y su partición de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:653
+msgid "Se borrarán todos los datos y sus {n} particiones de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:661
+msgid "Se creará una partición vacía en el espacio libre. Los demás volúmenes no se tocan."
+msgstr ""
+
+#: nucleo/src/ops.rs:663
+msgid "Se creará una partición {fs} en el espacio libre. Los demás volúmenes no se tocan."
+msgstr ""
+
+#: nucleo/src/ops.rs:668
+msgid "Se perderán todos los datos de «{name}» ({size}) y su espacio quedará libre. Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:670
+msgid "Las particiones lógicas que van detrás cambiarán de número."
+msgstr ""
+
+#: nucleo/src/ops.rs:678
+msgid "Se perderán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:684
+msgid "Los datos se conservan, pero conviene tener una copia de seguridad antes de reducir un volumen. Puede tardar varios minutos: no desconectes el disco."
+msgstr ""
+
+#: nucleo/src/ops.rs:686
+msgid "Los datos se conservan. No desconectes el disco hasta que termine."
+msgstr ""
+
+#: nucleo/src/ops.rs:689
+msgid "El volumen se desmontará mientras dure la operación."
+msgstr ""
+
+#: nucleo/src/ops.rs:699
+msgid "Solo cambia el nombre; los datos no se tocan. El volumen se desmontará para hacerlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:701
+msgid "Solo cambia el nombre; los datos no se tocan."
+msgstr ""
+
+#: nucleo/src/ops.rs:708
+msgid "El equipo intentará arrancar desde esta partición. Las demás particiones del disco dejarán de estar marcadas."
+msgstr ""
+
+#: nucleo/src/ops.rs:710
+msgid "El disco se quedará sin partición de arranque marcada; algunos equipos antiguos no podrán arrancar desde él."
+msgstr ""
+
+#: nucleo/src/ops.rs:716
+msgid "Se revisará el sistema de archivos y se corregirán los errores que se encuentren. Puede tardar varios minutos."
+msgstr ""
+
+#: nucleo/src/ops.rs:718
+msgid "Se revisará el sistema de archivos sin modificar nada. Puede tardar varios minutos."
+msgstr ""
+
+#: nucleo/src/ops.rs:721
+msgid "El volumen se desmontará para hacerlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:726
+msgid "Se guardará la posición y el tamaño de las particiones, no su contenido. Sirve para recuperarlas si la tabla se daña."
+msgstr ""
+
+#: nucleo/src/ops.rs:728
+msgid "La tabla de particiones de «{name}» se sustituirá por la de la copia. Las particiones creadas o cambiadas después de hacer la copia dejarán de ser accesibles. Esta acción no se puede deshacer."
+msgstr ""
+
+#: nucleo/src/ops.rs:777
+msgid "La partición extendida contiene particiones lógicas. Elimínalas antes de eliminar la extendida."
+msgstr ""
+
+#: nucleo/src/ops.rs:788
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso: {reason}. Para eliminarla, arranca el equipo desde otro disco o memoria USB."
+msgstr ""
+
+#: nucleo/src/ops.rs:793
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso. Desmóntala antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:796
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:807
+msgid "La partición extendida solo es un contenedor de particiones lógicas y no se puede formatear."
+msgstr ""
+
+#: nucleo/src/ops.rs:824
+msgid "El tamaño nuevo debe ser un múltiplo del tamaño de sector del disco."
+msgstr ""
+
+#: nucleo/src/ops.rs:828
+msgid "«{name}» no se puede reducir en este momento; solo se puede ampliar."
+msgstr ""
+
+#: nucleo/src/ops.rs:830
+msgid "«{name}» no se puede reducir por debajo de {min}."
+msgstr ""
+
+#: nucleo/src/ops.rs:835
+msgid "«{name}» no se puede ampliar: no hay espacio libre justo a continuación."
+msgstr ""
+
+#: nucleo/src/ops.rs:837
+msgid "«{name}» no se puede ampliar por encima de {max}: no hay más espacio libre a continuación."
+msgstr ""
+
+#: nucleo/src/ops.rs:841
+msgid "«{name}» ya tiene ese tamaño."
+msgstr ""
+
+#: nucleo/src/ops.rs:853
+msgid "No se puede cambiar el nombre de «{name}» mientras el sistema lo usa: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:862
+msgid "La partición extendida no lleva nombre."
+msgstr ""
+
+#: nucleo/src/ops.rs:868
+msgid "«{name}» no tiene formato, así que no puede llevar nombre. Formatéalo primero."
+msgstr ""
+
+#: nucleo/src/ops.rs:870
+msgid "No se puede cambiar el nombre de un volumen de tipo {fs}."
+msgstr ""
+
+#: nucleo/src/ops.rs:878
+msgid "La marca de arranque solo existe en los discos MBR. En un disco GPT el equipo arranca desde la partición «Sistema EFI»."
+msgstr ""
+
+#: nucleo/src/ops.rs:881
+msgid "Solo las particiones primarias pueden marcarse como partición de arranque."
+msgstr ""
+
+#: nucleo/src/ops.rs:886
+msgid "«{name}» ya es la partición de arranque."
+msgstr ""
+
+#: nucleo/src/ops.rs:888
+msgid "«{name}» no está marcada como partición de arranque."
+msgstr ""
+
+#: nucleo/src/ops.rs:896
+msgid "Este disco no tiene tabla de particiones, así que no hay nada que guardar."
+msgstr ""
+
+#: nucleo/src/ops.rs:899
+msgid "Elige dónde guardar la copia."
+msgstr ""
+
+#: nucleo/src/ops.rs:902
+msgid "Elige un archivo normal para guardar la copia, no un dispositivo."
+msgstr ""
+
+#: nucleo/src/ops.rs:928
+msgid "No se puede borrar «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:929
+msgid "No se puede restaurar la tabla de «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:930
+#: nucleo/src/ops.rs:1897
+msgid "No se puede desmontar «{name}»: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:937
+msgid "No se puede borrar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:939
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:941
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:947
+msgid "No se puede borrar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:948
+msgid "No se puede restaurar la tabla de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:949
+#: nucleo/src/ops.rs:1892
+msgid "No se puede desmontar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:957
+msgid "No se puede borrar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:960
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:966
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:984
+msgid "Una tabla MBR no puede usar discos de más de 2 TiB. Elige GPT para este disco."
+msgstr ""
+
+#: nucleo/src/ops.rs:991
+msgid "El disco es demasiado pequeño para tener tabla de particiones."
+msgstr ""
+
+#: nucleo/src/ops.rs:1001
+msgid "Este disco no tiene tabla de particiones. Usa «Borrar» sobre el disco para prepararlo y después podrás crear particiones."
+msgstr ""
+
+#: nucleo/src/ops.rs:1004
+msgid "La posición y el tamaño de la partición nueva deben ser múltiplos de 1 MiB."
+msgstr ""
+
+#: nucleo/src/ops.rs:1006
+msgid "El tamaño indicado no es válido."
+msgstr ""
+
+#: nucleo/src/ops.rs:1017
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente. Aquí la partición nueva puede medir como máximo {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1021
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente, y en este hueco no queda sitio."
+msgstr ""
+
+#: nucleo/src/ops.rs:1024
+msgid "La partición nueva no cabe en el espacio libre elegido. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1029
+msgid "Este disco MBR ya tiene sus cuatro particiones primarias. Solo se pueden crear más dentro de la partición extendida."
+msgstr ""
+
+#: nucleo/src/ops.rs:1031
+msgid "Un disco MBR admite como máximo cuatro particiones y este ya las tiene. Elimina alguna, o borra el disco con una tabla GPT."
+msgstr ""
+
+#: nucleo/src/ops.rs:1035
+msgid "Este disco ya tiene {max} particiones, el máximo de una tabla GPT."
+msgstr ""
+
+#: nucleo/src/ops.rs:1054
+msgid "«{name}» no tiene formato: no hay nada que comprobar."
+msgstr ""
+
+#: nucleo/src/ops.rs:1055
+msgid "El espacio de intercambio no guarda archivos y no necesita comprobación."
+msgstr ""
+
+#: nucleo/src/ops.rs:1056
+msgid "No se puede comprobar un volumen de tipo {fs}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1060
+msgid "No se puede comprobar «{name}» porque contiene {holders}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1065
+msgid "Btrfs se repara por sí mismo mientras está en uso; aquí solo se puede comprobar."
+msgstr ""
+
+#: nucleo/src/ops.rs:1069
+msgid "No se puede reparar «{name}» mientras el sistema lo usa: {reason}. Arranca el equipo desde otro disco o memoria USB para repararlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1075
+msgid "No se puede comprobar «{name}» mientras el sistema lo usa: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1156
+msgid "La partición ya no existe en este disco. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/ops.rs:1160
+msgid "La partición extendida no se puede redimensionar; redimensiona las particiones lógicas que contiene."
+msgstr ""
+
+#: nucleo/src/ops.rs:1163
+msgid "No se puede cambiar el tamaño de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr ""
+
+#: nucleo/src/ops.rs:1174
+msgid "Los volúmenes {fs} no se pueden redimensionar conservando los datos. Copia su contenido a otro sitio, elimina la partición y créala de nuevo con el tamaño que quieras."
+msgstr ""
+
+#: nucleo/src/ops.rs:1178
+msgid "No se puede cambiar el tamaño de un volumen de tipo {fs}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1181
+msgid "«{name}» está en uso por el sistema, así que solo se puede ampliar, y no hay espacio libre justo a continuación."
+msgstr ""
+
+#: nucleo/src/ops.rs:1185
+msgid "No se puede cambiar el tamaño de «{name}» mientras el sistema lo usa."
+msgstr ""
+
+#: nucleo/src/ops.rs:1193
+msgid "Los volúmenes {fs} solo se pueden ampliar, y no hay espacio libre justo a continuación de «{name}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:1196
+msgid "Los volúmenes {fs} se amplían mientras están montados. Monta «{name}» y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1202
+msgid "«{name}» es memoria de intercambio en uso. Desactívala antes de cambiar su tamaño."
+msgstr ""
+
+#: nucleo/src/ops.rs:1209
+msgid "«{name}» no se puede cambiar de tamaño: no admite reducirse más y no hay espacio libre justo a continuación."
+msgstr ""
+
+#: nucleo/src/ops.rs:1250
+msgid "No se ha podido interpretar la tabla de particiones del disco."
+msgstr ""
+
+#: nucleo/src/ops.rs:1299
+#: nucleo/src/ops.rs:1732
+msgid "No se ha podido abrir {file}: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1301
+#: nucleo/src/ops.rs:1304
+msgid "{file} no es una copia de la tabla de particiones."
+msgstr ""
+
+#: nucleo/src/ops.rs:1303
+msgid "No se ha podido leer {file}: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1309
+msgid "el archivo o la carpeta no existe"
+msgstr ""
+
+#: nucleo/src/ops.rs:1312
+msgid "no queda espacio en el destino"
+msgstr ""
+
+#: nucleo/src/ops.rs:1313
+msgid "el destino es de solo lectura"
+msgstr ""
+
+#: nucleo/src/ops.rs:1346
+msgid "El archivo no es una copia de la tabla de particiones hecha con DiskNova o con sfdisk."
+msgstr ""
+
+#: nucleo/src/ops.rs:1372
+msgid "La copia usa un tipo de tabla ({kind}) que DiskNova no gestiona."
+msgstr ""
+
+#: nucleo/src/ops.rs:1395
+msgid "La copia es de un disco con sectores de {dump_sector} bytes y este los tiene de {sector}: no se puede restaurar aquí."
+msgstr ""
+
+#: nucleo/src/ops.rs:1403
+msgid "La copia es de un disco más grande: necesita al menos {needed} y este tiene {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:1568
+msgid "Falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1575
+msgid "El dispositivo está en uso: cierra los programas que lo estén usando, desmonta sus volúmenes y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1577
+msgid "No hay permiso para modificar este dispositivo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1579
+msgid "El disco ya no está conectado. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/ops.rs:1581
+msgid "El dispositivo está protegido contra escritura."
+msgstr ""
+
+#: nucleo/src/ops.rs:1583
+msgid "Ha habido un error de lectura o escritura: el disco puede estar dañado."
+msgstr ""
+
+#: nucleo/src/ops.rs:1612
+msgid "{what} (código de error {code})."
+msgstr ""
+
+#: nucleo/src/ops.rs:1615
+msgid ""
+"{what}. {hint}\n"
+"{detail}"
+msgstr ""
+
+#: nucleo/src/ops.rs:1616
+msgid ""
+"{what}:\n"
+"{detail}"
+msgstr ""
+
+#: nucleo/src/ops.rs:1704
+msgid "Actualizando la lista de particiones…"
+msgstr ""
+
+#: nucleo/src/ops.rs:1725
+msgid "No se ha podido leer el tamaño de {device}"
+msgstr ""
+
+#: nucleo/src/ops.rs:1738
+#: nucleo/src/ops.rs:2643
+msgid "No se ha podido leer la tabla de particiones"
+msgstr ""
+
+#: nucleo/src/ops.rs:1752
+msgid "Comprobando el estado del disco…"
+msgstr ""
+
+#: nucleo/src/ops.rs:1810
+msgid "«{name}» está en uso por el sistema y no se puede desmontar."
+msgstr ""
+
+#: nucleo/src/ops.rs:1812
+#: nucleo/src/ops.rs:1915
+msgid "Desmontando «{name}»…"
+msgstr ""
+
+#: nucleo/src/ops.rs:1813
+msgid "No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo"
+msgstr ""
+
+#: nucleo/src/ops.rs:1856
+msgid "No se ha podido comprobar qué hay montado en el disco"
+msgstr ""
+
+#: nucleo/src/ops.rs:1919
+msgid "No se ha podido desactivar el intercambio de «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:1921
+msgid "No se ha podido desmontar «{name}»"
+msgstr ""
+
+#: nucleo/src/ops.rs:1930
+msgid ""
+"No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo.\n"
+"{detail}"
+msgstr ""
+
+#: nucleo/src/ops.rs:1944
+msgid "No se ha podido desmontar todo lo que hay montado en «{name}». Desmonta sus volúmenes a mano y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:1953
+msgid "No se ha podido borrar el contenido anterior"
+msgstr ""
+
+#: nucleo/src/ops.rs:1964
+msgid "Formateando como {fs}…"
+msgstr ""
+
+#: nucleo/src/ops.rs:1982
+msgid "No se ha podido formatear como {fs}"
+msgstr ""
+
+#: nucleo/src/ops.rs:1998
+#: nucleo/src/ops.rs:2122
+msgid "Borrando el contenido anterior…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2014
+msgid "«{name}» se ha borrado por completo y ha quedado vacío."
+msgstr ""
+
+#: nucleo/src/ops.rs:2017
+#: nucleo/src/ops.rs:2039
+msgid "«{name}» se ha borrado y formateado como {fs}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2020
+msgid "Creando la tabla de particiones {table}…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2026
+msgid "No se ha podido crear la tabla de particiones"
+msgstr ""
+
+#: nucleo/src/ops.rs:2029
+msgid "«{name}» se ha borrado y tiene una tabla de particiones {table} vacía."
+msgstr ""
+
+#: nucleo/src/ops.rs:2032
+msgid "No se ha podido poner nombre a la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2038
+msgid "El disco se ha borrado y tiene una partición nueva, pero no se ha podido formatear. {error}"
+msgstr ""
+
+#: nucleo/src/ops.rs:2071
+msgid "Creando la partición…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2074
+msgid "No se ha podido crear la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2078
+msgid "La partición se ha creado, pero no se ha podido localizar. Actualiza la lista de discos antes de seguir."
+msgstr ""
+
+#: nucleo/src/ops.rs:2082
+msgid "La partición se ha creado, pero no se le ha podido poner nombre"
+msgstr ""
+
+#: nucleo/src/ops.rs:2086
+msgid "Se ha creado una partición sin formato de {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2089
+msgid "La partición se ha creado, pero no se ha podido formatear. {error}"
+msgstr ""
+
+#: nucleo/src/ops.rs:2090
+msgid "Se ha creado una partición {fs} de {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2103
+msgid "Borrando el contenido…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2106
+msgid "Eliminando «{name}»…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2107
+msgid "No se ha podido eliminar la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2109
+msgid "Se ha eliminado «{name}»; su espacio ha quedado libre."
+msgstr ""
+
+#: nucleo/src/ops.rs:2126
+msgid "«{name}» se ha vaciado y ha quedado sin formato."
+msgstr ""
+
+#: nucleo/src/ops.rs:2136
+msgid "Ajustando el tipo de partición…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2137
+msgid "No se ha podido ajustar el tipo de la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2142
+#: nucleo/src/ops.rs:2414
+msgid "No se ha podido cambiar el nombre de la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2149
+msgid "«{name}» ha quedado vacío. {error}"
+msgstr ""
+
+#: nucleo/src/ops.rs:2151
+msgid "«{name}» se ha formateado como {fs}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2158
+msgid "Cambiando el tamaño de la partición…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2161
+msgid "No se ha podido cambiar el tamaño de la partición"
+msgstr ""
+
+#: nucleo/src/ops.rs:2168
+#: nucleo/src/ops.rs:2224
+#: nucleo/src/ops.rs:2521
+msgid "Comprobando el sistema de archivos…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2169
+#: nucleo/src/ops.rs:2522
+msgid "No se ha podido comprobar el sistema de archivos"
+msgstr ""
+
+#: nucleo/src/ops.rs:2173
+msgid "El sistema de archivos tiene errores. Repáralo con «Reparar» y vuelve a intentarlo; no se ha cambiado nada."
+msgstr ""
+
+#: nucleo/src/ops.rs:2180
+#: nucleo/src/ops.rs:2243
+#: nucleo/src/ops.rs:2247
+#: nucleo/src/ops.rs:2314
+msgid "Ajustando el sistema de archivos…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2182
+msgid "No se ha podido ajustar el tamaño del sistema de archivos"
+msgstr ""
+
+#: nucleo/src/ops.rs:2187
+msgid "No se ha podido calcular el tamaño mínimo del volumen"
+msgstr ""
+
+#: nucleo/src/ops.rs:2225
+msgid "No se ha podido comprobar el volumen NTFS. Si se usa también con Windows, apágalo del todo (sin inicio rápido ni hibernación) y pasa «chkdsk /f» desde Windows"
+msgstr ""
+
+#: nucleo/src/ops.rs:2232
+msgid "No se ha podido calcular el tamaño mínimo del volumen NTFS."
+msgstr ""
+
+#: nucleo/src/ops.rs:2237
+msgid "No se ha podido ajustar el tamaño del volumen NTFS"
+msgstr ""
+
+#: nucleo/src/ops.rs:2241
+msgid "Simulando el cambio de tamaño…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2264
+msgid "Preparando de nuevo el intercambio…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2273
+msgid "No se ha podido preparar el espacio de intercambio"
+msgstr ""
+
+#: nucleo/src/ops.rs:2303
+msgid "Monta «{name}» y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/ops.rs:2315
+msgid "No se ha podido ampliar el sistema de archivos"
+msgstr ""
+
+#: nucleo/src/ops.rs:2328
+msgid "«{name}» no se puede redimensionar."
+msgstr ""
+
+#: nucleo/src/ops.rs:2333
+msgid "«{name}» se ha ampliado a {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2363
+msgid "«{name}» no se puede reducir."
+msgstr ""
+
+#: nucleo/src/ops.rs:2369
+msgid "«{name}» se ha reducido a {size}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2389
+msgid "Cambiando el nombre…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2390
+msgid "No se ha podido cambiar el nombre del volumen"
+msgstr ""
+
+#: nucleo/src/ops.rs:2406
+msgid "«{name}» no puede llevar nombre."
+msgstr ""
+
+#: nucleo/src/ops.rs:2413
+msgid "Cambiando el nombre de la partición…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2420
+msgid "Se ha quitado el nombre de «{name}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:2422
+msgid "«{name}» ahora se llama «{label}»."
+msgstr ""
+
+#: nucleo/src/ops.rs:2452
+msgid "Cambiando la marca de arranque…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2453
+msgid "No se ha podido cambiar la marca de arranque"
+msgstr ""
+
+#: nucleo/src/ops.rs:2475
+msgid "«{name}» es ahora la partición de arranque."
+msgstr ""
+
+#: nucleo/src/ops.rs:2477
+msgid "«{name}» ya no está marcada como partición de arranque."
+msgstr ""
+
+#: nucleo/src/ops.rs:2502
+msgid "No se han podido corregir todos los errores. Copia los datos importantes a otro disco cuanto antes y formatea el volumen."
+msgstr ""
+
+#: nucleo/src/ops.rs:2504
+msgid "No se ha podido completar la comprobación."
+msgstr ""
+
+#: nucleo/src/ops.rs:2508
+msgid "Se ha revisado el volumen y ha quedado listo para usarse."
+msgstr ""
+
+#: nucleo/src/ops.rs:2521
+msgid "Reparando el sistema de archivos…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2553
+msgid "Comprobando el resultado…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2600
+#: nucleo/src/ops.rs:2627
+msgid "Reparando a fondo…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2608
+#: nucleo/src/ops.rs:2633
+msgid "No se ha podido reparar el sistema de archivos"
+msgstr ""
+
+#: nucleo/src/ops.rs:2619
+msgid "Este volumen no se puede comprobar."
+msgstr ""
+
+#: nucleo/src/ops.rs:2627
+msgid "Repasando la reparación…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2642
+msgid "Leyendo la tabla de particiones…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2649
+msgid "La tabla de particiones de este disco no se puede copiar."
+msgstr ""
+
+#: nucleo/src/ops.rs:2650
+msgid "Guardando la copia…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2651
+msgid "No se ha podido guardar la copia en {file}: {reason}."
+msgstr ""
+
+#: nucleo/src/ops.rs:2661
+msgid "Restaurando la tabla de particiones…"
+msgstr ""
+
+#: nucleo/src/ops.rs:2663
+msgid "No se ha podido restaurar la tabla de particiones"
+msgstr ""
+
+#: nucleo/src/ops.rs:2666
+msgid "Se ha restaurado una tabla {table} vacía."
+msgstr ""
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} partición."
+msgstr ""
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} particiones."
+msgstr ""
+
+#: nucleo/src/ops.rs:2713
+msgid ""
+"{error}\n"
+"Si el problema es el nombre, prueba con uno sin tildes, eñes ni otros caracteres especiales."
+msgstr ""
+
+#: nucleo/src/ops.rs:2719
+msgid "«{name}» no se puede reducir tanto: con los datos que contiene necesita al menos {min}. No se ha cambiado nada."
+msgstr ""
+
+#: nucleo/src/ops.rs:2727
+msgid "La partición se ha ampliado, pero su sistema de archivos sigue con el tamaño anterior; los datos están intactos. {error}"
+msgstr ""
+
+#: nucleo/src/ops.rs:2732
+msgid "El sistema de archivos se ha reducido, pero la partición conserva su tamaño; los datos están intactos. Puedes volver a ampliarla para recuperar el espacio. {error}"
+msgstr ""
+
+#: nucleo/src/runner.rs:81
+msgid "No se pudo ejecutar {path}: {error}"
+msgstr ""
+
+#: nucleo/src/runner.rs:115
+msgid "No se pudo esperar a {path}: {error}"
+msgstr ""
+
+#: nucleo/src/runner.rs:169
+msgid "No hay permiso para abrir {path}."
+msgstr ""
+
+#: nucleo/src/runner.rs:170
+msgid "{path} está en uso. Desmonta sus volúmenes y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/runner.rs:171
+msgid "{path} ya no está conectado."
+msgstr ""
+
+#: nucleo/src/runner.rs:172
+msgid "{path} es de solo lectura."
+msgstr ""
+
+#: nucleo/src/runner.rs:173
+msgid "No hay ningún medio en {path}."
+msgstr ""
+
+#: nucleo/src/runner.rs:174
+msgid "No se pudo abrir {path}: {error}"
+msgstr ""
+
+#: nucleo/src/runner.rs:184
+msgid "El programa «{program}» no está instalado."
+msgstr ""
+
+#: nucleo/src/sys.rs:75
+msgid "No se encuentra el programa «lsblk», necesario para leer los discos. Instala el paquete util-linux."
+msgstr ""
+
+#: nucleo/src/sys.rs:99
+msgid "No se ha podido leer la lista de discos: lsblk ha terminado con el código {code}."
+msgstr ""
+
+#: nucleo/src/sys.rs:101
+msgid "No se ha podido leer la lista de discos: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:250
+msgid "No se ha podido interpretar la lista de discos que da lsblk: {error}"
+msgstr ""
+
+#: nucleo/src/sys.rs:254
+msgid "No se ha podido interpretar la lista de discos: la respuesta de lsblk no tiene el formato esperado."
+msgstr ""
+
+#: nucleo/src/sys.rs:691
+msgid "Personal"
+msgstr ""
+
+#: nucleo/src/sys.rs:697
+msgid "Nova NV512 de demostración"
+msgstr ""
+
+#: nucleo/src/sys.rs:714
+msgid "Multimedia"
+msgstr ""
+
+#: nucleo/src/sys.rs:715
+msgid "Copias"
+msgstr ""
+
+#: nucleo/src/sys.rs:719
+msgid "Nova HD2000 de demostración"
+msgstr ""
+
+#: nucleo/src/sys.rs:733
+msgid "FOTOS"
+msgstr ""
+
+#: nucleo/src/sys.rs:738
+msgid "Memoria USB de demostración"
+msgstr ""
+
+#: nucleo/src/sys.rs:836
+msgid "Falta el programa «{program}». Instala el paquete {package}."
+msgstr ""
+
+#: nucleo/src/sys.rs:837
+msgid "Falta el programa «{program}»."
+msgstr ""
+
+#: nucleo/src/sys.rs:962
+msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
+msgstr ""
+
+#: nucleo/src/sys.rs:970
+msgid "«{device}» no es un dispositivo válido."
+msgstr ""
+
+#: nucleo/src/sys.rs:973
+msgid "{device} ya no está conectado."
+msgstr ""
+
+#: nucleo/src/sys.rs:1197
+msgid "No se ha podido montar {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1198
+msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1199
+msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1200
+msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1201
+msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1202
+msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
+msgstr ""
+
+#: nucleo/src/sys.rs:1205
+msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1206
+msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1207
+msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1208
+msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1209
+msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1210
+msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1213
+msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1214
+msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1215
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1216
+msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1217
+msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1218
+msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1220
+msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1221
+msgid "{device} ya está montado."
+msgstr ""
+
+#: nucleo/src/sys.rs:1222
+msgid "{device} no está montado."
+msgstr ""
+
+#: nucleo/src/sys.rs:1223
+msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/sys.rs:1224
+msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1226
+msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
+msgstr ""
+
+#: nucleo/src/sys.rs:1229
+msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1230
+msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1231
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1232
+msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1233
+msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1234
+msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1236
+msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
+msgstr ""
+
+#: nucleo/src/sys.rs:1238
+msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1239
+msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1240
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1241
+msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1242
+msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1243
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1246
+msgid "No se ha podido montar {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1247
+msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1248
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1249
+msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1250
+msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1251
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
+msgstr ""
+
+#: nucleo/src/sys.rs:1257
+msgid "No se ha podido montar {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1258
+msgid "No se ha podido desmontar {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1259
+msgid "No se ha podido cerrar el volumen cifrado de {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1260
+msgid "No se ha podido expulsar {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1261
+msgid "No se ha podido conectar la imagen {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1262
+msgid "No se ha podido desconectar la imagen {device}."
+msgstr ""
+
+#: nucleo/src/sys.rs:1266
+msgid "No se ha podido montar {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1267
+msgid "No se ha podido desmontar {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1268
+msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1269
+msgid "No se ha podido expulsar {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1270
+msgid "No se ha podido conectar la imagen {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1271
+msgid "No se ha podido desconectar la imagen {device}: {detail}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1319
+msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
+msgstr ""
+
+#: nucleo/src/sys.rs:1326
+msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/sys.rs:1355
+msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
+msgstr ""
+
+#: nucleo/src/sys.rs:1367
+msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
+msgstr ""
+
+#: nucleo/src/sys.rs:1369
+msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
+msgstr ""
+
+#: nucleo/src/sys.rs:1385
+msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
+msgstr ""
+
+#: nucleo/src/sys.rs:1419
+msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1452
+msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
+msgstr ""
+
+#: nucleo/src/sys.rs:1453
+msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
+msgstr ""
+
+#: nucleo/src/sys.rs:1455
+msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr ""
+
+#: nucleo/src/sys.rs:1458
+msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr ""
+
+#: nucleo/src/sys.rs:1506
+msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
+msgstr ""
+
+#: nucleo/src/sys.rs:1510
+msgid "{disk} es una partición. Para expulsar, indica el disco entero."
+msgstr ""
+
+#: nucleo/src/sys.rs:1517
+msgid "{disk} es un disco interno y no se puede expulsar."
+msgstr ""
+
+#: nucleo/src/sys.rs:1560
+msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
+msgstr ""
+
+#: nucleo/src/sys.rs:1562
+msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
+msgstr ""
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1590
+msgid "No tienes permiso para leer «{file}»."
+msgstr ""
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1591
+#: nucleo/src/sys.rs:1593
+msgid "No se puede abrir «{file}»: {error}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1575
+msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
+msgstr ""
+
+#: nucleo/src/sys.rs:1577
+msgid "No se puede abrir «{file}» para escribir en él: {error}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1589
+msgid "No existe el archivo «{file}»."
+msgstr ""
+
+#: nucleo/src/sys.rs:1595
+msgid "«{file}» es una carpeta, no una imagen de disco."
+msgstr ""
+
+#: nucleo/src/sys.rs:1598
+msgid "«{file}» no es un archivo de imagen de disco."
+msgstr ""
+
+#: nucleo/src/sys.rs:1601
+msgid "El archivo «{file}» está vacío: no es una imagen de disco."
+msgstr ""
+
+#: nucleo/src/sys.rs:1613
+msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/sys.rs:1623
+msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
+msgstr ""
+
+#: nucleo/src/sys.rs:1635
+msgid "{device} no es una imagen de disco conectada."
+msgstr ""
+
+#: nucleo/src/sys.rs:1653
+msgid "La carpeta «{path}» no existe o ya no está montada."
+msgstr ""
+
+#: nucleo/src/sys.rs:1655
+msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
+msgstr ""
+
+#: nucleo/src/sys.rs:1663
+msgid "No se ha podido abrir la carpeta «{path}»: {error}"
+msgstr ""
+
+#: nucleo/src/sys.rs:1672
+msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
+msgstr ""
+
+#: nucleo/src/sys.rs:1673
+msgid "La carpeta «{path}» ya no existe."
+msgstr ""
+
+#: nucleo/src/sys.rs:1674
+msgid "No se ha podido abrir la carpeta «{path}»."
+msgstr ""
+
+#: nucleo/src/tools.rs:186
+msgid "Error de lectura: el dispositivo no responde o tiene sectores dañados."
+msgstr ""
+
+#: nucleo/src/tools.rs:187
+msgid "El dispositivo se ha desconectado."
+msgstr ""
+
+#: nucleo/src/tools.rs:188
+msgid "No hay ningún medio en la unidad."
+msgstr ""
+
+#: nucleo/src/tools.rs:189
+msgid "No hay permiso para leer el dispositivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:190
+msgid "El dispositivo ha tardado demasiado en responder."
+msgstr ""
+
+#: nucleo/src/tools.rs:191
+msgid "No hay memoria suficiente para leer el dispositivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:192
+msgid "No se pudo leer el dispositivo: {error}"
+msgstr ""
+
+#: nucleo/src/tools.rs:198
+msgid "El dispositivo ha dejado de responder (puede haberse desconectado). Se conserva lo analizado hasta ese punto."
+msgstr ""
+
+#: nucleo/src/tools.rs:431
+msgid "Lectura secuencial (bloques de 1 MB)"
+msgstr ""
+
+#: nucleo/src/tools.rs:433
+msgid "El dispositivo es demasiado pequeño para medir su velocidad."
+msgstr ""
+
+#: nucleo/src/tools.rs:439
+msgid "Prueba detenida"
+msgstr ""
+
+#: nucleo/src/tools.rs:458
+msgid "No se ha podido leer nada del dispositivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:484
+msgid "Lectura aleatoria (bloques de 4 KB)"
+msgstr ""
+
+#: nucleo/src/tools.rs:503
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la prueba."
+msgstr ""
+
+#: nucleo/src/tools.rs:520
+msgid "Prueba completada"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Excelente"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Bueno"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Normal"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Lento"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Muy lento"
+msgstr ""
+
+#: nucleo/src/tools.rs:529
+msgid "Ilegible"
+msgstr ""
+
+#: nucleo/src/tools.rs:612
+msgid "El dispositivo está vacío: no hay nada que explorar."
+msgstr ""
+
+#: nucleo/src/tools.rs:650
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la exploración."
+msgstr ""
+
+#: nucleo/src/tools.rs:886
+msgid "Fotos JPEG"
+msgstr ""
+
+#: nucleo/src/tools.rs:887
+msgid "Imágenes PNG"
+msgstr ""
+
+#: nucleo/src/tools.rs:888
+msgid "Imágenes GIF"
+msgstr ""
+
+#: nucleo/src/tools.rs:889
+msgid "Imágenes BMP"
+msgstr ""
+
+#: nucleo/src/tools.rs:890
+msgid "Imágenes WebP"
+msgstr ""
+
+#: nucleo/src/tools.rs:891
+msgid "Documentos PDF"
+msgstr ""
+
+#: nucleo/src/tools.rs:892
+msgid "Archivos ZIP y documentos de ofimática (DOCX, XLSX, PPTX, ODT…)"
+msgstr ""
+
+#: nucleo/src/tools.rs:893
+msgid "Archivos 7z"
+msgstr ""
+
+#: nucleo/src/tools.rs:894
+msgid "Archivos RAR"
+msgstr ""
+
+#: nucleo/src/tools.rs:895
+msgid "Vídeos y audio MP4/MOV, fotos HEIC"
+msgstr ""
+
+#: nucleo/src/tools.rs:896
+#: nucleo/src/tools.rs:931
+msgid "Música MP3"
+msgstr ""
+
+#: nucleo/src/tools.rs:897
+#: nucleo/src/tools.rs:932
+msgid "Audio WAV"
+msgstr ""
+
+#: nucleo/src/tools.rs:898
+msgid "Vídeos AVI"
+msgstr ""
+
+#: nucleo/src/tools.rs:899
+msgid "Bases de datos SQLite"
+msgstr ""
+
+#: nucleo/src/tools.rs:905
+msgid "Foto JPEG"
+msgstr ""
+
+#: nucleo/src/tools.rs:906
+msgid "Imagen PNG"
+msgstr ""
+
+#: nucleo/src/tools.rs:907
+msgid "Imagen GIF"
+msgstr ""
+
+#: nucleo/src/tools.rs:908
+msgid "Imagen BMP"
+msgstr ""
+
+#: nucleo/src/tools.rs:909
+msgid "Imagen WebP"
+msgstr ""
+
+#: nucleo/src/tools.rs:910
+msgid "Documento PDF"
+msgstr ""
+
+#: nucleo/src/tools.rs:911
+msgid "Archivo ZIP"
+msgstr ""
+
+#: nucleo/src/tools.rs:912
+msgid "Documento de texto (DOCX)"
+msgstr ""
+
+#: nucleo/src/tools.rs:913
+msgid "Hoja de cálculo (XLSX)"
+msgstr ""
+
+#: nucleo/src/tools.rs:914
+msgid "Presentación (PPTX)"
+msgstr ""
+
+#: nucleo/src/tools.rs:915
+msgid "Documento de texto (ODT)"
+msgstr ""
+
+#: nucleo/src/tools.rs:916
+msgid "Hoja de cálculo (ODS)"
+msgstr ""
+
+#: nucleo/src/tools.rs:917
+msgid "Presentación (ODP)"
+msgstr ""
+
+#: nucleo/src/tools.rs:918
+msgid "Dibujo (ODG)"
+msgstr ""
+
+#: nucleo/src/tools.rs:919
+msgid "Libro electrónico (EPUB)"
+msgstr ""
+
+#: nucleo/src/tools.rs:920
+msgid "Archivo Java (JAR)"
+msgstr ""
+
+#: nucleo/src/tools.rs:921
+msgid "Aplicación de Android (APK)"
+msgstr ""
+
+#: nucleo/src/tools.rs:922
+msgid "Archivo 7z"
+msgstr ""
+
+#: nucleo/src/tools.rs:923
+msgid "Archivo RAR"
+msgstr ""
+
+#: nucleo/src/tools.rs:924
+msgid "Vídeo MP4"
+msgstr ""
+
+#: nucleo/src/tools.rs:925
+msgid "Vídeo M4V"
+msgstr ""
+
+#: nucleo/src/tools.rs:926
+msgid "Vídeo MOV"
+msgstr ""
+
+#: nucleo/src/tools.rs:927
+msgid "Vídeo 3GP"
+msgstr ""
+
+#: nucleo/src/tools.rs:928
+msgid "Audio M4A"
+msgstr ""
+
+#: nucleo/src/tools.rs:929
+msgid "Foto HEIC"
+msgstr ""
+
+#: nucleo/src/tools.rs:930
+msgid "Imagen AVIF"
+msgstr ""
+
+#: nucleo/src/tools.rs:933
+msgid "Vídeo AVI"
+msgstr ""
+
+#: nucleo/src/tools.rs:934
+msgid "Base de datos SQLite"
+msgstr ""
+
+#: nucleo/src/tools.rs:969
+msgid "Buscando archivos…"
+msgstr ""
+
+#: nucleo/src/tools.rs:1168
+msgid "no se ha encontrado ningún archivo"
+msgstr ""
+
+#: nucleo/src/tools.rs:1169
+msgid "se ha encontrado {n} archivo"
+msgstr ""
+
+#: nucleo/src/tools.rs:1169
+msgid "se han encontrado {n} archivos"
+msgstr ""
+
+#: nucleo/src/tools.rs:1173
+msgid "Búsqueda interrumpida tras analizar {done} de {all}: {files}."
+msgstr ""
+
+#: nucleo/src/tools.rs:1175
+msgid "Búsqueda interrumpida: se ha alcanzado el máximo de {max} archivos tras analizar {done} de {all}. Recupera estos archivos y repite la búsqueda por tipos para ver el resto."
+msgstr ""
+
+#: nucleo/src/tools.rs:1177
+msgid "Búsqueda detenida tras analizar {done} de {all}: {files}."
+msgstr ""
+
+#: nucleo/src/tools.rs:1179
+msgid "El dispositivo es más pequeño de lo esperado: solo se han podido analizar {done} de {all}; {files}. Actualiza la lista de discos y repite la búsqueda."
+msgstr ""
+
+#: nucleo/src/tools.rs:1181
+msgid "Búsqueda completada: {files}."
+msgstr ""
+
+#: nucleo/src/tools.rs:1186
+msgid "Se ha ignorado {n} cabecera sin un archivo completo detrás (archivo incompleto o fragmentado)."
+msgstr ""
+
+#: nucleo/src/tools.rs:1186
+msgid "Se han ignorado {n} cabeceras sin un archivo completo detrás (archivos incompletos o fragmentados)."
+msgstr ""
+
+#: nucleo/src/tools.rs:1190
+msgid "No se ha podido leer {n} bloque del disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:1190
+msgid "No se han podido leer {n} bloques del disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:1308
+msgid "Comprobando un posible archivo grande ({size} leídos)…"
+msgstr ""
+
+#: nucleo/src/tools.rs:2445
+msgid "No se ha guardado ningún archivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se ha guardado {n} archivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se han guardado {n} archivos."
+msgstr ""
+
+#: nucleo/src/tools.rs:2469
+msgid "No tienes permiso para escribir en «{dest}». Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/tools.rs:2470
+msgid "«{dest}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/tools.rs:2471
+msgid "No se pudo crear la carpeta «{dest}»: {error}"
+msgstr ""
+
+#: nucleo/src/tools.rs:2485
+#: nucleo/src/tools.rs:2521
+msgid "No queda espacio en «{dest}»."
+msgstr ""
+
+#: nucleo/src/tools.rs:2487
+#: nucleo/src/tools.rs:2522
+msgid "«{dest}» está en un volumen de solo lectura."
+msgstr ""
+
+#: nucleo/src/tools.rs:2488
+msgid "No se pudo crear un archivo en «{dest}»: {error}."
+msgstr ""
+
+#: nucleo/src/tools.rs:2523
+msgid "No se pudo escribir «{name}»: {error}."
+msgstr ""
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloque ilegible, rellenado con ceros."
+msgstr ""
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloques ilegibles, rellenados con ceros."
+msgstr ""
+
+#: nucleo/src/tools.rs:2542
+msgid "Archivo {index} ({kind}): no se ha guardado porque queda fuera del dispositivo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2641
+msgid "La carpeta de destino está en «{disk}», el mismo disco que se está analizando. Elige una carpeta de otro disco: si guardas aquí, podrías sobrescribir los archivos que quieres recuperar."
+msgstr ""
+
+#: nucleo/src/tools.rs:2717
+msgid "{hours} h ({days} días)"
+msgstr ""
+
+#: nucleo/src/tools.rs:2726
+msgid "Errores de lectura"
+msgstr ""
+
+#: nucleo/src/tools.rs:2727
+msgid "Rendimiento de transferencia"
+msgstr ""
+
+#: nucleo/src/tools.rs:2728
+msgid "Tiempo de arranque del motor"
+msgstr ""
+
+#: nucleo/src/tools.rs:2729
+msgid "Arranques y paradas del motor"
+msgstr ""
+
+#: nucleo/src/tools.rs:2731
+msgid "Errores de posicionamiento"
+msgstr ""
+
+#: nucleo/src/tools.rs:2732
+msgid "Rendimiento de posicionamiento"
+msgstr ""
+
+#: nucleo/src/tools.rs:2733
+#: nucleo/src/tools.rs:2878
+#: nucleo/src/tools.rs:2967
+msgid "Tiempo encendido"
+msgstr ""
+
+#: nucleo/src/tools.rs:2734
+msgid "Reintentos de arranque del motor"
+msgstr ""
+
+#: nucleo/src/tools.rs:2735
+msgid "Reintentos de calibración"
+msgstr ""
+
+#: nucleo/src/tools.rs:2736
+#: nucleo/src/tools.rs:2879
+#: nucleo/src/tools.rs:2968
+msgid "Ciclos de encendido"
+msgstr ""
+
+#: nucleo/src/tools.rs:2737
+msgid "Reserva de bloques disponible"
+msgstr ""
+
+#: nucleo/src/tools.rs:2738
+msgid "Fallos de programación"
+msgstr ""
+
+#: nucleo/src/tools.rs:2739
+msgid "Fallos de borrado"
+msgstr ""
+
+#: nucleo/src/tools.rs:2740
+msgid "Nivelación de desgaste"
+msgstr ""
+
+#: nucleo/src/tools.rs:2741
+#: nucleo/src/tools.rs:2880
+msgid "Apagados inesperados"
+msgstr ""
+
+#: nucleo/src/tools.rs:2742
+msgid "Fallos de protección ante cortes de luz"
+msgstr ""
+
+#: nucleo/src/tools.rs:2743
+msgid "Bloques de reserva usados"
+msgstr ""
+
+#: nucleo/src/tools.rs:2744
+msgid "Errores de conexión SATA"
+msgstr ""
+
+#: nucleo/src/tools.rs:2745
+msgid "Errores de extremo a extremo"
+msgstr ""
+
+#: nucleo/src/tools.rs:2746
+msgid "Errores no corregibles notificados"
+msgstr ""
+
+#: nucleo/src/tools.rs:2747
+msgid "Órdenes sin respuesta a tiempo"
+msgstr ""
+
+#: nucleo/src/tools.rs:2748
+msgid "Escrituras a altura incorrecta"
+msgstr ""
+
+#: nucleo/src/tools.rs:2750
+msgid "Errores por golpes o vibración"
+msgstr ""
+
+#: nucleo/src/tools.rs:2751
+msgid "Ciclos de aparcado de cabezales"
+msgstr ""
+
+#: nucleo/src/tools.rs:2752
+msgid "Errores corregidos por hardware"
+msgstr ""
+
+#: nucleo/src/tools.rs:2753
+msgid "Operaciones de reasignación"
+msgstr ""
+
+#: nucleo/src/tools.rs:2754
+msgid "Sectores pendientes de reasignar"
+msgstr ""
+
+#: nucleo/src/tools.rs:2755
+msgid "Sectores no corregibles"
+msgstr ""
+
+#: nucleo/src/tools.rs:2756
+msgid "Errores de comunicación con el cable"
+msgstr ""
+
+#: nucleo/src/tools.rs:2757
+msgid "Errores de escritura"
+msgstr ""
+
+#: nucleo/src/tools.rs:2758
+msgid "Vida útil restante"
+msgstr ""
+
+#: nucleo/src/tools.rs:2759
+msgid "Bloques válidos y defectuosos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2760
+msgid "Tiempo de cabezales en movimiento"
+msgstr ""
+
+#: nucleo/src/tools.rs:2761
+msgid "Total escrito"
+msgstr ""
+
+#: nucleo/src/tools.rs:2762
+msgid "Total leído"
+msgstr ""
+
+#: nucleo/src/tools.rs:2768
+msgid "Atributo {id}"
+msgstr ""
+
+#: nucleo/src/tools.rs:2798
+msgid "Hace falta autorización de administrador para consultar el estado del disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:2800
+msgid "El adaptador USB de este disco no permite consultar su estado SMART."
+msgstr ""
+
+#: nucleo/src/tools.rs:2802
+msgid "El disco ya no está conectado."
+msgstr ""
+
+#: nucleo/src/tools.rs:2804
+msgid "El disco está en reposo. Accede a él y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2806
+msgid "Este disco no ofrece información SMART."
+msgstr ""
+
+#: nucleo/src/tools.rs:2808
+msgid "SMART está desactivado en este disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:2811
+msgid "No se ha podido leer el estado SMART de este disco ({detail})."
+msgstr ""
+
+#: nucleo/src/tools.rs:2812
+msgid "No se ha podido leer el estado SMART de este disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:2822
+msgid "No se ha recibido información SMART. Comprueba que el paquete «smartmontools» está instalado."
+msgstr ""
+
+#: nucleo/src/tools.rs:2828
+msgid "No se ha podido interpretar la información SMART del disco."
+msgstr ""
+
+#: nucleo/src/tools.rs:2874
+msgid "Reserva disponible"
+msgstr ""
+
+#: nucleo/src/tools.rs:2875
+msgid "Umbral mínimo de reserva"
+msgstr ""
+
+#: nucleo/src/tools.rs:2876
+msgid "Datos escritos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2877
+msgid "Datos leídos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2881
+msgid "Errores de integridad de datos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2882
+msgid "Entradas en el registro de errores"
+msgstr ""
+
+#: nucleo/src/tools.rs:2883
+msgid "Tiempo por encima de la temperatura de aviso"
+msgstr ""
+
+#: nucleo/src/tools.rs:2884
+msgid "Tiempo a temperatura crítica"
+msgstr ""
+
+#: nucleo/src/tools.rs:2887
+msgid "queda poca reserva de bloques"
+msgstr ""
+
+#: nucleo/src/tools.rs:2888
+msgid "temperatura fuera de los límites"
+msgstr ""
+
+#: nucleo/src/tools.rs:2889
+msgid "la fiabilidad se ha degradado"
+msgstr ""
+
+#: nucleo/src/tools.rs:2890
+msgid "el disco ha pasado a solo lectura"
+msgstr ""
+
+#: nucleo/src/tools.rs:2891
+msgid "ha fallado la protección de la memoria volátil"
+msgstr ""
+
+#: nucleo/src/tools.rs:2892
+msgid "la memoria persistente no es fiable"
+msgstr ""
+
+#: nucleo/src/tools.rs:2898
+msgid "Avisos críticos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2898
+msgid "código {code}"
+msgstr ""
+
+#: nucleo/src/tools.rs:2950
+msgid "{value} — por debajo del umbral de fallo"
+msgstr ""
+
+#: nucleo/src/tools.rs:2951
+msgid "{value} — estuvo por debajo del umbral de fallo"
+msgstr ""
+
+#: nucleo/src/tools.rs:2969
+msgid "Sectores defectuosos reasignados"
+msgstr ""
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sector reasignado"
+msgstr ""
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sectores reasignados"
+msgstr ""
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sector pendiente de reasignar"
+msgstr ""
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sectores pendientes de reasignar"
+msgstr ""
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} error de integridad de datos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} errores de integridad de datos"
+msgstr ""
+
+#: nucleo/src/tools.rs:2983
+msgid "desgaste del {percent} %"
+msgstr ""
+
+#: nucleo/src/tools.rs:2986
+msgid "temperatura alta ({degrees} °C)"
+msgstr ""
+
+#: nucleo/src/tools.rs:2989
+msgid "El disco avisa de un fallo. Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2990
+msgid "El disco avisa de un fallo ({concerns}). Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr ""
+
+#: nucleo/src/tools.rs:2991
+msgid "El disco funciona correctamente."
+msgstr ""
+
+#: nucleo/src/tools.rs:2992
+msgid "El disco no indica su estado general, pero no se aprecian problemas."
+msgstr ""
+
+#: nucleo/src/tools.rs:2993
+msgid "El disco funciona, pero conviene vigilarlo: {concerns}. Mantén una copia de seguridad al día."
+msgstr ""
+
+#: nucleo/src/usage.rs:542
+msgid "El análisis se ha interrumpido por un error interno. Vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/usage.rs:561
+msgid "No se pudo iniciar el análisis porque el sistema no admite más tareas en este momento. Cierra algún programa y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/usage.rs:569
+msgid "La carpeta «{path}» no existe. Puede que se haya movido, borrado o que el disco ya no esté conectado."
+msgstr ""
+
+#: nucleo/src/usage.rs:570
+msgid "No tienes permiso para leer «{path}». Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/usage.rs:571
+msgid "«{path}» no es una carpeta."
+msgstr ""
+
+#: nucleo/src/usage.rs:572
+msgid "No se pudo abrir «{path}»: hay un bucle de enlaces simbólicos que se apuntan entre sí. Elige la carpeta real."
+msgstr ""
+
+#: nucleo/src/usage.rs:573
+msgid "No se pudo abrir «{path}»: la ruta o alguno de sus nombres es demasiado largo. Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/usage.rs:574
+msgid "La ruta «{path}» no es válida. Elige otra carpeta."
+msgstr ""
+
+#: nucleo/src/usage.rs:575
+msgid "Error de lectura del disco al abrir «{path}». El disco puede estar dañado: copia cuanto antes lo que necesites."
+msgstr ""
+
+#: nucleo/src/usage.rs:577
+msgid "«{path}» ya no responde. Si es una carpeta de red o un disco externo, comprueba la conexión y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/usage.rs:579
+msgid "El sistema no tiene recursos libres para leer «{path}» ahora mismo. Cierra algún programa y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/usage.rs:580
+msgid "No se pudo leer «{path}» (código de error {code}). Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr ""
+
+#: nucleo/src/usage.rs:581
+msgid "No se pudo leer «{path}». Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr ""

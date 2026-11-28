@@ -1,0 +1,5690 @@
+# Traducción de DiskNova: 한국어 (ko).
+msgid ""
+msgstr ""
+"Project-Id-Version: DiskNova\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs:137
+msgid "Más"
+msgstr "더 보기"
+
+#: src/app.rs:143
+#: src/app.rs:927
+msgid "Resumen"
+msgstr "개요"
+
+#: src/app.rs:143
+msgid "Espacio"
+msgstr "공간"
+
+#: src/app.rs:143
+#: src/app.rs:929
+msgid "Sectores"
+msgstr "섹터"
+
+#: src/app.rs:143
+#: src/app.rs:930
+msgid "Archivos"
+msgstr "파일"
+
+#: src/app.rs:204
+#: nucleo/src/model.rs:219
+#: nucleo/src/model.rs:459
+msgid "Extendida"
+msgstr "확장"
+
+#: src/app.rs:406
+msgid "Selecciona primero un disco."
+msgstr "먼저 디스크를 선택하세요."
+
+#: src/app.rs:408
+#: src/files_view.rs:512
+msgid "Hay una operación en curso."
+msgstr "진행 중인 작업이 있습니다."
+
+#: src/app.rs:413
+msgid "Es un disco de demostración: no se puede modificar."
+msgstr "데모 디스크이므로 수정할 수 없습니다."
+
+#: src/app.rs:416
+msgid "El disco es de solo lectura."
+msgstr "읽기 전용 디스크입니다."
+
+#: src/app.rs:420
+#: src/app.rs:516
+#: src/sectors.rs:107
+msgid "No disponible en un disco de demostración."
+msgstr "데모 디스크에서는 사용할 수 없습니다."
+
+#: src/app.rs:430
+msgid "Este disco contiene el sistema en uso: no se puede borrar desde aquí."
+msgstr "사용 중인 시스템이 들어 있는 디스크이므로 여기서는 지울 수 없습니다."
+
+#: src/app.rs:431
+msgid "Este disco contiene el sistema en uso: no se puede sobrescribir con una imagen."
+msgstr "사용 중인 시스템이 들어 있는 디스크이므로 이미지로 덮어쓸 수 없습니다."
+
+#: src/app.rs:432
+msgid "Este disco contiene el sistema en uso: no se puede cambiar su tabla de particiones."
+msgstr "사용 중인 시스템이 들어 있는 디스크이므로 파티션 테이블을 바꿀 수 없습니다."
+
+#: src/app.rs:439
+msgid "Hace falta otro disco como destino."
+msgstr "대상으로 쓸 다른 디스크가 필요합니다."
+
+#: src/app.rs:445
+msgid "El disco no tiene tabla de particiones."
+msgstr "디스크에 파티션 테이블이 없습니다."
+
+#: src/app.rs:452
+msgid "El disco está en uso por el sistema."
+msgstr "시스템에서 사용 중인 디스크입니다."
+
+#: src/app.rs:456
+msgid "Solo se pueden expulsar discos externos e imágenes."
+msgstr "외장 디스크와 이미지만 꺼낼 수 있습니다."
+
+#: src/app.rs:461
+#: src/overview.rs:123
+msgid "El disco no tiene tabla de particiones. Usa «Borrar disco» para prepararlo."
+msgstr "디스크에 파티션 테이블이 없습니다. ‘디스크 지우기’로 준비하세요."
+
+#: src/app.rs:464
+msgid "No queda espacio libre en el disco."
+msgstr "디스크에 여유 공간이 없습니다."
+
+#: src/app.rs:467
+msgid "Un disco MBR admite como máximo 4 particiones primarias."
+msgstr "MBR 디스크에는 주 파티션을 최대 4개까지 만들 수 있습니다."
+
+#: src/app.rs:475
+msgid "Selecciona una partición, no un hueco libre."
+msgstr "빈 공간이 아닌 파티션을 선택하세요."
+
+#: src/app.rs:475
+msgid "Selecciona una partición."
+msgstr "파티션을 선택하세요."
+
+#: src/app.rs:479
+msgid "La partición extendida solo contiene a las lógicas."
+msgstr "확장 파티션은 논리 파티션을 담는 용도로만 쓰입니다."
+
+#: src/app.rs:482
+msgid "La partición es de solo lectura."
+msgstr "읽기 전용 파티션입니다."
+
+#: src/app.rs:488
+msgid "El disco no tiene particiones: usa «Borrar disco»."
+msgstr "디스크에 파티션이 없습니다. ‘디스크 지우기’를 사용하세요."
+
+#: src/app.rs:491
+#: src/app.rs:535
+msgid "Está en uso por el sistema."
+msgstr "시스템에서 사용 중입니다."
+
+#: src/app.rs:494
+msgid "Contiene un volumen cifrado o LVM abierto. Ciérralo antes: desmóntalo o bloquéalo desde el explorador de archivos."
+msgstr "열려 있는 암호화된 볼륨이나 LVM이 들어 있습니다. 먼저 파일 관리자에서 마운트 해제하거나 잠그세요."
+
+#: src/app.rs:499
+msgid "Solo se redimensionan particiones."
+msgstr "파티션만 크기를 조정할 수 있습니다."
+
+#: src/app.rs:503
+msgid "Este tipo de volumen no admite nombre."
+msgstr "이 종류의 볼륨에는 이름을 붙일 수 없습니다."
+
+#: src/app.rs:505
+msgid "No tiene formato: formatéalo antes de ponerle nombre."
+msgstr "포맷되지 않았습니다. 이름을 붙이려면 먼저 포맷하세요."
+
+#: src/app.rs:513
+msgid "Ya está montado."
+msgstr "이미 마운트되어 있습니다."
+
+#: src/app.rs:520
+msgid "Está cifrado. Desbloquéalo desde el explorador de archivos: esta aplicación no abre volúmenes cifrados."
+msgstr "암호화되어 있습니다. 파일 관리자에서 잠금을 해제하세요. 이 앱은 암호화된 볼륨을 열지 않습니다."
+
+#: src/app.rs:522
+msgid "Está cifrado y ya desbloqueado: su contenido se monta desde el explorador de archivos."
+msgstr "암호화되어 있으며 이미 잠금 해제되었습니다. 내용은 파일 관리자에서 마운트합니다."
+
+#: src/app.rs:526
+msgid "No contiene un sistema de archivos que se pueda montar."
+msgstr "마운트할 수 있는 파일 시스템이 없습니다."
+
+#: src/app.rs:532
+msgid "No está montado."
+msgstr "마운트되어 있지 않습니다."
+
+#: src/app.rs:541
+msgid "Móntalo primero."
+msgstr "먼저 마운트하세요."
+
+#: src/app.rs:547
+msgid "La marca de arranque solo existe en discos MBR."
+msgstr "부팅 플래그는 MBR 디스크에만 있습니다."
+
+#: src/app.rs:623
+msgid "Montando…"
+msgstr "마운트하는 중…"
+
+#: src/app.rs:624
+msgid "{note} Carpeta: {path}"
+msgstr "{note} 폴더: {path}"
+
+#: src/app.rs:625
+#: src/app.rs:1125
+#: src/overview.rs:133
+msgid "Montado en {path}"
+msgstr "{path}에 마운트됨"
+
+#: src/app.rs:629
+msgid "Desmontando…"
+msgstr "마운트 해제하는 중…"
+
+#: src/app.rs:629
+msgid "Desmontado"
+msgstr "마운트 해제됨"
+
+#: src/app.rs:641
+msgid "Desconectando la imagen…"
+msgstr "이미지 연결을 해제하는 중…"
+
+#: src/app.rs:641
+msgid "Expulsando…"
+msgstr "꺼내는 중…"
+
+#: src/app.rs:650
+msgid "Imagen «{name}» desconectada"
+msgstr "‘{name}’ 이미지 연결 해제됨"
+
+#: src/app.rs:653
+msgid "Ya puedes desconectar «{name}»"
+msgstr "이제 ‘{name}’을(를) 분리해도 됩니다"
+
+#: src/app.rs:674
+msgid "Esa imagen ya está abierta."
+msgstr "이미 열려 있는 이미지입니다."
+
+#: src/app.rs:679
+msgid "Abriendo la imagen…"
+msgstr "이미지를 여는 중…"
+
+#: src/app.rs:682
+msgid "Imagen abierta"
+msgstr "이미지 열림"
+
+#: src/app.rs:837
+msgid "Crear imagen de la partición"
+msgstr "파티션 이미지 생성"
+
+#: src/app.rs:839
+msgid "Crear imagen del disco"
+msgstr "디스크 이미지 생성"
+
+#: src/app.rs:846
+msgid "Crear imagen de la partición…"
+msgstr "파티션 이미지 생성…"
+
+#: src/app.rs:848
+msgid "Crear imagen del disco…"
+msgstr "디스크 이미지 생성…"
+
+#: src/app.rs:855
+#: src/app.rs:1157
+msgid "Borrar disco…"
+msgstr "디스크 지우기…"
+
+#: src/app.rs:858
+msgid "Restaurar imagen en el disco…"
+msgstr "디스크에 이미지 복원…"
+
+#: src/app.rs:859
+msgid "Clonar en otro disco…"
+msgstr "다른 디스크로 복제…"
+
+#: src/app.rs:861
+msgid "Guardar tabla de particiones…"
+msgstr "파티션 테이블 저장…"
+
+#: src/app.rs:862
+msgid "Restaurar tabla de particiones…"
+msgstr "파티션 테이블 복원…"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Desconectar imagen"
+msgstr "이미지 연결 해제"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Expulsar"
+msgstr "꺼내기"
+
+#: src/app.rs:871
+#: src/app.rs:1153
+#: src/overview.rs:416
+msgid "Nueva partición…"
+msgstr "새 파티션…"
+
+#: src/app.rs:873
+#: src/app.rs:1155
+msgid "Formatear…"
+msgstr "포맷…"
+
+#: src/app.rs:874
+#: src/app.rs:1159
+msgid "Redimensionar…"
+msgstr "크기 조정…"
+
+#: src/app.rs:875
+#: src/files_view.rs:1055
+msgid "Cambiar nombre…"
+msgstr "이름 변경…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+msgid "Eliminar…"
+msgstr "삭제…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+#: src/sheets.rs:749
+msgid "Supr"
+msgstr "Delete"
+
+#: src/app.rs:879
+#: src/app.rs:1162
+#: src/app.rs:1162
+msgid "Desmontar"
+msgstr "마운트 해제"
+
+#: src/app.rs:881
+#: src/app.rs:1162
+#: src/app.rs:1162
+#: src/overview.rs:351
+#: src/usage_view.rs:143
+msgid "Montar"
+msgstr "마운트"
+
+#: src/app.rs:883
+#: src/tool_sheets.rs:449
+msgid "Abrir carpeta"
+msgstr "폴더 열기"
+
+#: src/app.rs:885
+#: src/app.rs:1167
+msgid "Primeros auxilios…"
+msgstr "검사/복구…"
+
+#: src/app.rs:887
+msgid "Quitar marca de arranque"
+msgstr "부팅 플래그 해제"
+
+#: src/app.rs:887
+msgid "Marcar como arranque"
+msgstr "부팅 파티션으로 지정"
+
+#: src/app.rs:901
+#: nucleo/src/tools.rs:935
+msgid "Archivo"
+msgstr "파일"
+
+#: src/app.rs:903
+msgid "Abrir imagen de disco…"
+msgstr "디스크 이미지 열기…"
+
+#: src/app.rs:905
+#: src/files_view.rs:1058
+msgid "Actualizar"
+msgstr "새로 고침"
+
+#: src/app.rs:907
+#: src/sheets.rs:760
+msgid "Salir"
+msgstr "종료"
+
+#: src/app.rs:909
+msgid "Disco"
+msgstr "디스크"
+
+#: src/app.rs:913
+msgid "Partición"
+msgstr "파티션"
+
+#: src/app.rs:917
+msgid "Herramientas"
+msgstr "도구"
+
+#: src/app.rs:919
+msgid "Estado de salud (SMART)"
+msgstr "건강 상태(SMART)"
+
+#: src/app.rs:920
+msgid "Prueba de velocidad"
+msgstr "속도 테스트"
+
+#: src/app.rs:921
+msgid "Explorar la superficie"
+msgstr "표면 검사"
+
+#: src/app.rs:923
+msgid "Recuperar archivos borrados…"
+msgstr "삭제된 파일 복구…"
+
+#: src/app.rs:925
+msgid "Ver"
+msgstr "보기"
+
+#: src/app.rs:928
+msgid "Uso del espacio"
+msgstr "공간 사용량"
+
+#: src/app.rs:933
+msgid "Tema claro"
+msgstr "밝은 테마"
+
+#: src/app.rs:935
+msgid "Tema oscuro"
+msgstr "어두운 테마"
+
+#: src/app.rs:938
+msgid "Color de acento"
+msgstr "강조 색상"
+
+#: src/app.rs:958
+msgid "Idioma"
+msgstr "언어"
+
+#: src/app.rs:960
+msgid "Automático"
+msgstr "자동"
+
+#: src/app.rs:974
+msgid "Ayuda"
+msgstr "도움말"
+
+#: src/app.rs:976
+#: src/sheets.rs:737
+msgid "Atajos de teclado"
+msgstr "키보드 단축키"
+
+#: src/app.rs:978
+msgid "Acerca de {name}"
+msgstr "{name} 정보"
+
+#: src/app.rs:1014
+#: src/files_view.rs:1027
+msgid "Actualizar (F5)"
+msgstr "새로 고침(F5)"
+
+#: src/app.rs:1026
+msgid "Modo demostración"
+msgstr "데모 모드"
+
+#: src/app.rs:1028
+msgid "Acceso a los discos autorizado"
+msgstr "디스크 접근 인증됨"
+
+#: src/app.rs:1030
+msgid "Leer o cambiar pide contraseña"
+msgstr "읽기·변경 시 암호 필요"
+
+#: src/app.rs:1043
+msgid "Leyendo los discos…"
+msgstr "디스크를 읽는 중…"
+
+#: src/app.rs:1048
+msgid "Internos"
+msgstr "내장"
+
+#: src/app.rs:1049
+msgid "Externos"
+msgstr "외장"
+
+#: src/app.rs:1050
+#: src/image_sheet.rs:252
+#: src/sheets.rs:123
+msgid "Imágenes de disco"
+msgstr "디스크 이미지"
+
+#: src/app.rs:1067
+msgid "No se ha encontrado ningún disco"
+msgstr "디스크를 찾을 수 없습니다"
+
+#: src/app.rs:1153
+#: src/sheets.rs:540
+msgid "Nueva partición"
+msgstr "새 파티션"
+
+#: src/app.rs:1155
+#: src/sheets.rs:580
+#: src/sheets.rs:746
+msgid "Formatear"
+msgstr "포맷"
+
+#: src/app.rs:1157
+msgid "Borrar disco"
+msgstr "디스크 지우기"
+
+#: src/app.rs:1159
+#: src/sheets.rs:625
+#: src/sheets.rs:747
+msgid "Redimensionar"
+msgstr "크기 조정"
+
+#: src/app.rs:1160
+#: src/files_view.rs:827
+#: src/files_view.rs:997
+#: src/sheets.rs:664
+msgid "Eliminar"
+msgstr "삭제"
+
+#: src/app.rs:1167
+#: src/sheets.rs:751
+msgid "Primeros auxilios"
+msgstr "검사/복구"
+
+#: src/app.rs:1168
+#: src/image_sheet.rs:320
+msgid "Crear imagen"
+msgstr "이미지 생성"
+
+#: src/app.rs:1180
+msgid "Más acciones"
+msgstr "기타 동작"
+
+#: src/app.rs:1230
+msgid "No se han podido leer los discos"
+msgstr "디스크를 읽을 수 없습니다"
+
+#: src/app.rs:1233
+msgid "Reintentar"
+msgstr "다시 시도"
+
+#: src/app.rs:1251
+msgid "No hay ningún disco seleccionado"
+msgstr "선택한 디스크가 없습니다"
+
+#: src/app.rs:1252
+msgid "Conecta un disco o abre una imagen con Archivo → Abrir imagen de disco."
+msgstr "디스크를 연결하거나 파일 → 디스크 이미지 열기로 이미지를 여세요."
+
+#: src/app.rs:1368
+msgid "Hay una operación en curso: espera a que termine, o detenla, antes de cerrar."
+msgstr "진행 중인 작업이 있습니다. 닫기 전에 작업이 끝날 때까지 기다리거나 중지하세요."
+
+#: src/files_view.rs:35
+#: nucleo/src/model.rs:206
+msgid "Carpeta personal"
+msgstr "홈 폴더"
+
+#: src/files_view.rs:37
+msgid "Equipo"
+msgstr "컴퓨터"
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres copiar."
+msgstr "복사할 항목을 선택하세요."
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres mover."
+msgstr "이동할 항목을 선택하세요."
+
+#: src/files_view.rs:522
+msgid "La carpeta del otro panel no se puede abrir."
+msgstr "다른 패널의 폴더를 열 수 없습니다."
+
+#: src/files_view.rs:525
+msgid "Los dos paneles muestran la misma carpeta."
+msgstr "두 패널이 같은 폴더를 표시하고 있습니다."
+
+#: src/files_view.rs:531
+msgid "Esta carpeta no se puede abrir."
+msgstr "이 폴더를 열 수 없습니다."
+
+#: src/files_view.rs:537
+msgid "Selecciona el elemento al que quieres cambiar el nombre."
+msgstr "이름을 변경할 항목을 선택하세요."
+
+#: src/files_view.rs:538
+msgid "Selecciona un solo elemento."
+msgstr "항목을 하나만 선택하세요."
+
+#: src/files_view.rs:542
+msgid "Selecciona lo que quieres eliminar."
+msgstr "삭제할 항목을 선택하세요."
+
+#: src/files_view.rs:564
+msgid "Carpeta nueva"
+msgstr "새 폴더"
+
+#: src/files_view.rs:597
+msgid "No se puede mover"
+msgstr "이동할 수 없습니다"
+
+#: src/files_view.rs:597
+msgid "No se puede copiar"
+msgstr "복사할 수 없습니다"
+
+#: src/files_view.rs:619
+#: nucleo/src/files.rs:61
+msgid "Operación cancelada."
+msgstr "작업이 취소되었습니다."
+
+#: src/files_view.rs:623
+#: src/image_sheet.rs:378
+msgid "Copia detenida"
+msgstr "복사 중지됨"
+
+#: src/files_view.rs:624
+msgid "Traslado detenido"
+msgstr "이동 중지됨"
+
+#: src/files_view.rs:625
+msgid "Eliminación detenida"
+msgstr "삭제 중지됨"
+
+#: src/files_view.rs:629
+#: src/files_view.rs:630
+#: src/image_sheet.rs:380
+#: src/sheets.rs:167
+msgid "No se ha podido completar"
+msgstr "완료하지 못했습니다"
+
+#: src/files_view.rs:631
+msgid "Terminado con incidencias"
+msgstr "일부 문제와 함께 완료됨"
+
+#: src/files_view.rs:657
+msgid "Preparando el traslado…"
+msgstr "이동을 준비하는 중…"
+
+#: src/files_view.rs:657
+msgid "Preparando la copia…"
+msgstr "복사를 준비하는 중…"
+
+#: src/files_view.rs:658
+msgid "Contando los archivos y comprobando el destino."
+msgstr "파일 수를 세고 대상을 확인하고 있습니다."
+
+#: src/files_view.rs:662
+#: src/files_view.rs:862
+#: src/sheets.rs:384
+#: src/sheets.rs:694
+#: src/tool_sheets.rs:232
+msgid "Cancelar"
+msgstr "취소"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elemento a «{dest}»"
+msgstr "항목 {n}개를 ‘{dest}’(으)로 복사하는 중"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elementos a «{dest}»"
+msgstr "항목 {n}개를 ‘{dest}’(으)로 복사하는 중"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elemento a «{dest}»"
+msgstr "항목 {n}개를 ‘{dest}’(으)로 이동하는 중"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elementos a «{dest}»"
+msgstr "항목 {n}개를 ‘{dest}’(으)로 이동하는 중"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elemento"
+msgstr "항목 {n}개를 삭제하는 중"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elementos"
+msgstr "항목 {n}개를 삭제하는 중"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elemento"
+msgstr "항목 {n}개 중 {done}개"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elementos"
+msgstr "항목 {n}개 중 {done}개"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivo"
+msgstr "{total} 중 {bytes} · 파일 {n}개 중 {done}개"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivos"
+msgstr "{total} 중 {bytes} · 파일 {n}개 중 {done}개"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+msgid "Deteniendo…"
+msgstr "중지하는 중…"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+#: src/usage_view.rs:173
+msgid "Detener"
+msgstr "중지"
+
+#: src/files_view.rs:734
+#: src/files_view.rs:734
+msgid "{names} y {n} más"
+msgstr "{names} 외 {n}개"
+
+#: src/files_view.rs:744
+#: src/files_view.rs:1241
+#: src/overview.rs:331
+#: src/overview.rs:362
+#: src/sheets.rs:442
+msgid "Nombre"
+msgstr "이름"
+
+#: src/files_view.rs:771
+#: src/files_view.rs:995
+msgid "Nueva carpeta"
+msgstr "새 폴더"
+
+#: src/files_view.rs:771
+msgid "Se creará en «{folder}»."
+msgstr "‘{folder}’에 생성됩니다."
+
+#: src/files_view.rs:774
+#: src/sheets.rs:553
+msgid "Crear"
+msgstr "생성"
+
+#: src/files_view.rs:792
+#: src/files_view.rs:996
+#: src/sheets.rs:642
+#: src/sheets.rs:748
+msgid "Cambiar nombre"
+msgstr "이름 변경"
+
+#: src/files_view.rs:792
+msgid "Nombre nuevo para «{name}»."
+msgstr "‘{name}’의 새 이름입니다."
+
+#: src/files_view.rs:795
+#: src/sheets.rs:649
+msgid "Guardar"
+msgstr "저장"
+
+#: src/files_view.rs:815
+#: src/sheets.rs:659
+msgid "¿Eliminar «{name}»?"
+msgstr "‘{name}’을(를) 삭제하시겠습니까?"
+
+#: src/files_view.rs:816
+msgid "La carpeta se eliminará para siempre, con todo lo que contiene. No hay papelera: no se puede deshacer."
+msgstr "폴더와 그 안의 모든 내용이 영구적으로 삭제됩니다. 휴지통이 없으므로 되돌릴 수 없습니다."
+
+#: src/files_view.rs:816
+msgid "Se eliminará para siempre. No hay papelera: no se puede deshacer."
+msgstr "영구적으로 삭제됩니다. 휴지통이 없으므로 되돌릴 수 없습니다."
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elemento?"
+msgstr "항목 {n}개를 삭제하시겠습니까?"
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elementos?"
+msgstr "항목 {n}개를 삭제하시겠습니까?"
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre, con todo lo que contienen las carpetas. No hay papelera: no se puede deshacer."
+msgstr "폴더 안의 모든 내용과 함께 영구적으로 삭제됩니다. 휴지통이 없으므로 되돌릴 수 없습니다."
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre. No hay papelera: no se puede deshacer."
+msgstr "영구적으로 삭제됩니다. 휴지통이 없으므로 되돌릴 수 없습니다."
+
+#: src/files_view.rs:840
+msgid "«{name}» ya existe en el destino"
+msgstr "‘{name}’이(가) 대상에 이미 있습니다"
+
+#: src/files_view.rs:841
+msgid "{n} elemento ya existe en el destino"
+msgstr "항목 {n}개가 대상에 이미 있습니다"
+
+#: src/files_view.rs:841
+msgid "{n} elementos ya existen en el destino"
+msgstr "항목 {n}개가 대상에 이미 있습니다"
+
+#: src/files_view.rs:843
+msgid "En «{dest}» ya hay elementos con el mismo nombre. Reemplazar los sustituye (las carpetas se fusionan), Conservar ambos trae los nuevos con otro nombre y Omitir los deja como están."
+msgstr "‘{dest}’에 같은 이름의 항목이 이미 있습니다. ‘바꾸기’는 기존 항목을 대체하고(폴더는 합쳐집니다), ‘둘 다 유지’는 새 항목을 다른 이름으로 가져오며, ‘건너뛰기’는 그대로 둡니다."
+
+#: src/files_view.rs:853
+msgid "Conservar ambos"
+msgstr "둘 다 유지"
+
+#: src/files_view.rs:856
+msgid "Reemplazar"
+msgstr "바꾸기"
+
+#: src/files_view.rs:859
+msgid "Omitir"
+msgstr "건너뛰기"
+
+#: src/files_view.rs:993
+#: src/files_view.rs:1052
+msgid "Copiar"
+msgstr "복사"
+
+#: src/files_view.rs:993
+msgid "Copia lo seleccionado a la carpeta del otro panel"
+msgstr "선택한 항목을 다른 패널의 폴더로 복사합니다"
+
+#: src/files_view.rs:994
+#: src/files_view.rs:1053
+msgid "Mover"
+msgstr "이동"
+
+#: src/files_view.rs:994
+msgid "Mueve lo seleccionado a la carpeta del otro panel"
+msgstr "선택한 항목을 다른 패널의 폴더로 이동합니다"
+
+#: src/files_view.rs:995
+msgid "Crea una carpeta en el panel activo (Ctrl+N)"
+msgstr "활성 패널에 폴더를 만듭니다(Ctrl+N)"
+
+#: src/files_view.rs:996
+msgid "Cambia el nombre del elemento seleccionado (F2)"
+msgstr "선택한 항목의 이름을 변경합니다(F2)"
+
+#: src/files_view.rs:997
+msgid "Elimina lo seleccionado para siempre (Supr)"
+msgstr "선택한 항목을 영구적으로 삭제합니다(Delete)"
+
+#: src/files_view.rs:1038
+msgid "Mostrar ocultos (activado)"
+msgstr "숨김 항목 표시(켜짐)"
+
+#: src/files_view.rs:1038
+#: src/files_view.rs:1057
+msgid "Mostrar ocultos"
+msgstr "숨김 항목 표시"
+
+#: src/files_view.rs:1054
+msgid "Nueva carpeta…"
+msgstr "새 폴더…"
+
+#: src/files_view.rs:1101
+msgid "{n} elemento"
+msgstr "항목 {n}개"
+
+#: src/files_view.rs:1101
+msgid "{n} elementos"
+msgstr "항목 {n}개"
+
+#: src/files_view.rs:1102
+msgid "{n} elemento · {free} libres"
+msgstr "항목 {n}개 · {free} 사용 가능"
+
+#: src/files_view.rs:1102
+msgid "{n} elementos · {free} libres"
+msgstr "항목 {n}개 · {free} 사용 가능"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionado de {total}"
+msgstr "{total}개 중 {n}개 선택됨"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionados de {total}"
+msgstr "{total}개 중 {n}개 선택됨"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionado de {total} · {free} libres"
+msgstr "{total}개 중 {n}개 선택됨 · {free} 사용 가능"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionados de {total} · {free} libres"
+msgstr "{total}개 중 {n}개 선택됨 · {free} 사용 가능"
+
+#: src/files_view.rs:1170
+#: src/sheets.rs:606
+msgid "{size} libres"
+msgstr "{size} 사용 가능"
+
+#: src/files_view.rs:1178
+msgid "Sin montar"
+msgstr "마운트되지 않음"
+
+#: src/files_view.rs:1180
+msgid "Montar «{name}»"
+msgstr "‘{name}’ 마운트"
+
+#: src/files_view.rs:1218
+msgid "Subir un nivel (Retroceso)"
+msgstr "상위 폴더로 이동(Backspace)"
+
+#: src/files_view.rs:1242
+#: src/image_sheet.rs:263
+#: src/overview.rs:364
+#: src/overview.rs:432
+#: src/sheets.rs:547
+msgid "Tamaño"
+msgstr "크기"
+
+#: src/files_view.rs:1244
+msgid "Modificado"
+msgstr "수정한 날짜"
+
+#: src/files_view.rs:1275
+#: src/usage_view.rs:330
+#: src/usage_view.rs:426
+msgid "Carpeta vacía"
+msgstr "빈 폴더"
+
+#: src/files_view.rs:1355
+msgid "Enlace simbólico"
+msgstr "심볼릭 링크"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para abrir esta carpeta"
+msgstr "이 폴더를 열 권한이 없습니다"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para leer este archivo"
+msgstr "이 파일을 읽을 권한이 없습니다"
+
+#: src/image_sheet.rs:55
+msgid "«{name}» contiene un volumen cifrado o un grupo LVM abierto. Ciérralo o desactívalo antes de sobrescribir el disco."
+msgstr "‘{name}’에 열려 있는 암호화된 볼륨이나 LVM 그룹이 들어 있습니다. 디스크를 덮어쓰기 전에 닫거나 비활성화하세요."
+
+#: src/image_sheet.rs:73
+msgid ""
+"{error}\n"
+"Los volúmenes de este disco que estaban montados se han quedado desmontados."
+msgstr ""
+"{error}\n"
+"이 디스크에서 마운트되어 있던 볼륨은 마운트 해제된 상태로 남았습니다."
+
+#: src/image_sheet.rs:127
+#: src/jobs.rs:134
+#: src/sectors.rs:105
+#: src/tool_sheets.rs:89
+#: src/tool_sheets.rs:581
+msgid "Esperando autorización…"
+msgstr "인증을 기다리는 중…"
+
+#: src/image_sheet.rs:182
+#: src/image_sheet.rs:301
+msgid "El disco de destino ha cambiado o se ha desconectado. Vuelve a elegirlo."
+msgstr "대상 디스크가 바뀌었거나 연결이 끊겼습니다. 다시 선택하세요."
+
+#: src/image_sheet.rs:229
+msgid "Guarda en un archivo una copia exacta de esta partición ({size}). Contiene solo la partición, no el disco entero ni su tabla de particiones."
+msgstr "이 파티션({size})을 그대로 복사해 파일로 저장합니다. 파티션만 담기며 디스크 전체나 파티션 테이블은 포함되지 않습니다."
+
+#: src/image_sheet.rs:231
+msgid "Guarda en un archivo una copia exacta del disco entero ({size}). Sirve como copia de seguridad o para restaurarla después en otro disco."
+msgstr "디스크 전체({size})를 그대로 복사해 파일로 저장합니다. 백업용으로 쓰거나 나중에 다른 디스크에 복원할 수 있습니다."
+
+#: src/image_sheet.rs:233
+msgid "Crear una imagen de «{name}»"
+msgstr "‘{name}’ 이미지 생성"
+
+#: src/image_sheet.rs:234
+msgid "Guardar en"
+msgstr "저장 위치"
+
+#: src/image_sheet.rs:235
+#: src/image_sheet.rs:250
+msgid "Ningún archivo elegido"
+msgstr "선택한 파일 없음"
+
+#: src/image_sheet.rs:236
+#: src/image_sheet.rs:251
+msgid "Elegir…"
+msgstr "선택…"
+
+#: src/image_sheet.rs:238
+msgid "Guardar la imagen de disco"
+msgstr "디스크 이미지 저장"
+
+#: src/image_sheet.rs:248
+msgid "Restaurar una imagen en «{name}»"
+msgstr "‘{name}’에 이미지 복원"
+
+#: src/image_sheet.rs:248
+msgid "El contenido actual del disco ({size}) se sustituirá por el de la imagen. Esta acción no se puede deshacer."
+msgstr "디스크의 현재 내용({size})이 이미지의 내용으로 대체됩니다. 이 동작은 되돌릴 수 없습니다."
+
+#: src/image_sheet.rs:249
+msgid "Imagen"
+msgstr "이미지"
+
+#: src/image_sheet.rs:252
+msgid "Imagen que restaurar"
+msgstr "복원할 이미지"
+
+#: src/image_sheet.rs:252
+#: src/sheets.rs:112
+#: src/sheets.rs:124
+msgid "Todos los archivos"
+msgstr "모든 파일"
+
+#: src/image_sheet.rs:264
+msgid "{size} (el disco tiene {disk_size})"
+msgstr "{size} (디스크 크기: {disk_size})"
+
+#: src/image_sheet.rs:272
+#: src/image_sheet.rs:306
+msgid "Verificar la copia al terminar"
+msgstr "완료 후 복사본 검증"
+
+#: src/image_sheet.rs:276
+msgid "Clonar «{name}»"
+msgstr "‘{name}’ 복제"
+
+#: src/image_sheet.rs:276
+msgid "Copia el disco entero, sector a sector, en otro disco. Todo lo que haya en el disco de destino se perderá."
+msgstr "디스크 전체를 섹터 단위로 다른 디스크에 복사합니다. 대상 디스크의 모든 내용이 사라집니다."
+
+#: src/image_sheet.rs:278
+msgid "Destino"
+msgstr "대상"
+
+#: src/image_sheet.rs:279
+msgid "Elige un disco"
+msgstr "디스크 선택"
+
+#: src/image_sheet.rs:321
+#: src/sheets.rs:708
+msgid "Restaurar"
+msgstr "복원"
+
+#: src/image_sheet.rs:322
+msgid "Clonar"
+msgstr "복제"
+
+#: src/image_sheet.rs:337
+msgid "Creando la imagen"
+msgstr "이미지 생성 중"
+
+#: src/image_sheet.rs:338
+msgid "Restaurando la imagen"
+msgstr "이미지 복원 중"
+
+#: src/image_sheet.rs:339
+msgid "Clonando el disco"
+msgstr "디스크 복제 중"
+
+#: src/image_sheet.rs:348
+msgid "Verificando · {done} de {total}"
+msgstr "검증 중 · {total} 중 {done}"
+
+#: src/image_sheet.rs:350
+#: src/tool_sheets.rs:424
+msgid "{done} de {total}"
+msgstr "{total} 중 {done}"
+
+#: src/image_sheet.rs:356
+msgid "{speed} MB/s · quedan {time}"
+msgstr "{speed} MB/s · {time} 남음"
+
+#: src/image_sheet.rs:376
+msgid "La imagen incompleta se ha borrado."
+msgstr "완성되지 않은 이미지를 삭제했습니다."
+
+#: src/image_sheet.rs:376
+msgid "El disco de destino ha quedado a medias: su contenido no es válido."
+msgstr "대상 디스크에 일부만 기록되어 내용이 유효하지 않습니다."
+
+#: src/image_sheet.rs:381
+#: nucleo/src/imaging.rs:317
+msgid "Terminado"
+msgstr "완료"
+
+#: src/image_sheet.rs:381
+msgid "La copia se ha completado."
+msgstr "복사가 완료되었습니다."
+
+#: src/image_sheet.rs:385
+#: src/sheets.rs:726
+msgid "Aceptar"
+msgstr "확인"
+
+#: src/jobs.rs:40
+msgid "No se pudo localizar el programa: {error}"
+msgstr "프로그램을 찾을 수 없습니다: {error}"
+
+#: src/jobs.rs:55
+msgid "No se pudo iniciar el proceso auxiliar."
+msgstr "도우미 프로세스를 시작할 수 없습니다."
+
+#: src/jobs.rs:140
+#: nucleo/src/imaging.rs:302
+msgid "Preparando…"
+msgstr "준비하는 중…"
+
+#: src/main.rs:44
+msgid ""
+"{name} {version} — utilidad de discos\n"
+"\n"
+"Uso: disknova [opciones] [imagen]\n"
+"\n"
+"  imagen       Archivo de imagen de disco que se abre al arrancar\n"
+"  --demo       Muestra discos de demostración (no toca ningún disco real)\n"
+"  --version    Muestra la versión\n"
+"  --help       Muestra esta ayuda"
+msgstr ""
+"{name} {version} — 디스크 유틸리티\n"
+"\n"
+"사용법: disknova [옵션] [이미지]\n"
+"\n"
+"  이미지       시작할 때 열 디스크 이미지 파일\n"
+"  --demo       데모 디스크를 표시합니다(실제 디스크는 건드리지 않음)\n"
+"  --version    버전을 표시합니다\n"
+"  --help       이 도움말을 표시합니다"
+
+#: src/overview.rs:13
+msgid "Sí"
+msgstr "예"
+
+#: src/overview.rs:13
+msgid "No"
+msgstr "아니요"
+
+#: src/overview.rs:27
+msgid "{size} ({count} bytes)"
+msgstr "{size} ({count}바이트)"
+
+#: src/overview.rs:41
+msgid "Disco de demostración. Sirve para probar la aplicación: ninguna operación lo modifica."
+msgstr "데모 디스크입니다. 앱을 시험해 보는 용도이며 어떤 작업도 이 디스크를 수정하지 않습니다."
+
+#: src/overview.rs:59
+#: src/overview.rs:152
+msgid "Espacio libre"
+msgstr "여유 공간"
+
+#: src/overview.rs:59
+msgid "{size} sin asignar en {disk}"
+msgstr "{disk}에 할당되지 않은 공간 {size}"
+
+#: src/overview.rs:76
+msgid "En uso por el sistema"
+msgstr "시스템에서 사용 중"
+
+#: src/overview.rs:76
+msgid "Contiene el sistema que está en marcha: no se puede borrar ni desmontar desde aquí."
+msgstr "실행 중인 시스템이 들어 있으므로 여기서는 지우거나 마운트 해제할 수 없습니다."
+
+#: src/overview.rs:80
+msgid "Montado"
+msgstr "마운트됨"
+
+#: src/overview.rs:84
+#: src/overview.rs:336
+msgid "Solo lectura"
+msgstr "읽기 전용"
+
+#: src/overview.rs:87
+#: src/overview.rs:335
+msgid "Externo"
+msgstr "외장"
+
+#: src/overview.rs:112
+#: nucleo/src/model.rs:26
+msgid "Sin tabla de particiones"
+msgstr "파티션 테이블 없음"
+
+#: src/overview.rs:147
+#: src/overview.rs:264
+msgid "Libre"
+msgstr "여유"
+
+#: src/overview.rs:152
+msgid "Espacio libre (zona lógica)"
+msgstr "여유 공간(논리 영역)"
+
+#: src/overview.rs:255
+#: src/overview.rs:323
+msgid "Capacidad"
+msgstr "용량"
+
+#: src/overview.rs:257
+msgid "{percent} % usado"
+msgstr "{percent}% 사용됨"
+
+#: src/overview.rs:264
+msgid "Usado"
+msgstr "사용됨"
+
+#: src/overview.rs:264
+msgid "Total"
+msgstr "전체"
+
+#: src/overview.rs:317
+#: src/overview.rs:360
+#: src/overview.rs:392
+msgid "Dispositivo"
+msgstr "장치"
+
+#: src/overview.rs:318
+msgid "Modelo"
+msgstr "모델"
+
+#: src/overview.rs:319
+msgid "Número de serie"
+msgstr "일련 번호"
+
+#: src/overview.rs:320
+msgid "Firmware"
+msgstr "펌웨어"
+
+#: src/overview.rs:321
+msgid "Conexión"
+msgstr "연결"
+
+#: src/overview.rs:322
+msgid "Tipo"
+msgstr "종류"
+
+#: src/overview.rs:322
+#: nucleo/src/model.rs:49
+#: nucleo/src/model.rs:312
+msgid "Imagen de disco"
+msgstr "디스크 이미지"
+
+#: src/overview.rs:322
+msgid "Disco duro (HDD)"
+msgstr "하드 디스크(HDD)"
+
+#: src/overview.rs:322
+msgid "Estado sólido (SSD)"
+msgstr "솔리드 스테이트(SSD)"
+
+#: src/overview.rs:324
+#: src/sheets.rs:112
+msgid "Tabla de particiones"
+msgstr "파티션 테이블"
+
+#: src/overview.rs:327
+msgid "Particiones"
+msgstr "파티션"
+
+#: src/overview.rs:328
+msgid "Sin asignar"
+msgstr "할당되지 않음"
+
+#: src/overview.rs:330
+#: src/overview.rs:361
+msgid "Sistema de archivos"
+msgstr "파일 시스템"
+
+#: src/overview.rs:332
+#: src/overview.rs:363
+msgid "Montado en"
+msgstr "마운트 위치"
+
+#: src/overview.rs:334
+msgid "Tamaño de sector"
+msgstr "섹터 크기"
+
+#: src/overview.rs:334
+msgid "{size} bytes"
+msgstr "{size}바이트"
+
+#: src/overview.rs:334
+msgid "{size} bytes (físico {physical})"
+msgstr "{size}바이트(물리 {physical})"
+
+#: src/overview.rs:338
+msgid "Archivo de imagen"
+msgstr "이미지 파일"
+
+#: src/overview.rs:340
+msgid "Información del disco"
+msgstr "디스크 정보"
+
+#: src/overview.rs:349
+msgid "Monta el volumen para ver cuánto espacio tiene ocupado."
+msgstr "사용 중인 공간을 보려면 볼륨을 마운트하세요."
+
+#: src/overview.rs:363
+msgid "Intercambio activo"
+msgstr "스왑 사용 중"
+
+#: src/overview.rs:365
+msgid "Tipo de partición"
+msgstr "파티션 종류"
+
+#: src/overview.rs:366
+msgid "Nombre de la partición"
+msgstr "파티션 이름"
+
+#: src/overview.rs:367
+msgid "Número"
+msgstr "번호"
+
+#: src/overview.rs:368
+msgid "{number} (lógica)"
+msgstr "{number} (논리)"
+
+#: src/overview.rs:369
+msgid "{number} (extendida)"
+msgstr "{number} (확장)"
+
+#: src/overview.rs:370
+msgid "{number} (primaria)"
+msgstr "{number} (주)"
+
+#: src/overview.rs:373
+#: src/overview.rs:433
+msgid "Inicio"
+msgstr "시작"
+
+#: src/overview.rs:373
+#: src/overview.rs:374
+#: src/overview.rs:433
+#: src/overview.rs:434
+msgid "{size} (sector {sector})"
+msgstr "{size} (섹터 {sector})"
+
+#: src/overview.rs:374
+#: src/overview.rs:434
+msgid "Fin"
+msgstr "끝"
+
+#: src/overview.rs:376
+msgid "UUID de la partición"
+msgstr "파티션 UUID"
+
+#: src/overview.rs:379
+#: nucleo/src/model.rs:205
+msgid "Arranque"
+msgstr "부팅"
+
+#: src/overview.rs:381
+msgid "Información del volumen"
+msgstr "볼륨 정보"
+
+#: src/overview.rs:385
+msgid "Contiene"
+msgstr "내용"
+
+#: src/overview.rs:389
+msgid "Volumen cifrado abierto"
+msgstr "열려 있는 암호화된 볼륨"
+
+#: src/overview.rs:390
+msgid "Volumen lógico LVM"
+msgstr "LVM 논리 볼륨"
+
+#: src/overview.rs:396
+msgid "{size} · {fs} · montado en {path}"
+msgstr "{size} · {fs} · {path}에 마운트됨"
+
+#: src/overview.rs:411
+msgid "Espacio sin asignar"
+msgstr "할당되지 않은 공간"
+
+#: src/overview.rs:412
+msgid "Puedes crear aquí una partición nueva o ampliar la partición anterior."
+msgstr "여기에 새 파티션을 만들거나 앞의 파티션을 확장할 수 있습니다."
+
+#: src/overview.rs:435
+msgid "Zona"
+msgstr "영역"
+
+#: src/overview.rs:435
+msgid "Dentro de la partición extendida"
+msgstr "확장 파티션 내부"
+
+#: src/overview.rs:435
+msgid "Primaria"
+msgstr "주"
+
+#: src/overview.rs:437
+msgid "Información del hueco"
+msgstr "빈 공간 정보"
+
+#: src/sectors.rs:97
+msgid "Visor de sectores"
+msgstr "섹터 뷰어"
+
+#: src/sectors.rs:98
+msgid "Muestra el contenido en bruto de «{name}», byte a byte. Solo lectura."
+msgstr "‘{name}’의 원시 내용을 바이트 단위로 표시합니다. 읽기 전용입니다."
+
+#: src/sectors.rs:108
+msgid "Leer sectores"
+msgstr "섹터 읽기"
+
+#: src/sectors.rs:170
+msgid "Primer sector"
+msgstr "첫 섹터"
+
+#: src/sectors.rs:173
+msgid "Sector anterior (Re Pág)"
+msgstr "이전 섹터(Page Up)"
+
+#: src/sectors.rs:176
+msgid "Sector siguiente (Av Pág)"
+msgstr "다음 섹터(Page Down)"
+
+#: src/sectors.rs:179
+msgid "Último sector"
+msgstr "마지막 섹터"
+
+#: src/sectors.rs:183
+msgid "Sector {number}"
+msgstr "섹터 {number}"
+
+#: src/sectors.rs:184
+msgid "de {total} · {size} bytes · desplazamiento {offset}"
+msgstr "/ {total} · {size}바이트 · 오프셋 {offset}"
+
+#: src/sectors.rs:187
+msgid "Ir"
+msgstr "이동"
+
+#: src/sectors.rs:188
+msgid "Nº de sector"
+msgstr "섹터 번호"
+
+#: src/sectors.rs:195
+msgid "El último sector es el {number}."
+msgstr "마지막 섹터는 {number}번입니다."
+
+#: src/sectors.rs:196
+msgid "Escribe un número de sector (decimal, o hexadecimal con 0x)."
+msgstr "섹터 번호를 입력하세요(10진수 또는 0x로 시작하는 16진수)."
+
+#: src/sectors.rs:226
+msgid "Leyendo…"
+msgstr "읽는 중…"
+
+#: src/sheets.rs:112
+msgid "Copia de la tabla de particiones"
+msgstr "파티션 테이블 백업"
+
+#: src/sheets.rs:122
+msgid "Abrir imagen de disco"
+msgstr "디스크 이미지 열기"
+
+#: src/sheets.rs:133
+msgid "Guardar la tabla de particiones"
+msgstr "파티션 테이블 저장"
+
+#: src/sheets.rs:137
+msgid "Guardando la tabla de particiones…"
+msgstr "파티션 테이블을 저장하는 중…"
+
+#: src/sheets.rs:161
+msgid "Hecho"
+msgstr "완료"
+
+#: src/sheets.rs:163
+msgid "Operación terminada"
+msgstr "작업 완료"
+
+#: src/sheets.rs:205
+msgid "El disco ha cambiado o se ha desconectado: la acción se ha cancelado."
+msgstr "디스크가 바뀌었거나 연결이 끊겨 동작이 취소되었습니다."
+
+#: src/sheets.rs:264
+msgid "No se puede hacer"
+msgstr "수행할 수 없습니다"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Ocultar detalles"
+msgstr "세부 정보 숨기기"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Mostrar detalles"
+msgstr "세부 정보 보기"
+
+#: src/sheets.rs:314
+msgid "No desconectes el disco ni cierres la aplicación."
+msgstr "디스크를 분리하거나 앱을 닫지 마세요."
+
+#: src/sheets.rs:426
+msgid "El formato habitual de Linux. No se lee desde Windows ni macOS."
+msgstr "Linux의 기본 포맷입니다. Windows와 macOS에서는 읽을 수 없습니다."
+
+#: src/sheets.rs:427
+msgid "Compatible con casi todo. Los archivos no pueden pasar de 4 GB."
+msgstr "거의 모든 기기와 호환됩니다. 파일 하나가 4 GB를 넘을 수 없습니다."
+
+#: src/sheets.rs:428
+msgid "Para memorias y discos externos: funciona en Linux, Windows y macOS."
+msgstr "USB 메모리와 외장 디스크용입니다. Linux, Windows, macOS에서 모두 사용할 수 있습니다."
+
+#: src/sheets.rs:429
+msgid "El formato de Windows. Linux lo lee y escribe."
+msgstr "Windows의 포맷입니다. Linux에서 읽고 쓸 수 있습니다."
+
+#: src/sheets.rs:430
+msgid "Formato moderno de Linux con instantáneas y compresión."
+msgstr "스냅샷과 압축을 지원하는 Linux의 최신 포맷입니다."
+
+#: src/sheets.rs:431
+msgid "Formato de Linux pensado para archivos muy grandes."
+msgstr "아주 큰 파일에 적합한 Linux 포맷입니다."
+
+#: src/sheets.rs:432
+msgid "Memoria de intercambio para Linux."
+msgstr "Linux용 스왑 메모리입니다."
+
+#: src/sheets.rs:433
+msgid "Se crea la partición vacía, sin formato."
+msgstr "포맷하지 않은 빈 파티션을 만듭니다."
+
+#: src/sheets.rs:444
+msgid "Sin nombre"
+msgstr "이름 없음"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} carácter"
+msgstr "최대 {n}자"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} caracteres"
+msgstr "최대 {n}자"
+
+#: src/sheets.rs:491
+msgid "Mínimo {size}"
+msgstr "최소 {size}"
+
+#: src/sheets.rs:492
+msgid "Máximo {size}"
+msgstr "최대 {size}"
+
+#: src/sheets.rs:506
+msgid "¿Borrar «{name}»?"
+msgstr "‘{name}’을(를) 지우시겠습니까?"
+
+#: src/sheets.rs:506
+msgid "Se eliminarán todas las particiones y todos los datos del disco ({size}). Esta acción no se puede deshacer."
+msgstr "디스크의 모든 파티션과 모든 데이터({size})가 삭제됩니다. 이 동작은 되돌릴 수 없습니다."
+
+#: src/sheets.rs:508
+#: src/sheets.rs:542
+#: src/sheets.rs:565
+msgid "Formato"
+msgstr "포맷"
+
+#: src/sheets.rs:511
+msgid "El disco queda vacío: solo con la tabla de particiones, sin ninguna partición."
+msgstr "디스크가 비워집니다. 파티션 테이블만 있고 파티션은 없습니다."
+
+#: src/sheets.rs:514
+msgid "Esquema"
+msgstr "방식"
+
+#: src/sheets.rs:521
+msgid "GPT es el esquema actual: recomendado salvo para equipos muy antiguos."
+msgstr "GPT는 현재 표준 방식입니다. 아주 오래된 컴퓨터가 아니라면 권장합니다."
+
+#: src/sheets.rs:521
+msgid "MBR solo hace falta para equipos antiguos; admite hasta 2 TB."
+msgstr "MBR은 오래된 컴퓨터에만 필요하며 최대 2 TB까지 지원합니다."
+
+#: src/sheets.rs:528
+msgid "Borrar"
+msgstr "지우기"
+
+#: src/sheets.rs:540
+msgid "Se creará en el espacio libre de «{name}» ({size} disponibles)."
+msgstr "‘{name}’의 여유 공간에 생성됩니다({size} 사용 가능)."
+
+#: src/sheets.rs:563
+msgid "¿Formatear «{name}»?"
+msgstr "‘{name}’을(를) 포맷하시겠습니까?"
+
+#: src/sheets.rs:563
+msgid "Se borrará todo su contenido. Las demás particiones del disco no se tocan. Esta acción no se puede deshacer."
+msgstr "모든 내용이 지워집니다. 디스크의 다른 파티션은 건드리지 않습니다. 이 동작은 되돌릴 수 없습니다."
+
+#: src/sheets.rs:573
+msgid "No hay ningún formato disponible: faltan los programas que los crean. Pasa el ratón por cada formato de la lista para ver cuál instalar."
+msgstr "사용할 수 있는 포맷이 없습니다. 포맷을 만드는 프로그램이 설치되어 있지 않습니다. 목록의 각 포맷에 마우스를 올리면 설치할 항목을 볼 수 있습니다."
+
+#: src/sheets.rs:592
+msgid "Redimensionar «{name}»"
+msgstr "‘{name}’ 크기 조정"
+
+#: src/sheets.rs:592
+msgid "Cambia el tamaño conservando los datos. Conviene tener una copia de seguridad antes de reducir una partición."
+msgstr "데이터를 유지한 채 크기를 변경합니다. 파티션을 축소하기 전에 백업해 두는 것이 좋습니다."
+
+#: src/sheets.rs:608
+msgid "Tamaño nuevo"
+msgstr "새 크기"
+
+#: src/sheets.rs:609
+msgid "Tamaño actual"
+msgstr "현재 크기"
+
+#: src/sheets.rs:612
+msgid "{size} · {used} ocupados"
+msgstr "{size} · {used} 사용 중"
+
+#: src/sheets.rs:623
+msgid "Reducir mueve datos y puede tardar. No interrumpas la operación."
+msgstr "축소는 데이터를 옮기므로 시간이 걸릴 수 있습니다. 작업을 중단하지 마세요."
+
+#: src/sheets.rs:638
+msgid "Esta partición no tiene formato: el nombre se guarda en la tabla de particiones del disco."
+msgstr "이 파티션은 포맷되지 않았으므로 이름이 디스크의 파티션 테이블에 저장됩니다."
+
+#: src/sheets.rs:640
+msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador de archivos."
+msgstr "이름은 파일 관리자에서 볼륨에 표시되는 레이블입니다."
+
+#: src/sheets.rs:675
+msgid "Primeros auxilios para «{name}»"
+msgstr "‘{name}’ 검사/복구"
+
+#: src/sheets.rs:675
+msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
+msgstr "파일 시스템에 오류가 있는지 검사합니다. 검사는 아무것도 수정하지 않으며, 복구는 발견한 오류를 고칩니다."
+
+#: src/sheets.rs:682
+msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
+msgstr "복구하려면 볼륨을 마운트 해제해야 하며, 자동으로 수행됩니다."
+
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "검사"
+
+#: src/sheets.rs:691
+msgid "Reparar"
+msgstr "복구"
+
+#: src/sheets.rs:703
+msgid "¿Restaurar la tabla de particiones?"
+msgstr "파티션 테이블을 복원하시겠습니까?"
+
+#: src/sheets.rs:703
+msgid "Se sustituirá la tabla de «{name}» por la guardada en {file}. Los datos no se mueven: si las particiones ya no están donde dice la copia, dejarán de ser accesibles."
+msgstr "‘{name}’의 테이블이 {file}에 저장된 테이블로 대체됩니다. 데이터는 옮겨지지 않으므로 파티션이 백업에 기록된 위치에 더 이상 없으면 접근할 수 없게 됩니다."
+
+#: src/sheets.rs:737
+msgid "En la pestaña Archivos, los atajos de discos y particiones no actúan."
+msgstr "파일 탭에서는 디스크와 파티션 단축키가 동작하지 않습니다."
+
+#: src/sheets.rs:741
+msgid "Actualizar la lista de discos"
+msgstr "디스크 목록 새로 고침"
+
+#: src/sheets.rs:742
+msgid "Abrir una imagen de disco"
+msgstr "디스크 이미지 열기"
+
+#: src/sheets.rs:743
+msgid "Crear imagen del disco o de la partición seleccionada"
+msgstr "선택한 디스크 또는 파티션의 이미지 생성"
+
+#: src/sheets.rs:744
+msgid "Expulsar el disco o desconectar la imagen"
+msgstr "디스크 꺼내기 또는 이미지 연결 해제"
+
+#: src/sheets.rs:745
+msgid "Nueva partición (en Archivos, nueva carpeta)"
+msgstr "새 파티션(파일 탭에서는 새 폴더)"
+
+#: src/sheets.rs:749
+msgid "Eliminar la partición (en Archivos, lo seleccionado)"
+msgstr "파티션 삭제(파일 탭에서는 선택한 항목)"
+
+#: src/sheets.rs:750
+msgid "Montar o desmontar"
+msgstr "마운트 또는 마운트 해제"
+
+#: src/sheets.rs:752
+msgid "Resumen, Uso del espacio, Sectores y Archivos"
+msgstr "개요, 공간 사용량, 섹터, 파일"
+
+#: src/sheets.rs:753
+msgid "Arriba · Abajo"
+msgstr "위 · 아래"
+
+#: src/sheets.rs:753
+msgid "Recorrer discos y particiones (en Archivos, la lista)"
+msgstr "디스크와 파티션 사이 이동(파일 탭에서는 목록)"
+
+#: src/sheets.rs:754
+msgid "En Archivos, pasar al otro panel"
+msgstr "파일 탭에서 다른 패널로 전환"
+
+#: src/sheets.rs:755
+msgid "Intro · Retroceso"
+msgstr "Enter · Backspace"
+
+#: src/sheets.rs:755
+msgid "En Archivos, entrar en la carpeta o subir un nivel"
+msgstr "파일 탭에서 폴더 열기 또는 상위 폴더로 이동"
+
+#: src/sheets.rs:756
+msgid "En Archivos, seleccionar todo"
+msgstr "파일 탭에서 모두 선택"
+
+#: src/sheets.rs:757
+msgid "Re Pág · Av Pág"
+msgstr "Page Up · Page Down"
+
+#: src/sheets.rs:757
+msgid "Sector anterior o siguiente"
+msgstr "이전 또는 다음 섹터"
+
+#: src/sheets.rs:758
+msgid "Cerrar la hoja abierta"
+msgstr "열려 있는 시트 닫기"
+
+#: src/sheets.rs:759
+msgid "Ver esta lista de atajos"
+msgstr "이 단축키 목록 보기"
+
+#: src/sheets.rs:779
+#: src/sheets.rs:807
+#: src/tool_sheets.rs:197
+#: src/tool_sheets.rs:445
+#: src/tool_sheets.rs:569
+msgid "Cerrar"
+msgstr "닫기"
+
+#: src/sheets.rs:799
+msgid "Versión {version}"
+msgstr "버전 {version}"
+
+#: src/sheets.rs:801
+msgid "Utilidad de discos para Linux: particiones, formato, imágenes de disco, diagnóstico y recuperación de archivos."
+msgstr "Linux용 디스크 유틸리티: 파티션, 포맷, 디스크 이미지, 진단, 파일 복구."
+
+#: src/sheets.rs:803
+msgid "Creado por Rafael Salas"
+msgstr "만든 사람: Rafael Salas"
+
+#: src/sheets.rs:804
+msgid "Software libre bajo licencia MIT"
+msgstr "MIT 라이선스로 배포되는 자유 소프트웨어"
+
+#: src/sheets.rs:805
+msgid "No se conecta a Internet ni envía ningún dato."
+msgstr "인터넷에 연결하지 않으며 어떤 데이터도 보내지 않습니다."
+
+#: src/theme.rs:12
+msgid "Violeta"
+msgstr "보라색"
+
+#: src/theme.rs:13
+msgid "Azul"
+msgstr "파란색"
+
+#: src/theme.rs:14
+msgid "Turquesa"
+msgstr "청록색"
+
+#: src/theme.rs:15
+msgid "Verde"
+msgstr "초록색"
+
+#: src/theme.rs:16
+msgid "Naranja"
+msgstr "주황색"
+
+#: src/theme.rs:17
+msgid "Rosa"
+msgstr "분홍색"
+
+#: src/tool_sheets.rs:78
+msgid "Para leer el estado de salud hace falta el programa «smartctl». {hint}"
+msgstr "건강 상태를 읽으려면 ‘smartctl’ 프로그램이 필요합니다. {hint}"
+
+#: src/tool_sheets.rs:226
+msgid "Estado de salud de «{name}»"
+msgstr "‘{name}’의 건강 상태"
+
+#: src/tool_sheets.rs:226
+msgid "Leyendo el autodiagnóstico del disco…"
+msgstr "디스크의 자가 진단 정보를 읽는 중…"
+
+#: src/tool_sheets.rs:239
+msgid "No se ha podido leer el estado de salud"
+msgstr "건강 상태를 읽을 수 없습니다"
+
+#: src/tool_sheets.rs:243
+msgid "«{name}» no informa de su estado"
+msgstr "‘{name}’이(가) 상태를 보고하지 않습니다"
+
+#: src/tool_sheets.rs:248
+msgid "Buen estado: «{name}»"
+msgstr "상태 양호: ‘{name}’"
+
+#: src/tool_sheets.rs:249
+msgid "El disco avisa de un fallo: «{name}»"
+msgstr "디스크가 고장을 경고합니다: ‘{name}’"
+
+#: src/tool_sheets.rs:250
+msgid "Estado de salud: «{name}»"
+msgstr "건강 상태: ‘{name}’"
+
+#: src/tool_sheets.rs:256
+#: nucleo/src/tools.rs:2749
+#: nucleo/src/tools.rs:2872
+#: nucleo/src/tools.rs:2966
+msgid "Temperatura"
+msgstr "온도"
+
+#: src/tool_sheets.rs:259
+msgid "Encendido"
+msgstr "사용 시간"
+
+#: src/tool_sheets.rs:259
+msgid "{n} día"
+msgstr "{n}일"
+
+#: src/tool_sheets.rs:259
+msgid "{n} días"
+msgstr "{n}일"
+
+#: src/tool_sheets.rs:262
+msgid "Arranques"
+msgstr "전원 켠 횟수"
+
+#: src/tool_sheets.rs:265
+#: nucleo/src/tools.rs:2873
+msgid "Desgaste"
+msgstr "마모도"
+
+#: src/tool_sheets.rs:268
+msgid "Escrito"
+msgstr "기록량"
+
+#: src/tool_sheets.rs:271
+msgid "Leído"
+msgstr "읽기량"
+
+#: src/tool_sheets.rs:274
+#: nucleo/src/tools.rs:2730
+msgid "Sectores reasignados"
+msgstr "재할당된 섹터"
+
+#: src/tool_sheets.rs:277
+msgid "Sectores pendientes"
+msgstr "보류 중인 섹터"
+
+#: src/tool_sheets.rs:281
+msgid "Todos los atributos"
+msgstr "모든 속성"
+
+#: src/tool_sheets.rs:301
+msgid "No se ha podido medir la velocidad"
+msgstr "속도를 측정할 수 없습니다"
+
+#: src/tool_sheets.rs:304
+msgid "Velocidad de lectura de «{name}»"
+msgstr "‘{name}’의 읽기 속도"
+
+#: src/tool_sheets.rs:304
+msgid "Prueba terminada. Solo se ha leído: no se ha escrito nada en el disco."
+msgstr "테스트가 끝났습니다. 읽기만 했으며 디스크에는 아무것도 기록하지 않았습니다."
+
+#: src/tool_sheets.rs:311
+msgid "Secuencial (1 MB)"
+msgstr "순차(1 MB)"
+
+#: src/tool_sheets.rs:312
+msgid "Aleatoria (4 KB)"
+msgstr "랜덤(4 KB)"
+
+#: src/tool_sheets.rs:313
+msgid "Operaciones"
+msgstr "작업 수"
+
+#: src/tool_sheets.rs:316
+msgid "No se ha podido evitar la caché del sistema: las cifras pueden salir más altas que las reales."
+msgstr "시스템 캐시를 우회하지 못해 수치가 실제보다 높게 나올 수 있습니다."
+
+#: src/tool_sheets.rs:339
+msgid "No se ha podido explorar la superficie"
+msgstr "표면을 검사할 수 없습니다"
+
+#: src/tool_sheets.rs:344
+msgid "Leyendo todo el disco para localizar zonas lentas o ilegibles. {done} de {total} · {speed} MB/s"
+msgstr "디스크 전체를 읽어 느리거나 읽을 수 없는 영역을 찾고 있습니다. {total} 중 {done} · {speed} MB/s"
+
+#: src/tool_sheets.rs:348
+msgid "Se ha encontrado {n} sector ilegible. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "읽을 수 없는 섹터 {n}개를 발견했습니다. 가능한 한 빨리 데이터를 다른 디스크로 복사하는 것이 좋습니다."
+
+#: src/tool_sheets.rs:349
+msgid "Se han encontrado {n} sectores ilegibles. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "읽을 수 없는 섹터 {n}개를 발견했습니다. 가능한 한 빨리 데이터를 다른 디스크로 복사하는 것이 좋습니다."
+
+#: src/tool_sheets.rs:352
+msgid "Exploración detenida al {percent} %. En la parte leída no hay sectores ilegibles."
+msgstr "검사가 {percent}%에서 중지되었습니다. 읽은 부분에는 읽을 수 없는 섹터가 없습니다."
+
+#: src/tool_sheets.rs:354
+msgid "No se ha encontrado ningún sector ilegible."
+msgstr "읽을 수 없는 섹터를 발견하지 못했습니다."
+
+#: src/tool_sheets.rs:363
+msgid "Superficie de «{name}»"
+msgstr "‘{name}’의 표면"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloque lento"
+msgstr "· 느린 블록 {n}개"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloques lentos"
+msgstr "· 느린 블록 {n}개"
+
+#: src/tool_sheets.rs:403
+msgid "Sectores ilegibles (de {size} bytes): {list} y {extra} más"
+msgstr "읽을 수 없는 섹터({size}바이트): {list} 외 {extra}개"
+
+#: src/tool_sheets.rs:405
+msgid "Sectores ilegibles (de {size} bytes): {list}"
+msgstr "읽을 수 없는 섹터({size}바이트): {list}"
+
+#: src/tool_sheets.rs:424
+msgid "Guardando los archivos recuperados"
+msgstr "복구한 파일을 저장하는 중"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivo guardado"
+msgstr "파일 {n}개 저장됨"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivos guardados"
+msgstr "파일 {n}개 저장됨"
+
+#: src/tool_sheets.rs:431
+msgid "Están en {path}."
+msgstr "{path}에 있습니다."
+
+#: src/tool_sheets.rs:438
+msgid "No se han podido guardar los archivos"
+msgstr "파일을 저장할 수 없습니다"
+
+#: src/tool_sheets.rs:453
+msgid "Volver a la lista"
+msgstr "목록으로 돌아가기"
+
+#: src/tool_sheets.rs:464
+msgid "Recuperar archivos de «{name}»"
+msgstr "‘{name}’에서 파일 복구"
+
+#: src/tool_sheets.rs:464
+msgid "Busca en todo el volumen archivos borrados reconociéndolos por su contenido. No se recuperan los nombres ni las carpetas originales, y un archivo que estuviera fragmentado puede salir incompleto."
+msgstr "볼륨 전체에서 삭제된 파일을 내용으로 식별해 찾습니다. 원래 이름과 폴더는 복구되지 않으며, 조각나 있던 파일은 불완전하게 복구될 수 있습니다."
+
+#: src/tool_sheets.rs:465
+msgid "Tipos que buscar"
+msgstr "찾을 파일 종류"
+
+#: src/tool_sheets.rs:481
+msgid "Buscar"
+msgstr "검색"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivo encontrado"
+msgstr "{total} 중 {done} · 파일 {n}개 발견"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivos encontrados"
+msgstr "{total} 중 {done} · 파일 {n}개 발견"
+
+#: src/tool_sheets.rs:498
+msgid "Buscando en «{name}»"
+msgstr "‘{name}’에서 검색하는 중"
+
+#: src/tool_sheets.rs:506
+msgid "No se ha podido buscar"
+msgstr "검색할 수 없습니다"
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivo encontrado."
+msgstr "파일 {n}개를 찾았습니다."
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivos encontrados."
+msgstr "파일 {n}개를 찾았습니다."
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloque no se ha podido leer."
+msgstr "{text} 블록 {n}개를 읽지 못했습니다."
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloques no se han podido leer."
+msgstr "{text} 블록 {n}개를 읽지 못했습니다."
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivo recuperable"
+msgstr "복구 가능한 파일 {n}개"
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivos recuperables"
+msgstr "복구 가능한 파일 {n}개"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivo · {size}"
+msgstr "파일 {n}개 · {size}"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivos · {size}"
+msgstr "파일 {n}개 · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivo · {size}"
+msgstr "선택됨: 파일 {n}개 · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivos · {size}"
+msgstr "선택됨: 파일 {n}개 · {size}"
+
+#: src/tool_sheets.rs:566
+msgid "Guardar en…"
+msgstr "저장 위치…"
+
+#: src/tool_sheets.rs:606
+msgid "Carpeta donde guardar los archivos recuperados"
+msgstr "복구한 파일을 저장할 폴더"
+
+#: src/tool_sheets.rs:612
+msgid "El disco ya no está abierto. Repite la búsqueda."
+msgstr "디스크가 더 이상 열려 있지 않습니다. 다시 검색하세요."
+
+#: src/usage_view.rs:131
+msgid "¿Qué ocupa el espacio?"
+msgstr "무엇이 공간을 차지하고 있습니까?"
+
+#: src/usage_view.rs:132
+msgid "Analiza {path} para ver el tamaño de cada carpeta."
+msgstr "{path}을(를) 분석해 폴더별 크기를 확인합니다."
+
+#: src/usage_view.rs:134
+msgid "Analizar"
+msgstr "분석"
+
+#: src/usage_view.rs:140
+msgid "Selecciona un volumen montado"
+msgstr "마운트된 볼륨을 선택하세요"
+
+#: src/usage_view.rs:141
+msgid "El análisis recorre las carpetas del volumen, así que tiene que estar montado."
+msgstr "분석은 볼륨의 폴더를 살펴보므로 볼륨이 마운트되어 있어야 합니다."
+
+#: src/usage_view.rs:148
+msgid "Elegir una carpeta…"
+msgstr "폴더 선택…"
+
+#: src/usage_view.rs:149
+msgid "Carpeta que analizar"
+msgstr "분석할 폴더"
+
+#: src/usage_view.rs:164
+msgid "Analizando…"
+msgstr "분석하는 중…"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivo"
+msgstr "파일 {n}개"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivos"
+msgstr "파일 {n}개"
+
+#: src/usage_view.rs:168
+msgid "{n} carpeta"
+msgstr "폴더 {n}개"
+
+#: src/usage_view.rs:168
+msgid "{n} carpetas"
+msgstr "폴더 {n}개"
+
+#: src/usage_view.rs:225
+msgid "{size} · {files} · análisis parcial"
+msgstr "{size} · {files} · 부분 분석"
+
+#: src/usage_view.rs:227
+msgid "{size} · {files} · {errors} sin permiso"
+msgstr "{size} · {files} · {errors}개는 권한 없음"
+
+#: src/usage_view.rs:280
+msgid "Analizar de nuevo"
+msgstr "다시 분석"
+
+#: src/usage_view.rs:286
+msgid "Abrir esta carpeta en el explorador de archivos"
+msgstr "파일 관리자에서 이 폴더 열기"
+
+#: src/usage_view.rs:289
+msgid "Subir un nivel"
+msgstr "상위 폴더로 이동"
+
+#: src/usage_view.rs:292
+msgid "Cerrar el análisis"
+msgstr "분석 닫기"
+
+#: src/usage_view.rs:340
+msgid "Archivos de esta carpeta"
+msgstr "이 폴더의 파일"
+
+#: src/usage_view.rs:341
+msgid "Otras carpetas"
+msgstr "기타 폴더"
+
+#: src/usage_view.rs:391
+msgid "Carpetas"
+msgstr "폴더"
+
+#: src/usage_view.rs:391
+msgid "Grandes"
+msgstr "큰 파일"
+
+#: src/usage_view.rs:391
+msgid "Tipos"
+msgstr "종류"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivo más pequeño"
+msgstr "… 외 더 작은 파일 {n}개"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivos más pequeños"
+msgstr "… 외 더 작은 파일 {n}개"
+
+#: src/usage_view.rs:434
+msgid "Pulsa para abrir su carpeta"
+msgstr "클릭하면 해당 폴더를 엽니다"
+
+#: src/usage_view.rs:439
+msgid "No hay archivos"
+msgstr "파일 없음"
+
+#: src/usage_view.rs:445
+msgid "Sin extensión"
+msgstr "확장자 없음"
+
+#: nucleo/src/files.rs:63
+#: nucleo/src/tools.rs:329
+msgid "Se ha producido un error interno y la tarea no ha podido terminar."
+msgstr "내부 오류가 발생해 작업을 끝내지 못했습니다."
+
+#: nucleo/src/files.rs:94
+#: nucleo/src/imaging.rs:1061
+msgid "La carpeta «{dir}» no existe."
+msgstr "‘{dir}’ 폴더가 없습니다."
+
+#: nucleo/src/files.rs:95
+msgid "No tienes permiso para ver la carpeta «{dir}»."
+msgstr "‘{dir}’ 폴더를 볼 권한이 없습니다."
+
+#: nucleo/src/files.rs:96
+#: nucleo/src/imaging.rs:1060
+msgid "«{dir}» no es una carpeta."
+msgstr "‘{dir}’은(는) 폴더가 아닙니다."
+
+#: nucleo/src/files.rs:97
+msgid "No se puede abrir la carpeta «{dir}»: {reason}."
+msgstr "‘{dir}’ 폴더를 열 수 없습니다: {reason}."
+
+#: nucleo/src/files.rs:269
+msgid "Escribe un nombre."
+msgstr "이름을 입력하세요."
+
+#: nucleo/src/files.rs:272
+msgid "«.» y «..» no se pueden usar como nombre."
+msgstr "‘.’과 ‘..’은 이름으로 사용할 수 없습니다."
+
+#: nucleo/src/files.rs:275
+msgid "El nombre no puede contener una barra («/»)."
+msgstr "이름에는 슬래시(‘/’)를 사용할 수 없습니다."
+
+#: nucleo/src/files.rs:278
+msgid "El nombre contiene un carácter que no está permitido."
+msgstr "이름에 허용되지 않는 문자가 있습니다."
+
+#: nucleo/src/files.rs:281
+msgid "El nombre es demasiado largo."
+msgstr "이름이 너무 깁니다."
+
+#: nucleo/src/files.rs:292
+#: nucleo/src/files.rs:309
+msgid "Ya existe un elemento llamado «{name}» en esta carpeta."
+msgstr "이 폴더에 ‘{name}’(이)라는 항목이 이미 있습니다."
+
+#: nucleo/src/files.rs:293
+msgid "No se ha podido crear la carpeta «{name}»: {reason}."
+msgstr "‘{name}’ 폴더를 만들 수 없습니다: {reason}."
+
+#: nucleo/src/files.rs:302
+msgid "«{path}» no se puede renombrar."
+msgstr "‘{path}’은(는) 이름을 변경할 수 없습니다."
+
+#: nucleo/src/files.rs:308
+msgid "No se ha podido cambiar el nombre de «{name}»: {reason}."
+msgstr "‘{name}’의 이름을 변경할 수 없습니다: {reason}."
+
+#: nucleo/src/files.rs:408
+#: nucleo/src/ops.rs:1310
+msgid "no tienes permiso"
+msgstr "권한이 없음"
+
+#: nucleo/src/files.rs:409
+msgid "ya no existe"
+msgstr "더 이상 존재하지 않음"
+
+#: nucleo/src/files.rs:410
+msgid "no queda espacio libre"
+msgstr "여유 공간이 없음"
+
+#: nucleo/src/files.rs:411
+msgid "has agotado tu cuota de espacio"
+msgstr "공간 할당량을 모두 사용함"
+
+#: nucleo/src/files.rs:412
+msgid "el sistema de archivos es de solo lectura"
+msgstr "파일 시스템이 읽기 전용임"
+
+#: nucleo/src/files.rs:413
+msgid "el nombre o la ruta son demasiado largos"
+msgstr "이름 또는 경로가 너무 긺"
+
+#: nucleo/src/files.rs:414
+msgid "la carpeta no está vacía"
+msgstr "폴더가 비어 있지 않음"
+
+#: nucleo/src/files.rs:415
+msgid "ya existe un elemento con ese nombre"
+msgstr "같은 이름의 항목이 이미 있음"
+
+#: nucleo/src/files.rs:416
+msgid "está en uso"
+msgstr "사용 중임"
+
+#: nucleo/src/files.rs:417
+msgid "el disco ha dado un error de lectura o de escritura"
+msgstr "디스크에서 읽기 또는 쓰기 오류가 발생함"
+
+#: nucleo/src/files.rs:418
+msgid "es demasiado grande para el sistema de archivos de destino"
+msgstr "대상 파일 시스템에 넣기에는 너무 큼"
+
+#: nucleo/src/files.rs:419
+msgid "hay demasiados enlaces simbólicos encadenados"
+msgstr "심볼릭 링크가 너무 많이 이어져 있음"
+
+#: nucleo/src/files.rs:420
+msgid "el sistema de archivos no admite ese nombre o esa operación"
+msgstr "파일 시스템이 해당 이름이나 작업을 지원하지 않음"
+
+#: nucleo/src/files.rs:421
+msgid "una parte de la ruta no es una carpeta"
+msgstr "경로의 일부가 폴더가 아님"
+
+#: nucleo/src/files.rs:422
+#: nucleo/src/ops.rs:1314
+msgid "es una carpeta"
+msgstr "폴더임"
+
+#: nucleo/src/files.rs:423
+msgid "hay demasiados archivos abiertos"
+msgstr "열려 있는 파일이 너무 많음"
+
+#: nucleo/src/files.rs:424
+msgid "no queda memoria"
+msgstr "메모리가 부족함"
+
+#: nucleo/src/files.rs:425
+msgid "está en otro sistema de archivos"
+msgstr "다른 파일 시스템에 있음"
+
+#: nucleo/src/files.rs:426
+msgid "es un programa que se está ejecutando"
+msgstr "실행 중인 프로그램임"
+
+#: nucleo/src/files.rs:427
+msgid "error {code} del sistema"
+msgstr "시스템 오류 {code}"
+
+#: nucleo/src/files.rs:428
+msgid "error inesperado del sistema"
+msgstr "예기치 않은 시스템 오류"
+
+#: nucleo/src/files.rs:474
+msgid "No hay ningún elemento seleccionado."
+msgstr "선택한 항목이 없습니다."
+
+#: nucleo/src/files.rs:477
+msgid "La carpeta de destino «{dest}» no existe."
+msgstr "대상 폴더 ‘{dest}’이(가) 없습니다."
+
+#: nucleo/src/files.rs:478
+#: nucleo/src/files.rs:483
+msgid "No se puede usar «{dest}» como destino: {reason}."
+msgstr "‘{dest}’을(를) 대상으로 사용할 수 없습니다: {reason}."
+
+#: nucleo/src/files.rs:481
+msgid "El destino «{dest}» no es una carpeta."
+msgstr "대상 ‘{dest}’은(는) 폴더가 아닙니다."
+
+#: nucleo/src/files.rs:486
+msgid "El destino «{dest}» es de solo lectura: no se puede escribir en él."
+msgstr "대상 ‘{dest}’은(는) 읽기 전용이므로 쓸 수 없습니다."
+
+#: nucleo/src/files.rs:489
+#: nucleo/src/tools.rs:2486
+msgid "No tienes permiso para escribir en «{dest}»."
+msgstr "‘{dest}’에 쓸 권한이 없습니다."
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede mover."
+msgstr "‘{item}’은(는) 이동할 수 없습니다."
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede copiar."
+msgstr "‘{item}’은(는) 복사할 수 없습니다."
+
+#: nucleo/src/files.rs:501
+msgid "«{item}» ya no existe."
+msgstr "‘{item}’이(가) 더 이상 존재하지 않습니다."
+
+#: nucleo/src/files.rs:502
+msgid "No se puede leer «{item}»: {reason}."
+msgstr "‘{item}’을(를) 읽을 수 없습니다: {reason}."
+
+#: nucleo/src/files.rs:505
+msgid "No se puede mover la carpeta «{name}» dentro de sí misma."
+msgstr "‘{name}’ 폴더를 자기 자신 안으로 이동할 수 없습니다."
+
+#: nucleo/src/files.rs:505
+msgid "No se puede copiar la carpeta «{name}» dentro de sí misma."
+msgstr "‘{name}’ 폴더를 자기 자신 안으로 복사할 수 없습니다."
+
+#: nucleo/src/files.rs:509
+msgid "«{name}» ya está en la carpeta de destino."
+msgstr "‘{name}’이(가) 이미 대상 폴더에 있습니다."
+
+#: nucleo/src/files.rs:533
+msgid "No hay espacio suficiente en el destino: hacen falta {needed} y quedan {free} libres."
+msgstr "대상에 공간이 부족합니다. {needed}이(가) 필요하지만 {free}만 사용할 수 있습니다."
+
+#: nucleo/src/files.rs:764
+msgid "No se ha podido iniciar la tarea: el sistema no permite crear más hilos."
+msgstr "작업을 시작할 수 없습니다. 시스템에서 스레드를 더 만들 수 없습니다."
+
+#: nucleo/src/files.rs:823
+msgid "«{path}»: {reason}"
+msgstr "‘{path}’: {reason}"
+
+#: nucleo/src/files.rs:858
+msgid "No se ha copiado nada."
+msgstr "아무것도 복사하지 않았습니다."
+
+#: nucleo/src/files.rs:859
+msgid "Se ha copiado {n} elemento."
+msgstr "항목 {n}개를 복사했습니다."
+
+#: nucleo/src/files.rs:859
+msgid "Se han copiado {n} elementos."
+msgstr "항목 {n}개를 복사했습니다."
+
+#: nucleo/src/files.rs:860
+msgid "No se ha movido nada."
+msgstr "아무것도 이동하지 않았습니다."
+
+#: nucleo/src/files.rs:861
+msgid "Se ha movido {n} elemento."
+msgstr "항목 {n}개를 이동했습니다."
+
+#: nucleo/src/files.rs:861
+msgid "Se han movido {n} elementos."
+msgstr "항목 {n}개를 이동했습니다."
+
+#: nucleo/src/files.rs:862
+msgid "No se ha eliminado nada."
+msgstr "아무것도 삭제하지 않았습니다."
+
+#: nucleo/src/files.rs:863
+msgid "Se ha eliminado {n} elemento."
+msgstr "항목 {n}개를 삭제했습니다."
+
+#: nucleo/src/files.rs:863
+msgid "Se han eliminado {n} elementos."
+msgstr "항목 {n}개를 삭제했습니다."
+
+#: nucleo/src/files.rs:870
+msgid "La operación se ha detenido antes de terminar."
+msgstr "작업이 끝나기 전에 중지되었습니다."
+
+#: nucleo/src/files.rs:874
+msgid "{n} se ha dejado como estaba porque ya existía en el destino."
+msgstr "{n}개는 대상에 이미 있어 그대로 두었습니다."
+
+#: nucleo/src/files.rs:874
+msgid "{n} se han dejado como estaban porque ya existían en el destino."
+msgstr "{n}개는 대상에 이미 있어 그대로 두었습니다."
+
+#: nucleo/src/files.rs:877
+msgid "{n} elemento no se ha podido tratar."
+msgstr "항목 {n}개를 처리하지 못했습니다."
+
+#: nucleo/src/files.rs:877
+msgid "{n} elementos no se han podido tratar."
+msgstr "항목 {n}개를 처리하지 못했습니다."
+
+#: nucleo/src/files.rs:904
+#: nucleo/src/files.rs:1068
+msgid "La carpeta de destino «{dest}» ya no está disponible."
+msgstr "대상 폴더 ‘{dest}’을(를) 더 이상 사용할 수 없습니다."
+
+#: nucleo/src/files.rs:929
+msgid "no es un elemento que se pueda copiar o mover"
+msgstr "복사하거나 이동할 수 있는 항목이 아님"
+
+#: nucleo/src/files.rs:935
+#: nucleo/src/files.rs:997
+#: nucleo/src/files.rs:1033
+#: nucleo/src/files.rs:1245
+msgid "no se ha podido leer ({reason})"
+msgstr "읽을 수 없음({reason})"
+
+#: nucleo/src/files.rs:940
+msgid "una carpeta no se puede copiar ni mover dentro de sí misma"
+msgstr "폴더는 자기 자신 안으로 복사하거나 이동할 수 없음"
+
+#: nucleo/src/files.rs:944
+msgid "hay demasiados elementos con ese nombre en el destino"
+msgstr "대상에 같은 이름의 항목이 너무 많음"
+
+#: nucleo/src/files.rs:947
+msgid "ya está en la carpeta de destino"
+msgstr "이미 대상 폴더에 있음"
+
+#: nucleo/src/files.rs:1018
+msgid "es una tubería y no se copia"
+msgstr "파이프이므로 복사하지 않음"
+
+#: nucleo/src/files.rs:1020
+msgid "es un socket y no se copia"
+msgstr "소켓이므로 복사하지 않음"
+
+#: nucleo/src/files.rs:1022
+msgid "es un archivo de dispositivo y no se copia"
+msgstr "장치 파일이므로 복사하지 않음"
+
+#: nucleo/src/files.rs:1040
+msgid "no se ha podido escribir en el destino ({reason})"
+msgstr "대상에 쓸 수 없음({reason})"
+
+#: nucleo/src/files.rs:1054
+msgid "el origen y el destino son el mismo elemento y se deja como está"
+msgstr "원본과 대상이 같은 항목이므로 그대로 둠"
+
+#: nucleo/src/files.rs:1057
+msgid "su destino es la propia carpeta de origen y se deja como está"
+msgstr "대상이 원본 폴더 자체이므로 그대로 둠"
+
+#: nucleo/src/files.rs:1087
+msgid "no se ha podido crear la carpeta en el destino ({reason})"
+msgstr "대상에 폴더를 만들 수 없음({reason})"
+
+#: nucleo/src/files.rs:1101
+#: nucleo/src/files.rs:1300
+msgid "no se ha podido leer entera ({reason})"
+msgstr "끝까지 읽을 수 없음({reason})"
+
+#: nucleo/src/files.rs:1108
+#: nucleo/src/files.rs:1290
+msgid "no se ha podido abrir ({reason})"
+msgstr "열 수 없음({reason})"
+
+#: nucleo/src/files.rs:1158
+msgid "ha cambiado mientras se copiaba y ya no es un archivo normal"
+msgstr "복사하는 동안 바뀌어 더 이상 일반 파일이 아님"
+
+#: nucleo/src/files.rs:1269
+msgid "no se ha quitado del origen porque no se pudo copiar entero"
+msgstr "전부 복사하지 못해 원본에서 제거하지 않음"
+
+#: nucleo/src/files.rs:1278
+msgid "no se ha podido mover ({reason})"
+msgstr "이동할 수 없음({reason})"
+
+#: nucleo/src/files.rs:1310
+msgid "su contenido se ha movido, pero la carpeta no se ha podido quitar ({reason})"
+msgstr "내용은 이동했지만 폴더를 제거할 수 없음({reason})"
+
+#: nucleo/src/files.rs:1324
+msgid "se ha copiado, pero no se ha podido quitar del origen ({reason})"
+msgstr "복사했지만 원본에서 제거할 수 없음({reason})"
+
+#: nucleo/src/files.rs:1332
+msgid "se ha copiado, pero no se ha podido quitar del origen"
+msgstr "복사했지만 원본에서 제거할 수 없음"
+
+#: nucleo/src/files.rs:1375
+#: nucleo/src/files.rs:1395
+#: nucleo/src/files.rs:1492
+msgid "no se ha podido eliminar ({reason})"
+msgstr "삭제할 수 없음({reason})"
+
+#: nucleo/src/files.rs:1406
+msgid "es otro sistema de archivos montado aquí y no se toca"
+msgstr "여기에 마운트된 다른 파일 시스템이므로 건드리지 않음"
+
+#: nucleo/src/files.rs:1420
+msgid "ha cambiado mientras se eliminaba y se deja como está"
+msgstr "삭제하는 동안 바뀌어 그대로 둠"
+
+#: nucleo/src/files.rs:1457
+msgid "en el destino ya hay un archivo con ese nombre y no se sustituye por una carpeta"
+msgstr "대상에 같은 이름의 파일이 이미 있어 폴더로 대체하지 않음"
+
+#: nucleo/src/files.rs:1459
+msgid "en el destino ya hay una carpeta con ese nombre y no se sustituye por un archivo"
+msgstr "대상에 같은 이름의 폴더가 이미 있어 파일로 대체하지 않음"
+
+#: nucleo/src/files.rs:1466
+msgid "El destino se ha quedado sin espacio libre."
+msgstr "대상에 여유 공간이 없습니다."
+
+#: nucleo/src/files.rs:1467
+msgid "Has agotado tu cuota de espacio en el destino."
+msgstr "대상의 공간 할당량을 모두 사용했습니다."
+
+#: nucleo/src/files.rs:1468
+msgid "El destino es de solo lectura: no se puede escribir en él."
+msgstr "대상이 읽기 전용이므로 쓸 수 없습니다."
+
+#: nucleo/src/files.rs:1489
+msgid "no es un elemento que se pueda eliminar"
+msgstr "삭제할 수 있는 항목이 아님"
+
+#: nucleo/src/files.rs:1491
+msgid "su nombre no es válido"
+msgstr "이름이 유효하지 않음"
+
+#: nucleo/src/files.rs:1499
+msgid "la raíz del sistema no se puede eliminar"
+msgstr "시스템 루트는 삭제할 수 없음"
+
+#: nucleo/src/files.rs:1503
+msgid "es tu carpeta personal y no se puede eliminar entera"
+msgstr "홈 폴더이므로 통째로 삭제할 수 없음"
+
+#: nucleo/src/files.rs:1506
+msgid "contiene tu carpeta personal y no se puede eliminar"
+msgstr "홈 폴더가 들어 있어 삭제할 수 없음"
+
+#: nucleo/src/files.rs:1510
+msgid "es un punto de montaje: desmonta el volumen en lugar de eliminarlo"
+msgstr "마운트 지점이므로 삭제하지 말고 볼륨을 마운트 해제해야 함"
+
+#: nucleo/src/helper.rs:85
+msgid "Se ha perdido la conexión con el proceso auxiliar. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "도우미 프로세스와의 연결이 끊겼습니다. 다시 시도하세요. 인증을 다시 요청합니다."
+
+#: nucleo/src/helper.rs:99
+#: nucleo/src/helper.rs:109
+msgid "búfer de control insuficiente"
+msgstr "제어 버퍼가 부족함"
+
+#: nucleo/src/helper.rs:178
+#: nucleo/src/helper.rs:216
+msgid "mensaje incompleto"
+msgstr "불완전한 메시지"
+
+#: nucleo/src/helper.rs:189
+#: nucleo/src/helper.rs:212
+msgid "mensaje demasiado grande"
+msgstr "메시지가 너무 큼"
+
+#: nucleo/src/helper.rs:252
+msgid "No se pudieron generar datos aleatorios (/dev/urandom): {error}"
+msgstr "난수 데이터를 생성할 수 없습니다(/dev/urandom): {error}"
+
+#: nucleo/src/helper.rs:275
+msgid "[…salida anterior omitida…]"
+msgstr "[…이전 출력 생략…]"
+
+#: nucleo/src/helper.rs:306
+msgid "Argumentos del proceso auxiliar no válidos."
+msgstr "도우미 프로세스의 인수가 유효하지 않습니다."
+
+#: nucleo/src/helper.rs:331
+msgid "La variable PKEXEC_UID no contiene un usuario válido."
+msgstr "PKEXEC_UID 변수에 유효한 사용자가 들어 있지 않습니다."
+
+#: nucleo/src/helper.rs:341
+msgid "El otro extremo del canal no es el usuario que ha pedido la autorización."
+msgstr "채널의 상대편이 인증을 요청한 사용자가 아닙니다."
+
+#: nucleo/src/helper.rs:348
+msgid "La entrada del proceso auxiliar no es el canal de la aplicación. Este modo solo lo usa la propia aplicación."
+msgstr "도우미 프로세스의 입력이 앱의 채널이 아닙니다. 이 모드는 앱 자체에서만 사용합니다."
+
+#: nucleo/src/helper.rs:355
+msgid "No se pudo comprobar quién está al otro lado del canal: {error}"
+msgstr "채널의 상대편이 누구인지 확인할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:357
+msgid "No se pudo abrir /dev/null: {error}"
+msgstr "/dev/null을 열 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:361
+msgid "No se pudo cerrar la entrada estándar: {error}"
+msgstr "표준 입력을 닫을 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:390
+msgid "No se pudo preparar una carpeta de trabajo vacía para el proceso auxiliar: {error}"
+msgstr "도우미 프로세스용 빈 작업 폴더를 준비할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:396
+msgid "No se pudo saludar a la aplicación: {error}"
+msgstr "앱에 연결 인사를 보낼 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:400
+msgid "respuesta inesperada"
+msgstr "예기치 않은 응답"
+
+#: nucleo/src/helper.rs:401
+msgid "La aplicación ha rechazado la conexión: {reason}"
+msgstr "앱이 연결을 거부했습니다: {reason}"
+
+#: nucleo/src/helper.rs:403
+#: nucleo/src/helper.rs:914
+msgid "La aplicación ha cerrado la conexión."
+msgstr "앱이 연결을 닫았습니다."
+
+#: nucleo/src/helper.rs:404
+msgid "La aplicación no ha respondido al saludo: {error}"
+msgstr "앱이 연결 인사에 응답하지 않았습니다: {error}"
+
+#: nucleo/src/helper.rs:417
+msgid "Petición ilegible."
+msgstr "요청을 읽을 수 없습니다."
+
+#: nucleo/src/helper.rs:434
+msgid "Idioma desconocido."
+msgstr "알 수 없는 언어입니다."
+
+#: nucleo/src/helper.rs:437
+msgid "Petición desconocida."
+msgstr "알 수 없는 요청입니다."
+
+#: nucleo/src/helper.rs:449
+#: nucleo/src/helper.rs:713
+#: nucleo/src/helper.rs:862
+msgid "El programa «{name}» no está permitido."
+msgstr "‘{name}’ 프로그램은 허용되지 않습니다."
+
+#: nucleo/src/helper.rs:451
+msgid "El programa «{name}» no está instalado."
+msgstr "‘{name}’ 프로그램이 설치되어 있지 않습니다."
+
+#: nucleo/src/helper.rs:453
+msgid "«{name}» no es un programa binario, así que no se puede ejecutar con privilegios."
+msgstr "‘{name}’은(는) 바이너리 프로그램이 아니므로 관리자 권한으로 실행할 수 없습니다."
+
+#: nucleo/src/helper.rs:681
+msgid "Esa forma de usar «{program}» no está permitida."
+msgstr "‘{program}’을(를) 그런 방식으로 사용하는 것은 허용되지 않습니다."
+
+#: nucleo/src/helper.rs:696
+msgid "«{path}» no es un disco de /dev, así que no se puede usar con «{program}»."
+msgstr "‘{path}’은(는) /dev의 디스크가 아니므로 ‘{program}’에 사용할 수 없습니다."
+
+#: nucleo/src/helper.rs:699
+#: nucleo/src/helper.rs:958
+msgid "La ruta «{path}» no es válida."
+msgstr "‘{path}’ 경로가 유효하지 않습니다."
+
+#: nucleo/src/helper.rs:716
+msgid "El argumento «{arg}» no es válido: no se admiten rutas con «..»."
+msgstr "‘{arg}’ 인수가 유효하지 않습니다. ‘..’이 들어간 경로는 허용되지 않습니다."
+
+#: nucleo/src/helper.rs:804
+#: nucleo/src/helper.rs:1133
+msgid "No se pudo ejecutar {program}: {error}"
+msgstr "{program}을(를) 실행할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:851
+msgid "No se pudo esperar a {program}: {error}"
+msgstr "{program}이(가) 끝나기를 기다릴 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:859
+msgid "Falta el nombre del programa."
+msgstr "프로그램 이름이 없습니다."
+
+#: nucleo/src/helper.rs:871
+#: nucleo/src/helper.rs:875
+msgid "Los argumentos del programa no son válidos."
+msgstr "프로그램 인수가 유효하지 않습니다."
+
+#: nucleo/src/helper.rs:880
+msgid "La entrada del programa no es válida."
+msgstr "프로그램 입력이 유효하지 않습니다."
+
+#: nucleo/src/helper.rs:942
+#: nucleo/src/helper.rs:962
+msgid "Solo se pueden abrir con privilegios los discos de /dev, y «{path}» no lo es."
+msgstr "관리자 권한으로는 /dev의 디스크만 열 수 있는데 ‘{path}’은(는) 그렇지 않습니다."
+
+#: nucleo/src/helper.rs:970
+msgid "Falta la ruta del dispositivo."
+msgstr "장치 경로가 없습니다."
+
+#: nucleo/src/helper.rs:998
+msgid "Has cancelado la autorización. Sin ella no se pueden hacer cambios en los discos."
+msgstr "인증을 취소했습니다. 인증 없이는 디스크를 변경할 수 없습니다."
+
+#: nucleo/src/helper.rs:999
+msgid "No hay ningún agente de autenticación en esta sesión, así que no se puede pedir la contraseña de administrador. Inicia sesión en un escritorio gráfico o instala un agente de polkit y vuelve a intentarlo."
+msgstr "이 세션에 인증 에이전트가 없어 관리자 암호를 요청할 수 없습니다. 그래픽 데스크톱으로 로그인하거나 polkit 에이전트를 설치한 뒤 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1000
+msgid "No se ha concedido la autorización: la contraseña no es correcta o tu usuario no tiene permisos de administrador."
+msgstr "인증을 받지 못했습니다. 암호가 올바르지 않거나 사용자에게 관리자 권한이 없습니다."
+
+#: nucleo/src/helper.rs:1001
+msgid "No se ha concedido la autorización de administrador. Detalle: {detail}"
+msgstr "관리자 인증을 받지 못했습니다. 세부 정보: {detail}"
+
+#: nucleo/src/helper.rs:1004
+msgid "El proceso auxiliar no se ha podido iniciar (código {code})."
+msgstr "도우미 프로세스를 시작할 수 없습니다(코드 {code})."
+
+#: nucleo/src/helper.rs:1005
+msgid "El proceso auxiliar no se ha podido iniciar (código {code}). Detalle: {detail}"
+msgstr "도우미 프로세스를 시작할 수 없습니다(코드 {code}). 세부 정보: {detail}"
+
+#: nucleo/src/helper.rs:1006
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal)."
+msgstr "도우미 프로세스를 시작할 수 없습니다(시그널로 중단됨)."
+
+#: nucleo/src/helper.rs:1007
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal). Detalle: {detail}"
+msgstr "도우미 프로세스를 시작할 수 없습니다(시그널로 중단됨). 세부 정보: {detail}"
+
+#: nucleo/src/helper.rs:1096
+msgid "No se encuentra el ejecutable de la aplicación ({path}): {error}"
+msgstr "앱의 실행 파일({path})을 찾을 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:1101
+msgid "No se puede pedir la autorización de administrador porque falta el programa «pkexec». Instala el paquete «pkexec» (o «policykit-1») y vuelve a intentarlo."
+msgstr "‘pkexec’ 프로그램이 없어 관리자 인증을 요청할 수 없습니다. ‘pkexec’(또는 ‘policykit-1’) 패키지를 설치한 뒤 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1116
+msgid "No se pudo preparar la comunicación con el proceso auxiliar: {error}"
+msgstr "도우미 프로세스와의 통신을 준비할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:1169
+msgid "El proceso auxiliar ha cerrado la comunicación sin identificarse. Vuelve a intentarlo."
+msgstr "도우미 프로세스가 자신을 식별하지 않고 통신을 닫았습니다. 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1183
+msgid "No se pudo comprobar el estado del proceso auxiliar: {error}"
+msgstr "도우미 프로세스의 상태를 확인할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:1188
+msgid "No se ha recibido la autorización a tiempo. Vuelve a intentarlo."
+msgstr "제시간에 인증을 받지 못했습니다. 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1277
+msgid "El proceso auxiliar ha dado una respuesta inesperada. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "도우미 프로세스가 예기치 않은 응답을 보냈습니다. 다시 시도하세요. 인증을 다시 요청합니다."
+
+#: nucleo/src/helper.rs:1298
+msgid "El proceso auxiliar no ha respondido. Vuelve a intentarlo."
+msgstr "도우미 프로세스가 응답하지 않습니다. 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1299
+msgid "El proceso auxiliar ha respondido algo que no se entiende, así que se ha descartado. Vuelve a intentarlo."
+msgstr "도우미 프로세스가 이해할 수 없는 응답을 보내 연결을 끊었습니다. 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1300
+msgid "No se pudo establecer la comunicación con el proceso auxiliar: {error}"
+msgstr "도우미 프로세스와 통신을 연결할 수 없습니다: {error}"
+
+#: nucleo/src/helper.rs:1311
+msgid "El proceso auxiliar no se ha identificado correctamente, así que se ha descartado por seguridad. Vuelve a intentarlo."
+msgstr "도우미 프로세스가 자신을 올바르게 식별하지 못해 보안을 위해 연결을 끊었습니다. 다시 시도하세요."
+
+#: nucleo/src/helper.rs:1312
+msgid "identificación incorrecta"
+msgstr "잘못된 식별 정보"
+
+#: nucleo/src/i18n.rs:552
+msgid "ene"
+msgstr "1월"
+
+#: nucleo/src/i18n.rs:552
+msgid "feb"
+msgstr "2월"
+
+#: nucleo/src/i18n.rs:552
+msgid "mar"
+msgstr "3월"
+
+#: nucleo/src/i18n.rs:552
+msgid "abr"
+msgstr "4월"
+
+#: nucleo/src/i18n.rs:552
+msgid "may"
+msgstr "5월"
+
+#: nucleo/src/i18n.rs:552
+msgid "jun"
+msgstr "6월"
+
+#: nucleo/src/i18n.rs:552
+msgid "jul"
+msgstr "7월"
+
+#: nucleo/src/i18n.rs:552
+msgid "ago"
+msgstr "8월"
+
+#: nucleo/src/i18n.rs:552
+msgid "sep"
+msgstr "9월"
+
+#: nucleo/src/i18n.rs:552
+msgid "oct"
+msgstr "10월"
+
+#: nucleo/src/i18n.rs:552
+msgid "nov"
+msgstr "11월"
+
+#: nucleo/src/i18n.rs:552
+msgid "dic"
+msgstr "12월"
+
+#: nucleo/src/i18n.rs:564
+msgid "{day} {month} {year} {time}"
+msgstr "{year}년 {month} {day}일 {time}"
+
+#: nucleo/src/imaging.rs:64
+msgid "No se ha guardado ninguna imagen."
+msgstr "저장된 이미지가 없습니다."
+
+#: nucleo/src/imaging.rs:65
+msgid "La imagen que ya existía con ese nombre no se ha tocado."
+msgstr "같은 이름으로 이미 있던 이미지는 건드리지 않았습니다."
+
+#: nucleo/src/imaging.rs:66
+msgid "No se ha escrito nada en el disco de destino."
+msgstr "대상 디스크에는 아무것도 기록하지 않았습니다."
+
+#: nucleo/src/imaging.rs:68
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a restaurarlo o lo borres."
+msgstr "대상 디스크에 일부만 기록되었습니다. 다시 복원하거나 지울 때까지 내용이 유효하지 않습니다."
+
+#: nucleo/src/imaging.rs:70
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a clonarlo o lo borres."
+msgstr "대상 디스크에 일부만 기록되었습니다. 다시 복제하거나 지울 때까지 내용이 유효하지 않습니다."
+
+#: nucleo/src/imaging.rs:71
+msgid "Verificación cancelada. La copia se ha escrito completa en el disco de destino, pero no se ha comprobado."
+msgstr "검증이 취소되었습니다. 복사본은 대상 디스크에 모두 기록되었지만 확인하지는 않았습니다."
+
+#: nucleo/src/imaging.rs:89
+msgid "Copiando"
+msgstr "복사 중"
+
+#: nucleo/src/imaging.rs:90
+msgid "Sincronizando"
+msgstr "동기화 중"
+
+#: nucleo/src/imaging.rs:91
+msgid "Verificando"
+msgstr "검증 중"
+
+#: nucleo/src/imaging.rs:307
+msgid "Ha ocurrido un error interno y la operación se ha interrumpido. Vuelve a intentarlo."
+msgstr "내부 오류가 발생해 작업이 중단되었습니다. 다시 시도하세요."
+
+#: nucleo/src/imaging.rs:322
+msgid "Cancelado"
+msgstr "취소됨"
+
+#: nucleo/src/imaging.rs:326
+msgid "Error"
+msgstr "오류"
+
+#: nucleo/src/imaging.rs:335
+#: nucleo/src/imaging.rs:1050
+msgid "El origen está vacío: no hay nada que guardar."
+msgstr "원본이 비어 있어 저장할 내용이 없습니다."
+
+#: nucleo/src/imaging.rs:345
+#: nucleo/src/imaging.rs:1069
+msgid "«{}» no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "‘{}’은(는) 일반 파일이 아닙니다. 이미지에 다른 이름을 지정하세요."
+
+#: nucleo/src/imaging.rs:348
+msgid "El archivo de destino es el mismo que el origen. Elige otro nombre para la imagen."
+msgstr "대상 파일이 원본과 같습니다. 이미지에 다른 이름을 지정하세요."
+
+#: nucleo/src/imaging.rs:359
+msgid "Creando la imagen…"
+msgstr "이미지를 생성하는 중…"
+
+#: nucleo/src/imaging.rs:362
+msgid "Guardando los últimos datos de la imagen…"
+msgstr "이미지의 마지막 데이터를 저장하는 중…"
+
+#: nucleo/src/imaging.rs:372
+msgid "Imagen creada: {size} guardados en «{path}»."
+msgstr "이미지 생성됨: ‘{path}’에 {size} 저장됨."
+
+#: nucleo/src/imaging.rs:412
+msgid "Ya hay otra copia en marcha que está guardando «{}». Espera a que termine o elige otro nombre."
+msgstr "‘{}’을(를) 저장하는 다른 복사 작업이 이미 진행 중입니다. 끝날 때까지 기다리거나 다른 이름을 선택하세요."
+
+#: nucleo/src/imaging.rs:415
+msgid "No se puede usar «{}» como archivo provisional porque no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "‘{}’은(는) 일반 파일이 아니므로 임시 파일로 사용할 수 없습니다. 이미지에 다른 이름을 지정하세요."
+
+#: nucleo/src/imaging.rs:441
+msgid "«{}» es una carpeta, no un archivo de imagen."
+msgstr "‘{}’은(는) 이미지 파일이 아니라 폴더입니다."
+
+#: nucleo/src/imaging.rs:443
+msgid "«{}» no es un archivo de imagen."
+msgstr "‘{}’은(는) 이미지 파일이 아닙니다."
+
+#: nucleo/src/imaging.rs:465
+msgid "La imagen «{}» está vacía."
+msgstr "‘{}’ 이미지가 비어 있습니다."
+
+#: nucleo/src/imaging.rs:479
+msgid "«{path}» está comprimida ({kind}). Descomprímela primero y elige el archivo de imagen resultante."
+msgstr "‘{path}’은(는) 압축되어 있습니다({kind}). 먼저 압축을 풀고 그 결과로 나온 이미지 파일을 선택하세요."
+
+#: nucleo/src/imaging.rs:484
+msgid "«{path}» es un disco de máquina virtual ({kind}), no una copia directa de un disco. Conviértelo antes a una imagen sin formato (.img) y elige el archivo resultante."
+msgstr "‘{path}’은(는) 디스크를 그대로 복사한 것이 아니라 가상 머신 디스크({kind})입니다. 먼저 원시 이미지(.img)로 변환한 뒤 그 파일을 선택하세요."
+
+#: nucleo/src/imaging.rs:502
+msgid "Escribiendo la imagen en el disco…"
+msgstr "이미지를 디스크에 기록하는 중…"
+
+#: nucleo/src/imaging.rs:505
+#: nucleo/src/imaging.rs:551
+msgid "Sincronizando: terminando de escribir en el disco…"
+msgstr "동기화 중: 디스크 기록을 마무리하는 중…"
+
+#: nucleo/src/imaging.rs:511
+msgid "Verificando lo escrito…"
+msgstr "기록한 내용을 검증하는 중…"
+
+#: nucleo/src/imaging.rs:513
+msgid "Imagen restaurada y verificada: {} escritos en el disco."
+msgstr "이미지를 복원하고 검증했습니다. 디스크에 {} 기록됨."
+
+#: nucleo/src/imaging.rs:515
+msgid "Imagen restaurada: {} escritos en el disco."
+msgstr "이미지를 복원했습니다. 디스크에 {} 기록됨."
+
+#: nucleo/src/imaging.rs:524
+#: nucleo/src/imaging.rs:1167
+msgid "El disco de origen está vacío: no hay nada que copiar."
+msgstr "원본 디스크가 비어 있어 복사할 내용이 없습니다."
+
+#: nucleo/src/imaging.rs:530
+msgid "El disco de origen ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "원본 디스크가 바뀌었습니다. 현재 크기는 {actual}이고 예상한 크기는 {expected}입니다. 디스크 목록을 새로 고친 뒤 다시 시도하세요."
+
+#: nucleo/src/imaging.rs:538
+#: nucleo/src/imaging.rs:1200
+msgid "Los dos discos usan sectores de distinto tamaño ({source} y {target} bytes), así que una copia exacta no funcionaría en el destino. Crea las particiones en el disco nuevo y copia los archivos."
+msgstr "두 디스크의 섹터 크기가 달라({source}바이트와 {target}바이트) 그대로 복사하면 대상에서 동작하지 않습니다. 새 디스크에 파티션을 만들고 파일을 복사하세요."
+
+#: nucleo/src/imaging.rs:548
+msgid "Copiando el disco…"
+msgstr "디스크를 복사하는 중…"
+
+#: nucleo/src/imaging.rs:555
+msgid "Verificando la copia…"
+msgstr "복사본을 검증하는 중…"
+
+#: nucleo/src/imaging.rs:557
+msgid "Disco clonado y verificado: {} copiados."
+msgstr "디스크를 복제하고 검증했습니다. {} 복사됨."
+
+#: nucleo/src/imaging.rs:559
+msgid "Disco clonado: {} copiados."
+msgstr "디스크를 복제했습니다. {} 복사됨."
+
+#: nucleo/src/imaging.rs:569
+msgid "El disco de destino informa de un tamaño de sector no admitido ({sector} bytes)."
+msgstr "대상 디스크가 지원하지 않는 섹터 크기({sector}바이트)를 보고합니다."
+
+#: nucleo/src/imaging.rs:579
+msgid "El origen y el destino son el mismo. Elige un disco de destino distinto."
+msgstr "원본과 대상이 같습니다. 다른 대상 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:586
+msgid "El origen y el destino usan el mismo archivo de imagen. Elige un disco de destino distinto."
+msgstr "원본과 대상이 같은 이미지 파일을 사용합니다. 다른 대상 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:592
+msgid "El disco de destino ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "대상 디스크가 바뀌었습니다. 현재 크기는 {actual}이고 예상한 크기는 {expected}입니다. 디스크 목록을 새로 고친 뒤 다시 시도하세요."
+
+#: nucleo/src/imaging.rs:598
+msgid "El disco de destino ha cambiado (su tamaño de sector es {actual} bytes y se esperaban {expected}). Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "대상 디스크가 바뀌었습니다(섹터 크기가 {actual}바이트이며 예상한 크기는 {expected}바이트). 디스크 목록을 새로 고친 뒤 다시 시도하세요."
+
+#: nucleo/src/imaging.rs:604
+msgid "La imagen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "이미지 크기는 {size}인데 대상에는 {room}만 들어갑니다. 더 큰 대상 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:606
+msgid "El disco de origen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "원본 디스크 크기는 {size}인데 대상에는 {room}만 들어갑니다. 더 큰 대상 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:612
+msgid "La imagen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "마지막 섹터를 채우면 이미지가 대상에 들어가지 않습니다. 더 큰 대상 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:614
+msgid "El disco de origen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "마지막 섹터를 채우면 원본 디스크가 대상에 들어가지 않습니다. 더 큰 대상 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:704
+msgid "La verificación ha fallado: lo escrito no coincide con el origen a partir del byte {byte} (sector {sector}). El disco de destino puede estar dañado o ser defectuoso; si el origen estaba en uso durante la copia, desmóntalo y repite la operación."
+msgstr "검증에 실패했습니다. 기록한 내용이 {byte}번째 바이트(섹터 {sector})부터 원본과 일치하지 않습니다. 대상 디스크가 손상되었거나 불량일 수 있습니다. 복사하는 동안 원본이 사용 중이었다면 마운트 해제한 뒤 작업을 다시 수행하세요."
+
+#: nucleo/src/imaging.rs:737
+msgid "El disco de origen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "원본 디스크가 예상보다 일찍 끝났습니다. {total} 중 {read}만 읽을 수 있었습니다. 연결이 끊겼거나 크기가 바뀌었을 수 있습니다."
+
+#: nucleo/src/imaging.rs:738
+msgid "El archivo de imagen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "이미지 파일이 예상보다 일찍 끝났습니다. {total} 중 {read}만 읽을 수 있었습니다. 연결이 끊겼거나 크기가 바뀌었을 수 있습니다."
+
+#: nucleo/src/imaging.rs:739
+msgid "El disco de destino se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "대상 디스크가 예상보다 일찍 끝났습니다. {total} 중 {read}만 읽을 수 있었습니다. 연결이 끊겼거나 크기가 바뀌었을 수 있습니다."
+
+#: nucleo/src/imaging.rs:770
+msgid "Error de escritura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "원본 디스크의 {position} 위치 부근에서 쓰기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:771
+msgid "Error de escritura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "이미지 파일의 {position} 위치 부근에서 쓰기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:772
+msgid "Error de escritura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "대상 디스크의 {position} 위치 부근에서 쓰기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:776
+msgid "Error de lectura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "원본 디스크의 {position} 위치 부근에서 읽기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:777
+msgid "Error de lectura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "이미지 파일의 {position} 위치 부근에서 읽기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:778
+msgid "Error de lectura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "대상 디스크의 {position} 위치 부근에서 읽기 오류가 발생했습니다. 디스크가 손상되었거나 연결이 끊겼을 수 있습니다."
+
+#: nucleo/src/imaging.rs:783
+msgid "No queda espacio libre en el disco de origen. Libera espacio o elige otro destino."
+msgstr "원본 디스크에 여유 공간이 없습니다. 공간을 확보하거나 다른 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:784
+msgid "No queda espacio libre en el archivo de imagen. Libera espacio o elige otro destino."
+msgstr "이미지 파일에 여유 공간이 없습니다. 공간을 확보하거나 다른 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:785
+msgid "No queda espacio libre en el disco de destino. Libera espacio o elige otro destino."
+msgstr "대상 디스크에 여유 공간이 없습니다. 공간을 확보하거나 다른 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:788
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de origen."
+msgstr "원본 디스크에 쓰는 중 디스크 할당량에 도달했습니다."
+
+#: nucleo/src/imaging.rs:789
+msgid "Se ha alcanzado la cuota de disco al escribir en el archivo de imagen."
+msgstr "이미지 파일에 쓰는 중 디스크 할당량에 도달했습니다."
+
+#: nucleo/src/imaging.rs:790
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de destino."
+msgstr "대상 디스크에 쓰는 중 디스크 할당량에 도달했습니다."
+
+#: nucleo/src/imaging.rs:792
+msgid "El archivo supera el tamaño máximo que admite el sistema de archivos de destino (en FAT32, 4 GB). Elige un destino con exFAT, NTFS o ext4."
+msgstr "파일이 대상 파일 시스템에서 지원하는 최대 크기(FAT32는 4 GB)를 넘습니다. exFAT, NTFS 또는 ext4로 된 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:794
+msgid "El disco de origen se ha desconectado durante la operación."
+msgstr "작업 중에 원본 디스크의 연결이 끊겼습니다."
+
+#: nucleo/src/imaging.rs:795
+msgid "El archivo de imagen se ha desconectado durante la operación."
+msgstr "작업 중에 이미지 파일의 연결이 끊겼습니다."
+
+#: nucleo/src/imaging.rs:796
+msgid "El disco de destino se ha desconectado durante la operación."
+msgstr "작업 중에 대상 디스크의 연결이 끊겼습니다."
+
+#: nucleo/src/imaging.rs:801
+msgid "No hay permiso para escribir en el disco de origen."
+msgstr "원본 디스크에 쓸 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:802
+msgid "No hay permiso para escribir en el archivo de imagen."
+msgstr "이미지 파일에 쓸 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:803
+msgid "No hay permiso para escribir en el disco de destino."
+msgstr "대상 디스크에 쓸 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:807
+msgid "No hay permiso para leer del disco de origen."
+msgstr "원본 디스크를 읽을 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:808
+msgid "No hay permiso para leer del archivo de imagen."
+msgstr "이미지 파일을 읽을 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:809
+msgid "No hay permiso para leer del disco de destino."
+msgstr "대상 디스크를 읽을 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:814
+msgid "El disco de origen es de solo lectura."
+msgstr "원본 디스크가 읽기 전용입니다."
+
+#: nucleo/src/imaging.rs:815
+msgid "El archivo de imagen es de solo lectura."
+msgstr "이미지 파일이 읽기 전용입니다."
+
+#: nucleo/src/imaging.rs:816
+msgid "El disco de destino es de solo lectura."
+msgstr "대상 디스크가 읽기 전용입니다."
+
+#: nucleo/src/imaging.rs:821
+msgid "Error de escritura en el disco de origen: {error}"
+msgstr "원본 디스크 쓰기 오류: {error}"
+
+#: nucleo/src/imaging.rs:822
+msgid "Error de escritura en el archivo de imagen: {error}"
+msgstr "이미지 파일 쓰기 오류: {error}"
+
+#: nucleo/src/imaging.rs:823
+msgid "Error de escritura en el disco de destino: {error}"
+msgstr "대상 디스크 쓰기 오류: {error}"
+
+#: nucleo/src/imaging.rs:827
+msgid "Error de lectura en el disco de origen: {error}"
+msgstr "원본 디스크 읽기 오류: {error}"
+
+#: nucleo/src/imaging.rs:828
+msgid "Error de lectura en el archivo de imagen: {error}"
+msgstr "이미지 파일 읽기 오류: {error}"
+
+#: nucleo/src/imaging.rs:829
+msgid "Error de lectura en el disco de destino: {error}"
+msgstr "대상 디스크 읽기 오류: {error}"
+
+#: nucleo/src/imaging.rs:839
+msgid "No tienes permiso para guardar «{path}». Elige otra carpeta."
+msgstr "‘{path}’을(를) 저장할 권한이 없습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/imaging.rs:840
+msgid "La carpeta de «{path}» no existe."
+msgstr "‘{path}’의 폴더가 없습니다."
+
+#: nucleo/src/imaging.rs:841
+msgid "No se puede guardar «{path}»: el destino es de solo lectura."
+msgstr "‘{path}’을(를) 저장할 수 없습니다. 대상이 읽기 전용입니다."
+
+#: nucleo/src/imaging.rs:842
+msgid "No queda espacio libre en el destino."
+msgstr "대상에 여유 공간이 없습니다."
+
+#: nucleo/src/imaging.rs:843
+msgid "«{path}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "‘{path}’은(는) 폴더입니다. 이미지의 파일 이름을 입력하세요."
+
+#: nucleo/src/imaging.rs:844
+msgid "No se pudo crear «{path}»: {error}"
+msgstr "‘{path}’을(를) 만들 수 없습니다: {error}"
+
+#: nucleo/src/imaging.rs:851
+msgid "No se encuentra la imagen «{path}»."
+msgstr "‘{path}’ 이미지를 찾을 수 없습니다."
+
+#: nucleo/src/imaging.rs:852
+msgid "No tienes permiso para leer la imagen «{path}»."
+msgstr "‘{path}’ 이미지를 읽을 권한이 없습니다."
+
+#: nucleo/src/imaging.rs:853
+msgid "No se pudo abrir la imagen «{path}»: {error}"
+msgstr "‘{path}’ 이미지를 열 수 없습니다: {error}"
+
+#: nucleo/src/imaging.rs:941
+msgid "el destino no admite más datos"
+msgstr "대상에 데이터를 더 넣을 수 없음"
+
+#: nucleo/src/imaging.rs:1047
+msgid "Es un disco de demostración: no se puede crear una imagen de él."
+msgstr "데모 디스크이므로 이미지를 생성할 수 없습니다."
+
+#: nucleo/src/imaging.rs:1053
+msgid "Escribe un nombre de archivo para la imagen."
+msgstr "이미지의 파일 이름을 입력하세요."
+
+#: nucleo/src/imaging.rs:1066
+msgid "«{}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "‘{}’은(는) 폴더입니다. 이미지의 파일 이름을 입력하세요."
+
+#: nucleo/src/imaging.rs:1072
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro nombre."
+msgstr "이 파일은 이 디스크로 연결되어 있는 이미지입니다. 다른 이름을 선택하세요."
+
+#: nucleo/src/imaging.rs:1083
+msgid "La carpeta «{}» está dentro de la partición de la que quieres crear la imagen. Guárdala en otra partición o en otro disco."
+msgstr "‘{}’ 폴더는 이미지를 생성하려는 파티션 안에 있습니다. 다른 파티션이나 다른 디스크에 저장하세요."
+
+#: nucleo/src/imaging.rs:1091
+msgid "La carpeta «{}» está en el mismo disco del que quieres crear la imagen. Guárdala en otro disco."
+msgstr "‘{}’ 폴더는 이미지를 생성하려는 디스크와 같은 디스크에 있습니다. 다른 디스크에 저장하세요."
+
+#: nucleo/src/imaging.rs:1099
+msgid "«{}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "‘{}’은(는) 읽기 전용 볼륨에 있습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/imaging.rs:1102
+msgid "No tienes permiso para guardar archivos en «{}». Elige otra carpeta."
+msgstr "‘{}’에 파일을 저장할 권한이 없습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/imaging.rs:1107
+msgid "El destino usa FAT32, que no admite archivos de más de 4 GB, y la imagen ocupa {}. Elige un disco con exFAT, NTFS o ext4."
+msgstr "대상은 4 GB가 넘는 파일을 지원하지 않는 FAT32를 사용하는데 이미지 크기는 {}입니다. exFAT, NTFS 또는 ext4로 된 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:1118
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres. La imagen que ya existe con ese nombre se conserva hasta que la nueva esté completa; si ya no la necesitas, bórrala antes para hacer sitio."
+msgstr "‘{path}’에 공간이 부족합니다. 이미지 크기는 {size}인데 {free}만 사용할 수 있습니다. 같은 이름으로 이미 있는 이미지는 새 이미지가 완성될 때까지 유지됩니다. 더 이상 필요 없다면 먼저 삭제해 공간을 확보하세요."
+
+#: nucleo/src/imaging.rs:1124
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres."
+msgstr "‘{path}’에 공간이 부족합니다. 이미지 크기는 {size}인데 {free}만 사용할 수 있습니다."
+
+#: nucleo/src/imaging.rs:1136
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro disco de destino."
+msgstr "이 파일은 이 디스크로 연결되어 있는 이미지입니다. 다른 대상 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:1139
+msgid "La imagen está guardada en el mismo disco en el que quieres escribirla. Cópiala antes a otro disco."
+msgstr "이미지가 기록하려는 디스크와 같은 디스크에 저장되어 있습니다. 먼저 다른 디스크로 복사하세요."
+
+#: nucleo/src/imaging.rs:1143
+msgid "La imagen ocupa {size} y el disco solo tiene {capacity}. Hace falta un disco más grande."
+msgstr "이미지 크기는 {size}인데 디스크 용량은 {capacity}뿐입니다. 더 큰 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:1155
+msgid "El disco de origen es de demostración: no se puede clonar."
+msgstr "원본 디스크가 데모 디스크이므로 복제할 수 없습니다."
+
+#: nucleo/src/imaging.rs:1158
+msgid "El origen y el destino son el mismo disco. Elige un disco de destino distinto."
+msgstr "원본과 대상이 같은 디스크입니다. 다른 대상 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:1162
+msgid "El origen y el destino son la misma imagen, conectada dos veces. Elige un disco de destino distinto."
+msgstr "원본과 대상이 두 번 연결된 같은 이미지입니다. 다른 대상 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:1171
+msgid "«{}» contiene el sistema que está en marcha, y una copia hecha mientras se usa no sería fiable. Para clonarlo, arranca el equipo desde otro disco (por ejemplo, un USB de instalación) y hazlo desde allí."
+msgstr "‘{}’에는 실행 중인 시스템이 들어 있어 사용 중에 만든 복사본은 신뢰할 수 없습니다. 복제하려면 다른 디스크(예: 설치용 USB)로 컴퓨터를 부팅한 뒤 거기서 수행하세요."
+
+#: nucleo/src/imaging.rs:1177
+msgid "«{}» está en uso: tiene volúmenes montados o abiertos. Desmóntalos antes de clonarlo para que la copia sea fiable."
+msgstr "‘{}’은(는) 사용 중입니다. 마운트되었거나 열려 있는 볼륨이 있습니다. 복사본을 신뢰할 수 있도록 복제하기 전에 마운트 해제하세요."
+
+#: nucleo/src/imaging.rs:1183
+msgid "El destino es una imagen guardada dentro del disco de origen. Elige otro destino."
+msgstr "대상이 원본 디스크 안에 저장된 이미지입니다. 다른 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:1188
+msgid "El origen es una imagen guardada dentro del disco de destino. Elige otro destino."
+msgstr "원본이 대상 디스크 안에 저장된 이미지입니다. 다른 대상을 선택하세요."
+
+#: nucleo/src/imaging.rs:1193
+msgid "El disco de origen ({source}) es mayor que el de destino ({target}). Hace falta un disco de destino igual o más grande."
+msgstr "원본 디스크({source})가 대상 디스크({target})보다 큽니다. 크기가 같거나 더 큰 대상 디스크가 필요합니다."
+
+#: nucleo/src/imaging.rs:1211
+msgid "Es un disco de demostración: no se puede escribir en él."
+msgstr "데모 디스크이므로 기록할 수 없습니다."
+
+#: nucleo/src/imaging.rs:1214
+msgid "«{}» es de solo lectura: no se puede escribir en él."
+msgstr "‘{}’은(는) 읽기 전용이므로 기록할 수 없습니다."
+
+#: nucleo/src/imaging.rs:1218
+msgid "«{}» contiene el sistema que está en marcha. No se puede sobrescribir; elige otro disco."
+msgstr "‘{}’에는 실행 중인 시스템이 들어 있습니다. 덮어쓸 수 없으니 다른 디스크를 선택하세요."
+
+#: nucleo/src/imaging.rs:1223
+msgid "«{}» no tiene ningún medio o su tamaño es cero."
+msgstr "‘{}’에 미디어가 없거나 크기가 0입니다."
+
+#: nucleo/src/model.rs:19
+msgid "Sin tabla"
+msgstr "테이블 없음"
+
+#: nucleo/src/model.rs:24
+msgid "Tabla de particiones GUID (GPT)"
+msgstr "GUID 파티션 테이블(GPT)"
+
+#: nucleo/src/model.rs:25
+msgid "Registro de arranque maestro (MBR)"
+msgstr "마스터 부트 레코드(MBR)"
+
+#: nucleo/src/model.rs:48
+#: nucleo/src/model.rs:311
+msgid "Tarjeta de memoria"
+msgstr "메모리 카드"
+
+#: nucleo/src/model.rs:50
+msgid "Otro"
+msgstr "기타"
+
+#: nucleo/src/model.rs:136
+#: nucleo/src/ops.rs:53
+msgid "Sin formato"
+msgstr "포맷 없음"
+
+#: nucleo/src/model.rs:142
+#: nucleo/src/model.rs:200
+msgid "Intercambio"
+msgstr "스왑"
+
+#: nucleo/src/model.rs:143
+msgid "Cifrado LUKS"
+msgstr "LUKS 암호화"
+
+#: nucleo/src/model.rs:144
+msgid "Volumen físico LVM"
+msgstr "LVM 물리 볼륨"
+
+#: nucleo/src/model.rs:145
+msgid "Miembro de RAID"
+msgstr "RAID 구성원"
+
+#: nucleo/src/model.rs:203
+#: nucleo/src/sys.rs:690
+msgid "Sistema"
+msgstr "시스템"
+
+#: nucleo/src/model.rs:227
+msgid "Volumen de {size}"
+msgstr "{size} 볼륨"
+
+#: nucleo/src/model.rs:310
+msgid "Unidad USB"
+msgstr "USB 드라이브"
+
+#: nucleo/src/model.rs:313
+msgid "Disco {name}"
+msgstr "디스크 {name}"
+
+#: nucleo/src/model.rs:442
+msgid "Sistema EFI"
+msgstr "EFI 시스템"
+
+#: nucleo/src/model.rs:444
+msgid "Intercambio de Linux"
+msgstr "Linux 스왑"
+
+#: nucleo/src/model.rs:448
+msgid "Raíz de Linux (x86-64)"
+msgstr "Linux 루트(x86-64)"
+
+#: nucleo/src/model.rs:449
+msgid "Arranque de Linux"
+msgstr "Linux 부팅"
+
+#: nucleo/src/model.rs:450
+msgid "Datos básicos"
+msgstr "기본 데이터"
+
+#: nucleo/src/model.rs:451
+msgid "Reservada de Microsoft"
+msgstr "Microsoft 예약"
+
+#: nucleo/src/model.rs:452
+msgid "Recuperación de Windows"
+msgstr "Windows 복구"
+
+#: nucleo/src/model.rs:453
+msgid "Arranque BIOS"
+msgstr "BIOS 부팅"
+
+#: nucleo/src/model.rs:460
+msgid "Protección GPT"
+msgstr "GPT 보호"
+
+#: nucleo/src/ops.rs:47
+msgid "FAT32 (compatible)"
+msgstr "FAT32 (호환)"
+
+#: nucleo/src/ops.rs:52
+msgid "Intercambio (Linux)"
+msgstr "스왑(Linux)"
+
+#: nucleo/src/ops.rs:66
+msgid "intercambio"
+msgstr "스왑"
+
+#: nucleo/src/ops.rs:67
+msgid "sin formato"
+msgstr "포맷 없음"
+
+#: nucleo/src/ops.rs:202
+msgid "No se puede formatear como {fs} porque falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "‘{program}’ 프로그램이 없어 {fs}(으)로 포맷할 수 없습니다. ‘{package}’ 패키지를 설치한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:220
+msgid "El nombre no puede contener saltos de línea ni caracteres de control."
+msgstr "이름에는 줄 바꿈이나 제어 문자를 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:223
+msgid "El nombre no puede empezar por un guion."
+msgstr "이름은 하이픈으로 시작할 수 없습니다."
+
+#: nucleo/src/ops.rs:228
+msgid "El nombre no puede contener «/»."
+msgstr "이름에는 ‘/’를 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:231
+msgid "El nombre no puede ser «..» ni contenerlo como palabra suelta."
+msgstr "이름은 ‘..’일 수 없으며 ‘..’을 독립된 단어로 포함할 수도 없습니다."
+
+#: nucleo/src/ops.rs:236
+msgid "En FAT32 el nombre solo admite letras sin tilde, números, espacios, guiones y guiones bajos."
+msgstr "FAT32에서는 이름에 악센트 없는 영문자, 숫자, 공백, 하이픈, 밑줄만 사용할 수 있습니다."
+
+#: nucleo/src/ops.rs:239
+msgid "En FAT32 el nombre no puede contener «{symbol}»."
+msgstr "FAT32에서는 이름에 ‘{symbol}’을(를) 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:245
+msgid "En exFAT el nombre no puede contener «{symbol}»."
+msgstr "exFAT에서는 이름에 ‘{symbol}’을(를) 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:251
+msgid "En XFS el nombre no puede contener espacios."
+msgstr "XFS에서는 이름에 공백을 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:256
+msgid "En XFS el nombre no puede contener «{symbol}»."
+msgstr "XFS에서는 이름에 ‘{symbol}’을(를) 사용할 수 없습니다."
+
+#: nucleo/src/ops.rs:269
+msgid "El nombre es demasiado largo: el nombre de una partición admite como máximo {max} caracteres."
+msgstr "이름이 너무 깁니다. 파티션 이름은 최대 {max}자까지 가능합니다."
+
+#: nucleo/src/ops.rs:271
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres."
+msgstr "이름이 너무 깁니다. {fs} 볼륨은 최대 {max}자까지 가능합니다."
+
+#: nucleo/src/ops.rs:273
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres, y las letras con tilde y la «ñ» cuentan doble."
+msgstr "이름이 너무 깁니다. {fs} 볼륨은 최대 {max}자까지 가능하며, 한글처럼 ASCII가 아닌 문자는 한 글자가 여러 자로 계산됩니다."
+
+#: nucleo/src/ops.rs:361
+msgid "El disco ha cambiado desde la última lectura; actualiza la lista de discos y vuelve a intentarlo."
+msgstr "마지막으로 읽은 뒤 디스크가 바뀌었습니다. 디스크 목록을 새로 고친 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:362
+msgid "Esta operación solo se puede hacer sobre un disco conectado. Si es un archivo de imagen, conéctalo antes como disco."
+msgstr "이 작업은 연결된 디스크에서만 할 수 있습니다. 이미지 파일이라면 먼저 디스크로 연결하세요."
+
+#: nucleo/src/ops.rs:363
+msgid "Es un disco de demostración: sirve para ver cómo funciona DiskNova, pero no se puede modificar."
+msgstr "데모 디스크입니다. DiskNova의 동작을 살펴보는 용도이며 수정할 수 없습니다."
+
+#: nucleo/src/ops.rs:364
+msgid "El volumen ha quedado desmontado."
+msgstr "볼륨이 마운트 해제된 상태로 남았습니다."
+
+#: nucleo/src/ops.rs:365
+msgid "Para hacer la operación se han desmontado volúmenes de este disco, y siguen desmontados."
+msgstr "작업을 위해 이 디스크의 볼륨을 마운트 해제했으며, 지금도 마운트 해제된 상태입니다."
+
+#: nucleo/src/ops.rs:366
+msgid "El volumen se desconectó sin cerrar bien y tiene cambios pendientes de anotar. Móntalo y desmóntalo una vez para que se ponga al día y vuelve a intentarlo."
+msgstr "볼륨이 제대로 닫히지 않은 채 연결이 끊겨 아직 기록되지 않은 변경 사항이 있습니다. 한 번 마운트했다가 마운트 해제해 정리한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:367
+msgid "No se han encontrado errores."
+msgstr "오류가 발견되지 않았습니다."
+
+#: nucleo/src/ops.rs:368
+msgid "Se han corregido errores."
+msgstr "오류를 고쳤습니다."
+
+#: nucleo/src/ops.rs:369
+msgid "Hay errores que requieren reparación."
+msgstr "복구가 필요한 오류가 있습니다."
+
+#: nucleo/src/ops.rs:370
+msgid "El sistema no ha podido releer la tabla de particiones: desconecta y vuelve a conectar el disco, o reinicia el equipo, para ver los cambios."
+msgstr "시스템이 파티션 테이블을 다시 읽지 못했습니다. 변경 사항을 보려면 디스크를 분리했다가 다시 연결하거나 컴퓨터를 재시동하세요."
+
+#: nucleo/src/ops.rs:371
+msgid "En NTFS solo se hace una revisión básica; la comprobación completa se hace desde Windows con «chkdsk /f»."
+msgstr "NTFS는 기본 검사만 수행합니다. 전체 검사는 Windows에서 ‘chkdsk /f’로 하세요."
+
+#: nucleo/src/ops.rs:372
+msgid "El volumen está en uso, así que el resultado es orientativo: una comprobación fiable exige tenerlo desmontado."
+msgstr "볼륨이 사용 중이므로 결과는 참고용입니다. 신뢰할 수 있는 검사를 하려면 마운트 해제해야 합니다."
+
+#: nucleo/src/ops.rs:377
+msgid "{text} {note}"
+msgstr "{text} {note}"
+
+#: nucleo/src/ops.rs:382
+msgid "{what}. {error}"
+msgstr "{what}. {error}"
+
+#: nucleo/src/ops.rs:387
+msgid "{what}."
+msgstr "{what}."
+
+#: nucleo/src/ops.rs:417
+msgid "La partición {number} ya no existe en este disco. Actualiza la lista de discos."
+msgstr "파티션 {number}이(가) 이 디스크에 더 이상 없습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/ops.rs:445
+msgid "Este disco tiene tabla de particiones: elige una de sus particiones."
+msgstr "이 디스크에는 파티션 테이블이 있습니다. 파티션 중 하나를 선택하세요."
+
+#: nucleo/src/ops.rs:457
+msgid "partición {number}"
+msgstr "파티션 {number}"
+
+#: nucleo/src/ops.rs:469
+msgid "contiene el sistema que está en marcha"
+msgstr "실행 중인 시스템이 들어 있음"
+
+#: nucleo/src/ops.rs:476
+msgid "es la memoria de intercambio que el sistema está usando"
+msgstr "시스템이 사용 중인 스왑 메모리임"
+
+#: nucleo/src/ops.rs:477
+msgid "el sistema lo está usando en {mountpoint}"
+msgstr "시스템이 {mountpoint}에서 사용 중임"
+
+#: nucleo/src/ops.rs:478
+msgid "el sistema lo está usando"
+msgstr "시스템이 사용 중임"
+
+#: nucleo/src/ops.rs:485
+msgid "un volumen cifrado abierto"
+msgstr "열려 있는 암호화된 볼륨"
+
+#: nucleo/src/ops.rs:487
+msgid "volúmenes LVM activos"
+msgstr "활성 LVM 볼륨"
+
+#: nucleo/src/ops.rs:489
+msgid "un RAID activo"
+msgstr "활성 RAID"
+
+#: nucleo/src/ops.rs:491
+msgid "otros dispositivos que dependen de él"
+msgstr "이 장치에 의존하는 다른 장치"
+
+#: nucleo/src/ops.rs:497
+msgid "{what} ({names})"
+msgstr "{what} ({names})"
+
+#: nucleo/src/ops.rs:513
+msgid "No se puede eliminar «{name}»: {reason}."
+msgstr "‘{name}’을(를) 삭제할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:514
+msgid "No se puede formatear «{name}»: {reason}."
+msgstr "‘{name}’을(를) 포맷할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:520
+msgid "No se puede eliminar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 삭제할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:521
+msgid "No se puede formatear «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 포맷할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:529
+msgid "«{name}» es de solo lectura y no se puede modificar."
+msgstr "‘{name}’은(는) 읽기 전용이므로 수정할 수 없습니다."
+
+#: nucleo/src/ops.rs:549
+msgid "{fs} necesita al menos {min}; aquí solo hay {size}."
+msgstr "{fs}에는 최소 {min}이(가) 필요한데 여기에는 {size}뿐입니다."
+
+#: nucleo/src/ops.rs:554
+msgid "{fs} no admite volúmenes de más de {max}; este tendría {size}. Elige exFAT, que tampoco tiene problemas de compatibilidad."
+msgstr "{fs}은(는) {max}보다 큰 볼륨을 지원하지 않는데 이 볼륨은 {size}이(가) 됩니다. 호환성 문제도 없는 exFAT를 선택하세요."
+
+#: nucleo/src/ops.rs:569
+msgid "El intercambio"
+msgstr "스왑"
+
+#: nucleo/src/ops.rs:570
+msgid "Una partición sin formato"
+msgstr "포맷하지 않은 파티션"
+
+#: nucleo/src/ops.rs:580
+msgid "Borrar «{name}»"
+msgstr "‘{name}’ 지우기"
+
+#: nucleo/src/ops.rs:581
+msgid "Crear partición de {size}"
+msgstr "{size} 파티션 생성"
+
+#: nucleo/src/ops.rs:582
+msgid "Eliminar «{name}»"
+msgstr "‘{name}’ 삭제"
+
+#: nucleo/src/ops.rs:586
+msgid "Vaciar «{name}»"
+msgstr "‘{name}’ 비우기"
+
+#: nucleo/src/ops.rs:588
+msgid "Formatear «{name}» como {fs}"
+msgstr "‘{name}’을(를) {fs}(으)로 포맷"
+
+#: nucleo/src/ops.rs:602
+msgid "Ampliar «{name}» a {size}"
+msgstr "‘{name}’을(를) {size}(으)로 확장"
+
+#: nucleo/src/ops.rs:604
+msgid "Reducir «{name}» a {size}"
+msgstr "‘{name}’을(를) {size}(으)로 축소"
+
+#: nucleo/src/ops.rs:610
+msgid "Quitar el nombre de «{name}»"
+msgstr "‘{name}’의 이름 제거"
+
+#: nucleo/src/ops.rs:612
+msgid "Renombrar «{name}» como «{label}»"
+msgstr "‘{name}’의 이름을 ‘{label}’(으)로 변경"
+
+#: nucleo/src/ops.rs:618
+msgid "Marcar «{name}» como partición de arranque"
+msgstr "‘{name}’을(를) 부팅 파티션으로 지정"
+
+#: nucleo/src/ops.rs:620
+msgid "Quitar la marca de arranque de «{name}»"
+msgstr "‘{name}’의 부팅 플래그 해제"
+
+#: nucleo/src/ops.rs:626
+msgid "Reparar «{name}»"
+msgstr "‘{name}’ 복구"
+
+#: nucleo/src/ops.rs:628
+msgid "Comprobar «{name}»"
+msgstr "‘{name}’ 검사"
+
+#: nucleo/src/ops.rs:631
+msgid "Guardar una copia de la tabla de particiones"
+msgstr "파티션 테이블 백업 저장"
+
+#: nucleo/src/ops.rs:632
+msgid "Restaurar la tabla de particiones"
+msgstr "파티션 테이블 복원"
+
+#: nucleo/src/ops.rs:649
+msgid "Se borrarán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "‘{name}’({size})의 모든 데이터가 지워집니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:652
+msgid "Se borrarán todos los datos y su partición de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "‘{name}’({size})의 모든 데이터와 파티션이 지워집니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:653
+msgid "Se borrarán todos los datos y sus {n} particiones de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "‘{name}’({size})의 모든 데이터와 파티션 {n}개가 지워집니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:661
+msgid "Se creará una partición vacía en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "여유 공간에 빈 파티션이 생성됩니다. 다른 볼륨은 건드리지 않습니다."
+
+#: nucleo/src/ops.rs:663
+msgid "Se creará una partición {fs} en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "여유 공간에 {fs} 파티션이 생성됩니다. 다른 볼륨은 건드리지 않습니다."
+
+#: nucleo/src/ops.rs:668
+msgid "Se perderán todos los datos de «{name}» ({size}) y su espacio quedará libre. Esta acción no se puede deshacer."
+msgstr "‘{name}’({size})의 모든 데이터가 사라지고 그 공간은 여유 공간이 됩니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:670
+msgid "Las particiones lógicas que van detrás cambiarán de número."
+msgstr "뒤에 있는 논리 파티션의 번호가 바뀝니다."
+
+#: nucleo/src/ops.rs:678
+msgid "Se perderán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "‘{name}’({size})의 모든 데이터가 사라집니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:684
+msgid "Los datos se conservan, pero conviene tener una copia de seguridad antes de reducir un volumen. Puede tardar varios minutos: no desconectes el disco."
+msgstr "데이터는 유지되지만 볼륨을 축소하기 전에 백업해 두는 것이 좋습니다. 몇 분 걸릴 수 있으니 디스크를 분리하지 마세요."
+
+#: nucleo/src/ops.rs:686
+msgid "Los datos se conservan. No desconectes el disco hasta que termine."
+msgstr "데이터는 유지됩니다. 끝날 때까지 디스크를 분리하지 마세요."
+
+#: nucleo/src/ops.rs:689
+msgid "El volumen se desmontará mientras dure la operación."
+msgstr "작업하는 동안 볼륨이 마운트 해제됩니다."
+
+#: nucleo/src/ops.rs:699
+msgid "Solo cambia el nombre; los datos no se tocan. El volumen se desmontará para hacerlo."
+msgstr "이름만 바뀌며 데이터는 건드리지 않습니다. 이를 위해 볼륨이 마운트 해제됩니다."
+
+#: nucleo/src/ops.rs:701
+msgid "Solo cambia el nombre; los datos no se tocan."
+msgstr "이름만 바뀌며 데이터는 건드리지 않습니다."
+
+#: nucleo/src/ops.rs:708
+msgid "El equipo intentará arrancar desde esta partición. Las demás particiones del disco dejarán de estar marcadas."
+msgstr "컴퓨터가 이 파티션으로 부팅을 시도합니다. 디스크의 다른 파티션은 부팅 플래그가 해제됩니다."
+
+#: nucleo/src/ops.rs:710
+msgid "El disco se quedará sin partición de arranque marcada; algunos equipos antiguos no podrán arrancar desde él."
+msgstr "디스크에 부팅 플래그가 지정된 파티션이 없어집니다. 일부 오래된 컴퓨터는 이 디스크로 부팅하지 못합니다."
+
+#: nucleo/src/ops.rs:716
+msgid "Se revisará el sistema de archivos y se corregirán los errores que se encuentren. Puede tardar varios minutos."
+msgstr "파일 시스템을 검사하고 발견한 오류를 고칩니다. 몇 분 걸릴 수 있습니다."
+
+#: nucleo/src/ops.rs:718
+msgid "Se revisará el sistema de archivos sin modificar nada. Puede tardar varios minutos."
+msgstr "아무것도 수정하지 않고 파일 시스템을 검사합니다. 몇 분 걸릴 수 있습니다."
+
+#: nucleo/src/ops.rs:721
+msgid "El volumen se desmontará para hacerlo."
+msgstr "이를 위해 볼륨이 마운트 해제됩니다."
+
+#: nucleo/src/ops.rs:726
+msgid "Se guardará la posición y el tamaño de las particiones, no su contenido. Sirve para recuperarlas si la tabla se daña."
+msgstr "파티션의 위치와 크기를 저장하며 내용은 저장하지 않습니다. 테이블이 손상되었을 때 파티션을 되찾는 데 쓸 수 있습니다."
+
+#: nucleo/src/ops.rs:728
+msgid "La tabla de particiones de «{name}» se sustituirá por la de la copia. Las particiones creadas o cambiadas después de hacer la copia dejarán de ser accesibles. Esta acción no se puede deshacer."
+msgstr "‘{name}’의 파티션 테이블이 백업의 테이블로 대체됩니다. 백업한 뒤에 만들거나 변경한 파티션은 접근할 수 없게 됩니다. 이 동작은 되돌릴 수 없습니다."
+
+#: nucleo/src/ops.rs:777
+msgid "La partición extendida contiene particiones lógicas. Elimínalas antes de eliminar la extendida."
+msgstr "확장 파티션에 논리 파티션이 들어 있습니다. 확장 파티션을 삭제하기 전에 먼저 삭제하세요."
+
+#: nucleo/src/ops.rs:788
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso: {reason}. Para eliminarla, arranca el equipo desde otro disco o memoria USB."
+msgstr "이 파티션을 삭제하면 뒤에 있는 파티션의 번호가 바뀌는데 ‘{name}’이(가) 사용 중입니다: {reason}. 삭제하려면 다른 디스크나 USB 메모리로 컴퓨터를 부팅하세요."
+
+#: nucleo/src/ops.rs:793
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso. Desmóntala antes."
+msgstr "이 파티션을 삭제하면 뒤에 있는 파티션의 번호가 바뀌는데 ‘{name}’이(가) 사용 중입니다. 먼저 마운트 해제하세요."
+
+#: nucleo/src/ops.rs:796
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "이 파티션을 삭제하면 뒤에 있는 파티션의 번호가 바뀌는데 ‘{name}’에 {holders}이(가) 있습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:807
+msgid "La partición extendida solo es un contenedor de particiones lógicas y no se puede formatear."
+msgstr "확장 파티션은 논리 파티션을 담는 용도일 뿐이므로 포맷할 수 없습니다."
+
+#: nucleo/src/ops.rs:824
+msgid "El tamaño nuevo debe ser un múltiplo del tamaño de sector del disco."
+msgstr "새 크기는 디스크 섹터 크기의 배수여야 합니다."
+
+#: nucleo/src/ops.rs:828
+msgid "«{name}» no se puede reducir en este momento; solo se puede ampliar."
+msgstr "‘{name}’은(는) 지금 축소할 수 없으며 확장만 할 수 있습니다."
+
+#: nucleo/src/ops.rs:830
+msgid "«{name}» no se puede reducir por debajo de {min}."
+msgstr "‘{name}’은(는) {min} 미만으로 축소할 수 없습니다."
+
+#: nucleo/src/ops.rs:835
+msgid "«{name}» no se puede ampliar: no hay espacio libre justo a continuación."
+msgstr "‘{name}’은(는) 확장할 수 없습니다. 바로 뒤에 여유 공간이 없습니다."
+
+#: nucleo/src/ops.rs:837
+msgid "«{name}» no se puede ampliar por encima de {max}: no hay más espacio libre a continuación."
+msgstr "‘{name}’은(는) {max}보다 크게 확장할 수 없습니다. 뒤에 여유 공간이 더 없습니다."
+
+#: nucleo/src/ops.rs:841
+msgid "«{name}» ya tiene ese tamaño."
+msgstr "‘{name}’은(는) 이미 그 크기입니다."
+
+#: nucleo/src/ops.rs:853
+msgid "No se puede cambiar el nombre de «{name}» mientras el sistema lo usa: {reason}."
+msgstr "시스템이 사용하는 동안에는 ‘{name}’의 이름을 변경할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:862
+msgid "La partición extendida no lleva nombre."
+msgstr "확장 파티션에는 이름을 붙일 수 없습니다."
+
+#: nucleo/src/ops.rs:868
+msgid "«{name}» no tiene formato, así que no puede llevar nombre. Formatéalo primero."
+msgstr "‘{name}’은(는) 포맷되지 않아 이름을 붙일 수 없습니다. 먼저 포맷하세요."
+
+#: nucleo/src/ops.rs:870
+msgid "No se puede cambiar el nombre de un volumen de tipo {fs}."
+msgstr "{fs} 종류의 볼륨은 이름을 변경할 수 없습니다."
+
+#: nucleo/src/ops.rs:878
+msgid "La marca de arranque solo existe en los discos MBR. En un disco GPT el equipo arranca desde la partición «Sistema EFI»."
+msgstr "부팅 플래그는 MBR 디스크에만 있습니다. GPT 디스크에서는 컴퓨터가 ‘EFI 시스템’ 파티션으로 부팅합니다."
+
+#: nucleo/src/ops.rs:881
+msgid "Solo las particiones primarias pueden marcarse como partición de arranque."
+msgstr "주 파티션만 부팅 파티션으로 지정할 수 있습니다."
+
+#: nucleo/src/ops.rs:886
+msgid "«{name}» ya es la partición de arranque."
+msgstr "‘{name}’은(는) 이미 부팅 파티션입니다."
+
+#: nucleo/src/ops.rs:888
+msgid "«{name}» no está marcada como partición de arranque."
+msgstr "‘{name}’은(는) 부팅 파티션으로 지정되어 있지 않습니다."
+
+#: nucleo/src/ops.rs:896
+msgid "Este disco no tiene tabla de particiones, así que no hay nada que guardar."
+msgstr "이 디스크에는 파티션 테이블이 없어 저장할 내용이 없습니다."
+
+#: nucleo/src/ops.rs:899
+msgid "Elige dónde guardar la copia."
+msgstr "백업을 저장할 위치를 선택하세요."
+
+#: nucleo/src/ops.rs:902
+msgid "Elige un archivo normal para guardar la copia, no un dispositivo."
+msgstr "백업을 저장할 곳으로 장치가 아닌 일반 파일을 선택하세요."
+
+#: nucleo/src/ops.rs:928
+msgid "No se puede borrar «{name}»: {reason}."
+msgstr "‘{name}’을(를) 지울 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:929
+msgid "No se puede restaurar la tabla de «{name}»: {reason}."
+msgstr "‘{name}’의 테이블을 복원할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:930
+#: nucleo/src/ops.rs:1897
+msgid "No se puede desmontar «{name}»: {reason}."
+msgstr "‘{name}’을(를) 마운트 해제할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:937
+msgid "No se puede borrar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "‘{partition}’ 파티션이 사용 중이어서 ‘{name}’을(를) 지울 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:939
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "‘{partition}’ 파티션이 사용 중이어서 ‘{name}’의 테이블을 복원할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:941
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "‘{partition}’ 파티션이 사용 중이어서 ‘{name}’을(를) 마운트 해제할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:947
+msgid "No se puede borrar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 지울 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:948
+msgid "No se puede restaurar la tabla de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 테이블을 복원할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:949
+#: nucleo/src/ops.rs:1892
+msgid "No se puede desmontar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 마운트 해제할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:957
+msgid "No se puede borrar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{partition}’ 파티션에 {holders}이(가) 있어 ‘{name}’을(를) 지울 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:960
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{partition}’ 파티션에 {holders}이(가) 있어 ‘{name}’의 테이블을 복원할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:966
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{partition}’ 파티션에 {holders}이(가) 있어 ‘{name}’을(를) 마운트 해제할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:984
+msgid "Una tabla MBR no puede usar discos de más de 2 TiB. Elige GPT para este disco."
+msgstr "MBR 테이블은 2 TiB가 넘는 디스크에 사용할 수 없습니다. 이 디스크에는 GPT를 선택하세요."
+
+#: nucleo/src/ops.rs:991
+msgid "El disco es demasiado pequeño para tener tabla de particiones."
+msgstr "디스크가 너무 작아 파티션 테이블을 만들 수 없습니다."
+
+#: nucleo/src/ops.rs:1001
+msgid "Este disco no tiene tabla de particiones. Usa «Borrar» sobre el disco para prepararlo y después podrás crear particiones."
+msgstr "이 디스크에는 파티션 테이블이 없습니다. 디스크에 ‘지우기’를 사용해 준비하면 파티션을 만들 수 있습니다."
+
+#: nucleo/src/ops.rs:1004
+msgid "La posición y el tamaño de la partición nueva deben ser múltiplos de 1 MiB."
+msgstr "새 파티션의 위치와 크기는 1 MiB의 배수여야 합니다."
+
+#: nucleo/src/ops.rs:1006
+msgid "El tamaño indicado no es válido."
+msgstr "지정한 크기가 유효하지 않습니다."
+
+#: nucleo/src/ops.rs:1017
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente. Aquí la partición nueva puede medir como máximo {size}."
+msgstr "다음 논리 파티션 앞에 1 MiB를 비워 두어야 합니다. 여기서 새 파티션은 최대 {size}까지 가능합니다."
+
+#: nucleo/src/ops.rs:1021
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente, y en este hueco no queda sitio."
+msgstr "다음 논리 파티션 앞에 1 MiB를 비워 두어야 하는데 이 빈 공간에는 자리가 없습니다."
+
+#: nucleo/src/ops.rs:1024
+msgid "La partición nueva no cabe en el espacio libre elegido. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "새 파티션이 선택한 여유 공간에 들어가지 않습니다. 디스크 목록을 새로 고친 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:1029
+msgid "Este disco MBR ya tiene sus cuatro particiones primarias. Solo se pueden crear más dentro de la partición extendida."
+msgstr "이 MBR 디스크에는 이미 주 파티션이 4개 있습니다. 확장 파티션 안에서만 더 만들 수 있습니다."
+
+#: nucleo/src/ops.rs:1031
+msgid "Un disco MBR admite como máximo cuatro particiones y este ya las tiene. Elimina alguna, o borra el disco con una tabla GPT."
+msgstr "MBR 디스크에는 파티션을 최대 4개까지 만들 수 있는데 이 디스크에는 이미 4개가 있습니다. 하나를 삭제하거나 GPT 테이블로 디스크를 지우세요."
+
+#: nucleo/src/ops.rs:1035
+msgid "Este disco ya tiene {max} particiones, el máximo de una tabla GPT."
+msgstr "이 디스크에는 이미 GPT 테이블의 최대치인 파티션 {max}개가 있습니다."
+
+#: nucleo/src/ops.rs:1054
+msgid "«{name}» no tiene formato: no hay nada que comprobar."
+msgstr "‘{name}’은(는) 포맷되지 않아 검사할 내용이 없습니다."
+
+#: nucleo/src/ops.rs:1055
+msgid "El espacio de intercambio no guarda archivos y no necesita comprobación."
+msgstr "스왑 공간은 파일을 저장하지 않으므로 검사할 필요가 없습니다."
+
+#: nucleo/src/ops.rs:1056
+msgid "No se puede comprobar un volumen de tipo {fs}."
+msgstr "{fs} 종류의 볼륨은 검사할 수 없습니다."
+
+#: nucleo/src/ops.rs:1060
+msgid "No se puede comprobar «{name}» porque contiene {holders}."
+msgstr "‘{name}’에 {holders}이(가) 있어 검사할 수 없습니다."
+
+#: nucleo/src/ops.rs:1065
+msgid "Btrfs se repara por sí mismo mientras está en uso; aquí solo se puede comprobar."
+msgstr "Btrfs는 사용 중에 스스로 복구하므로 여기서는 검사만 할 수 있습니다."
+
+#: nucleo/src/ops.rs:1069
+msgid "No se puede reparar «{name}» mientras el sistema lo usa: {reason}. Arranca el equipo desde otro disco o memoria USB para repararlo."
+msgstr "시스템이 사용하는 동안에는 ‘{name}’을(를) 복구할 수 없습니다: {reason}. 복구하려면 다른 디스크나 USB 메모리로 컴퓨터를 부팅하세요."
+
+#: nucleo/src/ops.rs:1075
+msgid "No se puede comprobar «{name}» mientras el sistema lo usa: {reason}."
+msgstr "시스템이 사용하는 동안에는 ‘{name}’을(를) 검사할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:1156
+msgid "La partición ya no existe en este disco. Actualiza la lista de discos."
+msgstr "파티션이 이 디스크에 더 이상 없습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/ops.rs:1160
+msgid "La partición extendida no se puede redimensionar; redimensiona las particiones lógicas que contiene."
+msgstr "확장 파티션은 크기를 조정할 수 없습니다. 그 안의 논리 파티션 크기를 조정하세요."
+
+#: nucleo/src/ops.rs:1163
+msgid "No se puede cambiar el tamaño de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "‘{name}’에 {holders}이(가) 있어 크기를 변경할 수 없습니다. 먼저 닫거나 비활성화하세요."
+
+#: nucleo/src/ops.rs:1174
+msgid "Los volúmenes {fs} no se pueden redimensionar conservando los datos. Copia su contenido a otro sitio, elimina la partición y créala de nuevo con el tamaño que quieras."
+msgstr "{fs} 볼륨은 데이터를 유지한 채 크기를 조정할 수 없습니다. 내용을 다른 곳에 복사하고 파티션을 삭제한 뒤 원하는 크기로 다시 만드세요."
+
+#: nucleo/src/ops.rs:1178
+msgid "No se puede cambiar el tamaño de un volumen de tipo {fs}."
+msgstr "{fs} 종류의 볼륨은 크기를 변경할 수 없습니다."
+
+#: nucleo/src/ops.rs:1181
+msgid "«{name}» está en uso por el sistema, así que solo se puede ampliar, y no hay espacio libre justo a continuación."
+msgstr "‘{name}’은(는) 시스템에서 사용 중이어서 확장만 할 수 있는데 바로 뒤에 여유 공간이 없습니다."
+
+#: nucleo/src/ops.rs:1185
+msgid "No se puede cambiar el tamaño de «{name}» mientras el sistema lo usa."
+msgstr "시스템이 사용하는 동안에는 ‘{name}’의 크기를 변경할 수 없습니다."
+
+#: nucleo/src/ops.rs:1193
+msgid "Los volúmenes {fs} solo se pueden ampliar, y no hay espacio libre justo a continuación de «{name}»."
+msgstr "{fs} 볼륨은 확장만 할 수 있는데 ‘{name}’ 바로 뒤에 여유 공간이 없습니다."
+
+#: nucleo/src/ops.rs:1196
+msgid "Los volúmenes {fs} se amplían mientras están montados. Monta «{name}» y vuelve a intentarlo."
+msgstr "{fs} 볼륨은 마운트된 상태에서 확장합니다. ‘{name}’을(를) 마운트한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:1202
+msgid "«{name}» es memoria de intercambio en uso. Desactívala antes de cambiar su tamaño."
+msgstr "‘{name}’은(는) 사용 중인 스왑 메모리입니다. 크기를 변경하기 전에 비활성화하세요."
+
+#: nucleo/src/ops.rs:1209
+msgid "«{name}» no se puede cambiar de tamaño: no admite reducirse más y no hay espacio libre justo a continuación."
+msgstr "‘{name}’은(는) 크기를 변경할 수 없습니다. 더 축소할 수 없고 바로 뒤에 여유 공간도 없습니다."
+
+#: nucleo/src/ops.rs:1250
+msgid "No se ha podido interpretar la tabla de particiones del disco."
+msgstr "디스크의 파티션 테이블을 해석할 수 없습니다."
+
+#: nucleo/src/ops.rs:1299
+#: nucleo/src/ops.rs:1732
+msgid "No se ha podido abrir {file}: {reason}."
+msgstr "{file}을(를) 열 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:1301
+#: nucleo/src/ops.rs:1304
+msgid "{file} no es una copia de la tabla de particiones."
+msgstr "{file}은(는) 파티션 테이블 백업이 아닙니다."
+
+#: nucleo/src/ops.rs:1303
+msgid "No se ha podido leer {file}: {reason}."
+msgstr "{file}을(를) 읽을 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:1309
+msgid "el archivo o la carpeta no existe"
+msgstr "파일 또는 폴더가 없음"
+
+#: nucleo/src/ops.rs:1312
+msgid "no queda espacio en el destino"
+msgstr "대상에 공간이 없음"
+
+#: nucleo/src/ops.rs:1313
+msgid "el destino es de solo lectura"
+msgstr "대상이 읽기 전용임"
+
+#: nucleo/src/ops.rs:1346
+msgid "El archivo no es una copia de la tabla de particiones hecha con DiskNova o con sfdisk."
+msgstr "이 파일은 DiskNova나 sfdisk로 만든 파티션 테이블 백업이 아닙니다."
+
+#: nucleo/src/ops.rs:1372
+msgid "La copia usa un tipo de tabla ({kind}) que DiskNova no gestiona."
+msgstr "백업이 DiskNova에서 다루지 않는 테이블 종류({kind})를 사용합니다."
+
+#: nucleo/src/ops.rs:1395
+msgid "La copia es de un disco con sectores de {dump_sector} bytes y este los tiene de {sector}: no se puede restaurar aquí."
+msgstr "백업은 섹터가 {dump_sector}바이트인 디스크의 것인데 이 디스크는 {sector}바이트이므로 여기에 복원할 수 없습니다."
+
+#: nucleo/src/ops.rs:1403
+msgid "La copia es de un disco más grande: necesita al menos {needed} y este tiene {size}."
+msgstr "백업은 더 큰 디스크의 것입니다. 최소 {needed}이(가) 필요한데 이 디스크는 {size}입니다."
+
+#: nucleo/src/ops.rs:1568
+msgid "Falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "‘{program}’ 프로그램이 없습니다. ‘{package}’ 패키지를 설치한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:1575
+msgid "El dispositivo está en uso: cierra los programas que lo estén usando, desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "장치가 사용 중입니다. 장치를 사용하는 프로그램을 닫고 볼륨을 마운트 해제한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:1577
+msgid "No hay permiso para modificar este dispositivo."
+msgstr "이 장치를 수정할 권한이 없습니다."
+
+#: nucleo/src/ops.rs:1579
+msgid "El disco ya no está conectado. Actualiza la lista de discos."
+msgstr "디스크가 더 이상 연결되어 있지 않습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/ops.rs:1581
+msgid "El dispositivo está protegido contra escritura."
+msgstr "장치가 쓰기 방지되어 있습니다."
+
+#: nucleo/src/ops.rs:1583
+msgid "Ha habido un error de lectura o escritura: el disco puede estar dañado."
+msgstr "읽기 또는 쓰기 오류가 발생했습니다. 디스크가 손상되었을 수 있습니다."
+
+#: nucleo/src/ops.rs:1612
+msgid "{what} (código de error {code})."
+msgstr "{what} (오류 코드 {code})."
+
+#: nucleo/src/ops.rs:1615
+msgid ""
+"{what}. {hint}\n"
+"{detail}"
+msgstr ""
+"{what}. {hint}\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1616
+msgid ""
+"{what}:\n"
+"{detail}"
+msgstr ""
+"{what}:\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1704
+msgid "Actualizando la lista de particiones…"
+msgstr "파티션 목록을 새로 고치는 중…"
+
+#: nucleo/src/ops.rs:1725
+msgid "No se ha podido leer el tamaño de {device}"
+msgstr "{device}의 크기를 읽을 수 없습니다"
+
+#: nucleo/src/ops.rs:1738
+#: nucleo/src/ops.rs:2643
+msgid "No se ha podido leer la tabla de particiones"
+msgstr "파티션 테이블을 읽을 수 없습니다"
+
+#: nucleo/src/ops.rs:1752
+msgid "Comprobando el estado del disco…"
+msgstr "디스크 상태를 확인하는 중…"
+
+#: nucleo/src/ops.rs:1810
+msgid "«{name}» está en uso por el sistema y no se puede desmontar."
+msgstr "‘{name}’은(는) 시스템에서 사용 중이므로 마운트 해제할 수 없습니다."
+
+#: nucleo/src/ops.rs:1812
+#: nucleo/src/ops.rs:1915
+msgid "Desmontando «{name}»…"
+msgstr "‘{name}’을(를) 마운트 해제하는 중…"
+
+#: nucleo/src/ops.rs:1813
+msgid "No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo"
+msgstr "‘{name}’이(가) 사용 중이어서 마운트 해제할 수 없습니다. 사용 중인 프로그램과 폴더를 닫은 뒤 다시 시도하세요"
+
+#: nucleo/src/ops.rs:1856
+msgid "No se ha podido comprobar qué hay montado en el disco"
+msgstr "디스크에 마운트된 항목을 확인할 수 없습니다"
+
+#: nucleo/src/ops.rs:1919
+msgid "No se ha podido desactivar el intercambio de «{name}»"
+msgstr "‘{name}’의 스왑을 비활성화할 수 없습니다"
+
+#: nucleo/src/ops.rs:1921
+msgid "No se ha podido desmontar «{name}»"
+msgstr "‘{name}’을(를) 마운트 해제할 수 없습니다"
+
+#: nucleo/src/ops.rs:1930
+msgid ""
+"No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo.\n"
+"{detail}"
+msgstr ""
+"‘{name}’이(가) 사용 중이어서 마운트 해제할 수 없습니다. 사용 중인 프로그램과 폴더를 닫은 뒤 다시 시도하세요.\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1944
+msgid "No se ha podido desmontar todo lo que hay montado en «{name}». Desmonta sus volúmenes a mano y vuelve a intentarlo."
+msgstr "‘{name}’에 마운트된 항목을 모두 마운트 해제하지 못했습니다. 볼륨을 직접 마운트 해제한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:1953
+msgid "No se ha podido borrar el contenido anterior"
+msgstr "이전 내용을 지울 수 없습니다"
+
+#: nucleo/src/ops.rs:1964
+msgid "Formateando como {fs}…"
+msgstr "{fs}(으)로 포맷하는 중…"
+
+#: nucleo/src/ops.rs:1982
+msgid "No se ha podido formatear como {fs}"
+msgstr "{fs}(으)로 포맷할 수 없습니다"
+
+#: nucleo/src/ops.rs:1998
+#: nucleo/src/ops.rs:2122
+msgid "Borrando el contenido anterior…"
+msgstr "이전 내용을 지우는 중…"
+
+#: nucleo/src/ops.rs:2014
+msgid "«{name}» se ha borrado por completo y ha quedado vacío."
+msgstr "‘{name}’을(를) 완전히 지워 비웠습니다."
+
+#: nucleo/src/ops.rs:2017
+#: nucleo/src/ops.rs:2039
+msgid "«{name}» se ha borrado y formateado como {fs}."
+msgstr "‘{name}’을(를) 지우고 {fs}(으)로 포맷했습니다."
+
+#: nucleo/src/ops.rs:2020
+msgid "Creando la tabla de particiones {table}…"
+msgstr "{table} 파티션 테이블을 만드는 중…"
+
+#: nucleo/src/ops.rs:2026
+msgid "No se ha podido crear la tabla de particiones"
+msgstr "파티션 테이블을 만들 수 없습니다"
+
+#: nucleo/src/ops.rs:2029
+msgid "«{name}» se ha borrado y tiene una tabla de particiones {table} vacía."
+msgstr "‘{name}’을(를) 지웠으며 빈 {table} 파티션 테이블이 있습니다."
+
+#: nucleo/src/ops.rs:2032
+msgid "No se ha podido poner nombre a la partición"
+msgstr "파티션에 이름을 붙일 수 없습니다"
+
+#: nucleo/src/ops.rs:2038
+msgid "El disco se ha borrado y tiene una partición nueva, pero no se ha podido formatear. {error}"
+msgstr "디스크를 지우고 새 파티션을 만들었지만 포맷하지 못했습니다. {error}"
+
+#: nucleo/src/ops.rs:2071
+msgid "Creando la partición…"
+msgstr "파티션을 만드는 중…"
+
+#: nucleo/src/ops.rs:2074
+msgid "No se ha podido crear la partición"
+msgstr "파티션을 만들 수 없습니다"
+
+#: nucleo/src/ops.rs:2078
+msgid "La partición se ha creado, pero no se ha podido localizar. Actualiza la lista de discos antes de seguir."
+msgstr "파티션을 만들었지만 찾을 수 없습니다. 계속하기 전에 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/ops.rs:2082
+msgid "La partición se ha creado, pero no se le ha podido poner nombre"
+msgstr "파티션을 만들었지만 이름을 붙일 수 없습니다"
+
+#: nucleo/src/ops.rs:2086
+msgid "Se ha creado una partición sin formato de {size}."
+msgstr "포맷하지 않은 {size} 파티션을 만들었습니다."
+
+#: nucleo/src/ops.rs:2089
+msgid "La partición se ha creado, pero no se ha podido formatear. {error}"
+msgstr "파티션을 만들었지만 포맷하지 못했습니다. {error}"
+
+#: nucleo/src/ops.rs:2090
+msgid "Se ha creado una partición {fs} de {size}."
+msgstr "{size} {fs} 파티션을 만들었습니다."
+
+#: nucleo/src/ops.rs:2103
+msgid "Borrando el contenido…"
+msgstr "내용을 지우는 중…"
+
+#: nucleo/src/ops.rs:2106
+msgid "Eliminando «{name}»…"
+msgstr "‘{name}’을(를) 삭제하는 중…"
+
+#: nucleo/src/ops.rs:2107
+msgid "No se ha podido eliminar la partición"
+msgstr "파티션을 삭제할 수 없습니다"
+
+#: nucleo/src/ops.rs:2109
+msgid "Se ha eliminado «{name}»; su espacio ha quedado libre."
+msgstr "‘{name}’을(를) 삭제했습니다. 그 공간은 여유 공간이 되었습니다."
+
+#: nucleo/src/ops.rs:2126
+msgid "«{name}» se ha vaciado y ha quedado sin formato."
+msgstr "‘{name}’을(를) 비웠으며 포맷 없는 상태가 되었습니다."
+
+#: nucleo/src/ops.rs:2136
+msgid "Ajustando el tipo de partición…"
+msgstr "파티션 종류를 조정하는 중…"
+
+#: nucleo/src/ops.rs:2137
+msgid "No se ha podido ajustar el tipo de la partición"
+msgstr "파티션 종류를 조정할 수 없습니다"
+
+#: nucleo/src/ops.rs:2142
+#: nucleo/src/ops.rs:2414
+msgid "No se ha podido cambiar el nombre de la partición"
+msgstr "파티션 이름을 변경할 수 없습니다"
+
+#: nucleo/src/ops.rs:2149
+msgid "«{name}» ha quedado vacío. {error}"
+msgstr "‘{name}’이(가) 비워졌습니다. {error}"
+
+#: nucleo/src/ops.rs:2151
+msgid "«{name}» se ha formateado como {fs}."
+msgstr "‘{name}’을(를) {fs}(으)로 포맷했습니다."
+
+#: nucleo/src/ops.rs:2158
+msgid "Cambiando el tamaño de la partición…"
+msgstr "파티션 크기를 변경하는 중…"
+
+#: nucleo/src/ops.rs:2161
+msgid "No se ha podido cambiar el tamaño de la partición"
+msgstr "파티션 크기를 변경할 수 없습니다"
+
+#: nucleo/src/ops.rs:2168
+#: nucleo/src/ops.rs:2224
+#: nucleo/src/ops.rs:2521
+msgid "Comprobando el sistema de archivos…"
+msgstr "파일 시스템을 검사하는 중…"
+
+#: nucleo/src/ops.rs:2169
+#: nucleo/src/ops.rs:2522
+msgid "No se ha podido comprobar el sistema de archivos"
+msgstr "파일 시스템을 검사할 수 없습니다"
+
+#: nucleo/src/ops.rs:2173
+msgid "El sistema de archivos tiene errores. Repáralo con «Reparar» y vuelve a intentarlo; no se ha cambiado nada."
+msgstr "파일 시스템에 오류가 있습니다. ‘복구’로 고친 뒤 다시 시도하세요. 아무것도 변경하지 않았습니다."
+
+#: nucleo/src/ops.rs:2180
+#: nucleo/src/ops.rs:2243
+#: nucleo/src/ops.rs:2247
+#: nucleo/src/ops.rs:2314
+msgid "Ajustando el sistema de archivos…"
+msgstr "파일 시스템을 조정하는 중…"
+
+#: nucleo/src/ops.rs:2182
+msgid "No se ha podido ajustar el tamaño del sistema de archivos"
+msgstr "파일 시스템 크기를 조정할 수 없습니다"
+
+#: nucleo/src/ops.rs:2187
+msgid "No se ha podido calcular el tamaño mínimo del volumen"
+msgstr "볼륨의 최소 크기를 계산할 수 없습니다"
+
+#: nucleo/src/ops.rs:2225
+msgid "No se ha podido comprobar el volumen NTFS. Si se usa también con Windows, apágalo del todo (sin inicio rápido ni hibernación) y pasa «chkdsk /f» desde Windows"
+msgstr "NTFS 볼륨을 검사할 수 없습니다. Windows에서도 사용하는 볼륨이라면 Windows를 완전히 종료하고(빠른 시작이나 최대 절전 모드 없이) Windows에서 ‘chkdsk /f’를 실행하세요"
+
+#: nucleo/src/ops.rs:2232
+msgid "No se ha podido calcular el tamaño mínimo del volumen NTFS."
+msgstr "NTFS 볼륨의 최소 크기를 계산할 수 없습니다."
+
+#: nucleo/src/ops.rs:2237
+msgid "No se ha podido ajustar el tamaño del volumen NTFS"
+msgstr "NTFS 볼륨의 크기를 조정할 수 없습니다"
+
+#: nucleo/src/ops.rs:2241
+msgid "Simulando el cambio de tamaño…"
+msgstr "크기 변경을 시뮬레이션하는 중…"
+
+#: nucleo/src/ops.rs:2264
+msgid "Preparando de nuevo el intercambio…"
+msgstr "스왑을 다시 준비하는 중…"
+
+#: nucleo/src/ops.rs:2273
+msgid "No se ha podido preparar el espacio de intercambio"
+msgstr "스왑 공간을 준비할 수 없습니다"
+
+#: nucleo/src/ops.rs:2303
+msgid "Monta «{name}» y vuelve a intentarlo."
+msgstr "‘{name}’을(를) 마운트한 뒤 다시 시도하세요."
+
+#: nucleo/src/ops.rs:2315
+msgid "No se ha podido ampliar el sistema de archivos"
+msgstr "파일 시스템을 확장할 수 없습니다"
+
+#: nucleo/src/ops.rs:2328
+msgid "«{name}» no se puede redimensionar."
+msgstr "‘{name}’은(는) 크기를 조정할 수 없습니다."
+
+#: nucleo/src/ops.rs:2333
+msgid "«{name}» se ha ampliado a {size}."
+msgstr "‘{name}’을(를) {size}(으)로 확장했습니다."
+
+#: nucleo/src/ops.rs:2363
+msgid "«{name}» no se puede reducir."
+msgstr "‘{name}’은(는) 축소할 수 없습니다."
+
+#: nucleo/src/ops.rs:2369
+msgid "«{name}» se ha reducido a {size}."
+msgstr "‘{name}’을(를) {size}(으)로 축소했습니다."
+
+#: nucleo/src/ops.rs:2389
+msgid "Cambiando el nombre…"
+msgstr "이름을 변경하는 중…"
+
+#: nucleo/src/ops.rs:2390
+msgid "No se ha podido cambiar el nombre del volumen"
+msgstr "볼륨 이름을 변경할 수 없습니다"
+
+#: nucleo/src/ops.rs:2406
+msgid "«{name}» no puede llevar nombre."
+msgstr "‘{name}’에는 이름을 붙일 수 없습니다."
+
+#: nucleo/src/ops.rs:2413
+msgid "Cambiando el nombre de la partición…"
+msgstr "파티션 이름을 변경하는 중…"
+
+#: nucleo/src/ops.rs:2420
+msgid "Se ha quitado el nombre de «{name}»."
+msgstr "‘{name}’의 이름을 제거했습니다."
+
+#: nucleo/src/ops.rs:2422
+msgid "«{name}» ahora se llama «{label}»."
+msgstr "‘{name}’의 이름이 이제 ‘{label}’입니다."
+
+#: nucleo/src/ops.rs:2452
+msgid "Cambiando la marca de arranque…"
+msgstr "부팅 플래그를 변경하는 중…"
+
+#: nucleo/src/ops.rs:2453
+msgid "No se ha podido cambiar la marca de arranque"
+msgstr "부팅 플래그를 변경할 수 없습니다"
+
+#: nucleo/src/ops.rs:2475
+msgid "«{name}» es ahora la partición de arranque."
+msgstr "‘{name}’이(가) 이제 부팅 파티션입니다."
+
+#: nucleo/src/ops.rs:2477
+msgid "«{name}» ya no está marcada como partición de arranque."
+msgstr "‘{name}’은(는) 이제 부팅 파티션으로 지정되어 있지 않습니다."
+
+#: nucleo/src/ops.rs:2502
+msgid "No se han podido corregir todos los errores. Copia los datos importantes a otro disco cuanto antes y formatea el volumen."
+msgstr "모든 오류를 고치지는 못했습니다. 가능한 한 빨리 중요한 데이터를 다른 디스크로 복사하고 볼륨을 포맷하세요."
+
+#: nucleo/src/ops.rs:2504
+msgid "No se ha podido completar la comprobación."
+msgstr "검사를 완료할 수 없습니다."
+
+#: nucleo/src/ops.rs:2508
+msgid "Se ha revisado el volumen y ha quedado listo para usarse."
+msgstr "볼륨을 검사했으며 사용할 준비가 되었습니다."
+
+#: nucleo/src/ops.rs:2521
+msgid "Reparando el sistema de archivos…"
+msgstr "파일 시스템을 복구하는 중…"
+
+#: nucleo/src/ops.rs:2553
+msgid "Comprobando el resultado…"
+msgstr "결과를 확인하는 중…"
+
+#: nucleo/src/ops.rs:2600
+#: nucleo/src/ops.rs:2627
+msgid "Reparando a fondo…"
+msgstr "정밀 복구하는 중…"
+
+#: nucleo/src/ops.rs:2608
+#: nucleo/src/ops.rs:2633
+msgid "No se ha podido reparar el sistema de archivos"
+msgstr "파일 시스템을 복구할 수 없습니다"
+
+#: nucleo/src/ops.rs:2619
+msgid "Este volumen no se puede comprobar."
+msgstr "이 볼륨은 검사할 수 없습니다."
+
+#: nucleo/src/ops.rs:2627
+msgid "Repasando la reparación…"
+msgstr "복구 결과를 다시 확인하는 중…"
+
+#: nucleo/src/ops.rs:2642
+msgid "Leyendo la tabla de particiones…"
+msgstr "파티션 테이블을 읽는 중…"
+
+#: nucleo/src/ops.rs:2649
+msgid "La tabla de particiones de este disco no se puede copiar."
+msgstr "이 디스크의 파티션 테이블은 백업할 수 없습니다."
+
+#: nucleo/src/ops.rs:2650
+msgid "Guardando la copia…"
+msgstr "백업을 저장하는 중…"
+
+#: nucleo/src/ops.rs:2651
+msgid "No se ha podido guardar la copia en {file}: {reason}."
+msgstr "{file}에 백업을 저장할 수 없습니다: {reason}."
+
+#: nucleo/src/ops.rs:2661
+msgid "Restaurando la tabla de particiones…"
+msgstr "파티션 테이블을 복원하는 중…"
+
+#: nucleo/src/ops.rs:2663
+msgid "No se ha podido restaurar la tabla de particiones"
+msgstr "파티션 테이블을 복원할 수 없습니다"
+
+#: nucleo/src/ops.rs:2666
+msgid "Se ha restaurado una tabla {table} vacía."
+msgstr "빈 {table} 테이블을 복원했습니다."
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} partición."
+msgstr "파티션 {n}개가 있는 {table} 테이블을 복원했습니다."
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} particiones."
+msgstr "파티션 {n}개가 있는 {table} 테이블을 복원했습니다."
+
+#: nucleo/src/ops.rs:2713
+msgid ""
+"{error}\n"
+"Si el problema es el nombre, prueba con uno sin tildes, eñes ni otros caracteres especiales."
+msgstr ""
+"{error}\n"
+"이름 때문이라면 한글이나 악센트 문자 같은 특수 문자가 없는 이름으로 시도해 보세요."
+
+#: nucleo/src/ops.rs:2719
+msgid "«{name}» no se puede reducir tanto: con los datos que contiene necesita al menos {min}. No se ha cambiado nada."
+msgstr "‘{name}’은(는) 그만큼 축소할 수 없습니다. 들어 있는 데이터 때문에 최소 {min}이(가) 필요합니다. 아무것도 변경하지 않았습니다."
+
+#: nucleo/src/ops.rs:2727
+msgid "La partición se ha ampliado, pero su sistema de archivos sigue con el tamaño anterior; los datos están intactos. {error}"
+msgstr "파티션은 확장했지만 파일 시스템은 이전 크기 그대로입니다. 데이터는 그대로 있습니다. {error}"
+
+#: nucleo/src/ops.rs:2732
+msgid "El sistema de archivos se ha reducido, pero la partición conserva su tamaño; los datos están intactos. Puedes volver a ampliarla para recuperar el espacio. {error}"
+msgstr "파일 시스템은 축소했지만 파티션은 크기가 그대로입니다. 데이터는 그대로 있습니다. 파티션을 다시 확장하면 공간을 되찾을 수 있습니다. {error}"
+
+#: nucleo/src/runner.rs:81
+msgid "No se pudo ejecutar {path}: {error}"
+msgstr "{path}을(를) 실행할 수 없습니다: {error}"
+
+#: nucleo/src/runner.rs:115
+msgid "No se pudo esperar a {path}: {error}"
+msgstr "{path}이(가) 끝나기를 기다릴 수 없습니다: {error}"
+
+#: nucleo/src/runner.rs:169
+msgid "No hay permiso para abrir {path}."
+msgstr "{path}을(를) 열 권한이 없습니다."
+
+#: nucleo/src/runner.rs:170
+msgid "{path} está en uso. Desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "{path}이(가) 사용 중입니다. 볼륨을 마운트 해제한 뒤 다시 시도하세요."
+
+#: nucleo/src/runner.rs:171
+msgid "{path} ya no está conectado."
+msgstr "{path}이(가) 더 이상 연결되어 있지 않습니다."
+
+#: nucleo/src/runner.rs:172
+msgid "{path} es de solo lectura."
+msgstr "{path}은(는) 읽기 전용입니다."
+
+#: nucleo/src/runner.rs:173
+msgid "No hay ningún medio en {path}."
+msgstr "{path}에 미디어가 없습니다."
+
+#: nucleo/src/runner.rs:174
+msgid "No se pudo abrir {path}: {error}"
+msgstr "{path}을(를) 열 수 없습니다: {error}"
+
+#: nucleo/src/runner.rs:184
+msgid "El programa «{program}» no está instalado."
+msgstr "‘{program}’ 프로그램이 설치되어 있지 않습니다."
+
+#: nucleo/src/sys.rs:75
+msgid "No se encuentra el programa «lsblk», necesario para leer los discos. Instala el paquete util-linux."
+msgstr "디스크를 읽는 데 필요한 ‘lsblk’ 프로그램을 찾을 수 없습니다. util-linux 패키지를 설치하세요."
+
+#: nucleo/src/sys.rs:99
+msgid "No se ha podido leer la lista de discos: lsblk ha terminado con el código {code}."
+msgstr "디스크 목록을 읽을 수 없습니다. lsblk가 코드 {code}(으)로 종료되었습니다."
+
+#: nucleo/src/sys.rs:101
+msgid "No se ha podido leer la lista de discos: {detail}"
+msgstr "디스크 목록을 읽을 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:250
+msgid "No se ha podido interpretar la lista de discos que da lsblk: {error}"
+msgstr "lsblk가 반환한 디스크 목록을 해석할 수 없습니다: {error}"
+
+#: nucleo/src/sys.rs:254
+msgid "No se ha podido interpretar la lista de discos: la respuesta de lsblk no tiene el formato esperado."
+msgstr "디스크 목록을 해석할 수 없습니다. lsblk의 응답이 예상한 형식이 아닙니다."
+
+#: nucleo/src/sys.rs:691
+msgid "Personal"
+msgstr "개인"
+
+#: nucleo/src/sys.rs:697
+msgid "Nova NV512 de demostración"
+msgstr "데모용 Nova NV512"
+
+#: nucleo/src/sys.rs:714
+msgid "Multimedia"
+msgstr "멀티미디어"
+
+#: nucleo/src/sys.rs:715
+msgid "Copias"
+msgstr "백업"
+
+#: nucleo/src/sys.rs:719
+msgid "Nova HD2000 de demostración"
+msgstr "데모용 Nova HD2000"
+
+#: nucleo/src/sys.rs:733
+msgid "FOTOS"
+msgstr "사진"
+
+#: nucleo/src/sys.rs:738
+msgid "Memoria USB de demostración"
+msgstr "데모용 USB 메모리"
+
+#: nucleo/src/sys.rs:836
+msgid "Falta el programa «{program}». Instala el paquete {package}."
+msgstr "‘{program}’ 프로그램이 없습니다. {package} 패키지를 설치하세요."
+
+#: nucleo/src/sys.rs:837
+msgid "Falta el programa «{program}»."
+msgstr "‘{program}’ 프로그램이 없습니다."
+
+#: nucleo/src/sys.rs:962
+msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
+msgstr "시스템의 디스크 서비스(‘udisksctl’ 프로그램)가 없습니다. udisks2 패키지를 설치하세요."
+
+#: nucleo/src/sys.rs:970
+msgid "«{device}» no es un dispositivo válido."
+msgstr "‘{device}’은(는) 유효한 장치가 아닙니다."
+
+#: nucleo/src/sys.rs:973
+msgid "{device} ya no está conectado."
+msgstr "{device}이(가) 더 이상 연결되어 있지 않습니다."
+
+#: nucleo/src/sys.rs:1197
+msgid "No se ha podido montar {device}: se ha cancelado la autorización."
+msgstr "{device}을(를) 마운트할 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1198
+msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1199
+msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1200
+msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
+msgstr "{device}을(를) 꺼낼 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1201
+msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
+msgstr "{device} 이미지를 연결할 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1202
+msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 인증이 취소되었습니다."
+
+#: nucleo/src/sys.rs:1205
+msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device}을(를) 마운트할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1206
+msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device}을(를) 마운트 해제할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1207
+msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device}의 암호화된 볼륨을 닫을 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1208
+msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device}을(를) 꺼낼 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1209
+msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} 이미지를 연결할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1210
+msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} 이미지의 연결을 해제할 권한이 없습니다. 요청이 나타나면 관리자 암호를 입력하거나 컴퓨터 관리자에게 문의하세요."
+
+#: nucleo/src/sys.rs:1213
+msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device}을(를) 마운트할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1214
+msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1215
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1216
+msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device}을(를) 꺼낼 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1217
+msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} 이미지를 연결할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1218
+msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 시스템에서 허용하지 않습니다(권한 거부됨)."
+
+#: nucleo/src/sys.rs:1220
+msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
+msgstr "{device}이(가) 사용 중입니다. 이 장치의 파일을 열어 둔 프로그램과 창을 닫은 뒤 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1221
+msgid "{device} ya está montado."
+msgstr "{device}은(는) 이미 마운트되어 있습니다."
+
+#: nucleo/src/sys.rs:1222
+msgid "{device} no está montado."
+msgstr "{device}은(는) 마운트되어 있지 않습니다."
+
+#: nucleo/src/sys.rs:1223
+msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
+msgstr "{device}이(가) 더 이상 연결되어 있지 않거나 미디어가 없습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/sys.rs:1224
+msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
+msgstr "{device}에 마운트할 수 있는 파일 시스템이 없습니다. 암호화되어 있다면 먼저 잠금을 해제하고, 비어 있다면 포맷하세요."
+
+#: nucleo/src/sys.rs:1226
+msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
+msgstr "시스템이 {device}의 포맷을 읽을 수 없습니다. 해당 포맷의 지원 패키지(예: ntfs-3g 또는 exfatprogs)를 설치해야 할 수 있습니다."
+
+#: nucleo/src/sys.rs:1229
+msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device}을(를) 마운트할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1230
+msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1231
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1232
+msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device}을(를) 꺼낼 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1233
+msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} 이미지를 연결할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1234
+msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 파일 시스템이 손상된 것 같습니다. 검사하고 복구해 보세요."
+
+#: nucleo/src/sys.rs:1236
+msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
+msgstr "시스템의 디스크 서비스(udisks2)가 응답하지 않습니다. 설치되어 실행 중인지 확인하세요."
+
+#: nucleo/src/sys.rs:1238
+msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device}을(를) 마운트할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1239
+msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1240
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1241
+msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device}을(를) 꺼낼 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1242
+msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} 이미지를 연결할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1243
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 장치가 응답하는 데 너무 오래 걸렸습니다. 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1246
+msgid "No se ha podido montar {device}: el dispositivo no lo admite."
+msgstr "{device}을(를) 마운트할 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1247
+msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1248
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1249
+msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
+msgstr "{device}을(를) 꺼낼 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1250
+msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
+msgstr "{device} 이미지를 연결할 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1251
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다. 장치가 지원하지 않습니다."
+
+#: nucleo/src/sys.rs:1257
+msgid "No se ha podido montar {device}."
+msgstr "{device}을(를) 마운트할 수 없습니다."
+
+#: nucleo/src/sys.rs:1258
+msgid "No se ha podido desmontar {device}."
+msgstr "{device}을(를) 마운트 해제할 수 없습니다."
+
+#: nucleo/src/sys.rs:1259
+msgid "No se ha podido cerrar el volumen cifrado de {device}."
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다."
+
+#: nucleo/src/sys.rs:1260
+msgid "No se ha podido expulsar {device}."
+msgstr "{device}을(를) 꺼낼 수 없습니다."
+
+#: nucleo/src/sys.rs:1261
+msgid "No se ha podido conectar la imagen {device}."
+msgstr "{device} 이미지를 연결할 수 없습니다."
+
+#: nucleo/src/sys.rs:1262
+msgid "No se ha podido desconectar la imagen {device}."
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다."
+
+#: nucleo/src/sys.rs:1266
+msgid "No se ha podido montar {device}: {detail}"
+msgstr "{device}을(를) 마운트할 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1267
+msgid "No se ha podido desmontar {device}: {detail}"
+msgstr "{device}을(를) 마운트 해제할 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1268
+msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
+msgstr "{device}의 암호화된 볼륨을 닫을 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1269
+msgid "No se ha podido expulsar {device}: {detail}"
+msgstr "{device}을(를) 꺼낼 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1270
+msgid "No se ha podido conectar la imagen {device}: {detail}"
+msgstr "{device} 이미지를 연결할 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1271
+msgid "No se ha podido desconectar la imagen {device}: {detail}"
+msgstr "{device} 이미지의 연결을 해제할 수 없습니다: {detail}"
+
+#: nucleo/src/sys.rs:1319
+msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
+msgstr "{device}은(는) 스왑 메모리입니다. 파일이 들어 있지 않으며 마운트할 수 없습니다."
+
+#: nucleo/src/sys.rs:1326
+msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
+msgstr "{device}을(를) 마운트했지만 어느 폴더에 마운트되었는지 알 수 없습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/sys.rs:1355
+msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
+msgstr "읽기 전용으로 마운트했습니다. 지금은 볼륨에 쓸 수 없습니다(지난번에 제대로 닫히지 않았거나 어댑터가 쓰기를 거부함). 내용을 보고 복사할 수는 있습니다."
+
+#: nucleo/src/sys.rs:1367
+msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
+msgstr "{device}은(는) 스왑 메모리로 사용 중이므로 여기서는 마운트 해제할 수 없습니다."
+
+#: nucleo/src/sys.rs:1369
+msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
+msgstr "{device}은(는) ‘{mountpoint}’에 마운트되어 있고 시스템 동작에 필요하므로 마운트 해제할 수 없습니다."
+
+#: nucleo/src/sys.rs:1385
+msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
+msgstr "{device} 자체는 마운트되어 있지 않지만 마운트된 볼륨이 있습니다({list}). 하나씩 마운트 해제하세요."
+
+#: nucleo/src/sys.rs:1419
+msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
+msgstr "{device}이(가) 아직 여러 폴더에 마운트되어 있습니다. 폴더를 닫은 뒤 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1452
+msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
+msgstr "{disk}을(를) 꺼낼 수 없습니다. 사용 중인 스왑 메모리가 들어 있습니다."
+
+#: nucleo/src/sys.rs:1453
+msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
+msgstr "{disk}의 연결을 해제할 수 없습니다. 사용 중인 스왑 메모리가 들어 있습니다."
+
+#: nucleo/src/sys.rs:1455
+msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "{disk}을(를) 꺼낼 수 없습니다. 시스템 동작에 필요한 ‘{mountpoint}’이(가) 들어 있습니다."
+
+#: nucleo/src/sys.rs:1458
+msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "{disk}의 연결을 해제할 수 없습니다. 시스템 동작에 필요한 ‘{mountpoint}’이(가) 들어 있습니다."
+
+#: nucleo/src/sys.rs:1506
+msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
+msgstr "{disk}은(는) 디스크 이미지입니다. 꺼내지 말고 연결을 해제하세요."
+
+#: nucleo/src/sys.rs:1510
+msgid "{disk} es una partición. Para expulsar, indica el disco entero."
+msgstr "{disk}은(는) 파티션입니다. 꺼내려면 디스크 전체를 지정하세요."
+
+#: nucleo/src/sys.rs:1517
+msgid "{disk} es un disco interno y no se puede expulsar."
+msgstr "{disk}은(는) 내장 디스크이므로 꺼낼 수 없습니다."
+
+#: nucleo/src/sys.rs:1560
+msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "이미지가 이미 읽기 전용 모드로 {device}(으)로 연결되어 있습니다. 연결을 해제한 뒤 다시 연결하세요."
+
+#: nucleo/src/sys.rs:1562
+msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "이미지가 이미 읽기/쓰기 모드로 {device}(으)로 연결되어 있습니다. 연결을 해제한 뒤 다시 연결하세요."
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1590
+msgid "No tienes permiso para leer «{file}»."
+msgstr "‘{file}’을(를) 읽을 권한이 없습니다."
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1591
+#: nucleo/src/sys.rs:1593
+msgid "No se puede abrir «{file}»: {error}"
+msgstr "‘{file}’을(를) 열 수 없습니다: {error}"
+
+#: nucleo/src/sys.rs:1575
+msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
+msgstr "‘{file}’에 쓸 권한이 없습니다. 읽기 전용 모드로 연결하세요."
+
+#: nucleo/src/sys.rs:1577
+msgid "No se puede abrir «{file}» para escribir en él: {error}"
+msgstr "‘{file}’을(를) 쓰기용으로 열 수 없습니다: {error}"
+
+#: nucleo/src/sys.rs:1589
+msgid "No existe el archivo «{file}»."
+msgstr "‘{file}’ 파일이 없습니다."
+
+#: nucleo/src/sys.rs:1595
+msgid "«{file}» es una carpeta, no una imagen de disco."
+msgstr "‘{file}’은(는) 디스크 이미지가 아니라 폴더입니다."
+
+#: nucleo/src/sys.rs:1598
+msgid "«{file}» no es un archivo de imagen de disco."
+msgstr "‘{file}’은(는) 디스크 이미지 파일이 아닙니다."
+
+#: nucleo/src/sys.rs:1601
+msgid "El archivo «{file}» está vacío: no es una imagen de disco."
+msgstr "‘{file}’ 파일이 비어 있습니다. 디스크 이미지가 아닙니다."
+
+#: nucleo/src/sys.rs:1613
+msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
+msgstr "‘{file}’의 이름에 사용할 수 없는 문자가 있습니다. 이름을 변경한 뒤 다시 시도하세요."
+
+#: nucleo/src/sys.rs:1623
+msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
+msgstr "이미지를 연결했지만 어느 장치로 연결되었는지 알 수 없습니다. 디스크 목록을 새로 고치세요."
+
+#: nucleo/src/sys.rs:1635
+msgid "{device} no es una imagen de disco conectada."
+msgstr "{device}은(는) 연결된 디스크 이미지가 아닙니다."
+
+#: nucleo/src/sys.rs:1653
+msgid "La carpeta «{path}» no existe o ya no está montada."
+msgstr "‘{path}’ 폴더가 없거나 더 이상 마운트되어 있지 않습니다."
+
+#: nucleo/src/sys.rs:1655
+msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
+msgstr "폴더를 열 수 없습니다. ‘xdg-open’ 프로그램이 없습니다. xdg-utils 패키지를 설치하세요."
+
+#: nucleo/src/sys.rs:1663
+msgid "No se ha podido abrir la carpeta «{path}»: {error}"
+msgstr "‘{path}’ 폴더를 열 수 없습니다: {error}"
+
+#: nucleo/src/sys.rs:1672
+msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
+msgstr "‘{path}’을(를) 열 파일 관리자가 설치되어 있지 않습니다."
+
+#: nucleo/src/sys.rs:1673
+msgid "La carpeta «{path}» ya no existe."
+msgstr "‘{path}’ 폴더가 더 이상 존재하지 않습니다."
+
+#: nucleo/src/sys.rs:1674
+msgid "No se ha podido abrir la carpeta «{path}»."
+msgstr "‘{path}’ 폴더를 열 수 없습니다."
+
+#: nucleo/src/tools.rs:186
+msgid "Error de lectura: el dispositivo no responde o tiene sectores dañados."
+msgstr "읽기 오류: 장치가 응답하지 않거나 손상된 섹터가 있습니다."
+
+#: nucleo/src/tools.rs:187
+msgid "El dispositivo se ha desconectado."
+msgstr "장치의 연결이 끊겼습니다."
+
+#: nucleo/src/tools.rs:188
+msgid "No hay ningún medio en la unidad."
+msgstr "드라이브에 미디어가 없습니다."
+
+#: nucleo/src/tools.rs:189
+msgid "No hay permiso para leer el dispositivo."
+msgstr "장치를 읽을 권한이 없습니다."
+
+#: nucleo/src/tools.rs:190
+msgid "El dispositivo ha tardado demasiado en responder."
+msgstr "장치가 응답하는 데 너무 오래 걸렸습니다."
+
+#: nucleo/src/tools.rs:191
+msgid "No hay memoria suficiente para leer el dispositivo."
+msgstr "장치를 읽기에 메모리가 부족합니다."
+
+#: nucleo/src/tools.rs:192
+msgid "No se pudo leer el dispositivo: {error}"
+msgstr "장치를 읽을 수 없습니다: {error}"
+
+#: nucleo/src/tools.rs:198
+msgid "El dispositivo ha dejado de responder (puede haberse desconectado). Se conserva lo analizado hasta ese punto."
+msgstr "장치가 응답을 멈췄습니다(연결이 끊겼을 수 있음). 그 시점까지 분석한 내용은 유지됩니다."
+
+#: nucleo/src/tools.rs:431
+msgid "Lectura secuencial (bloques de 1 MB)"
+msgstr "순차 읽기(1 MB 블록)"
+
+#: nucleo/src/tools.rs:433
+msgid "El dispositivo es demasiado pequeño para medir su velocidad."
+msgstr "장치가 너무 작아 속도를 측정할 수 없습니다."
+
+#: nucleo/src/tools.rs:439
+msgid "Prueba detenida"
+msgstr "테스트 중지됨"
+
+#: nucleo/src/tools.rs:458
+msgid "No se ha podido leer nada del dispositivo."
+msgstr "장치에서 아무것도 읽을 수 없습니다."
+
+#: nucleo/src/tools.rs:484
+msgid "Lectura aleatoria (bloques de 4 KB)"
+msgstr "랜덤 읽기(4 KB 블록)"
+
+#: nucleo/src/tools.rs:503
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la prueba."
+msgstr "장치가 예상보다 작습니다. 디스크 목록을 새로 고친 뒤 테스트를 다시 수행하세요."
+
+#: nucleo/src/tools.rs:520
+msgid "Prueba completada"
+msgstr "테스트 완료"
+
+#: nucleo/src/tools.rs:529
+msgid "Excelente"
+msgstr "매우 좋음"
+
+#: nucleo/src/tools.rs:529
+msgid "Bueno"
+msgstr "좋음"
+
+#: nucleo/src/tools.rs:529
+msgid "Normal"
+msgstr "보통"
+
+#: nucleo/src/tools.rs:529
+msgid "Lento"
+msgstr "느림"
+
+#: nucleo/src/tools.rs:529
+msgid "Muy lento"
+msgstr "매우 느림"
+
+#: nucleo/src/tools.rs:529
+msgid "Ilegible"
+msgstr "읽을 수 없음"
+
+#: nucleo/src/tools.rs:612
+msgid "El dispositivo está vacío: no hay nada que explorar."
+msgstr "장치가 비어 있어 검사할 내용이 없습니다."
+
+#: nucleo/src/tools.rs:650
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la exploración."
+msgstr "장치가 예상보다 작습니다. 디스크 목록을 새로 고친 뒤 검사를 다시 수행하세요."
+
+#: nucleo/src/tools.rs:886
+msgid "Fotos JPEG"
+msgstr "JPEG 사진"
+
+#: nucleo/src/tools.rs:887
+msgid "Imágenes PNG"
+msgstr "PNG 이미지"
+
+#: nucleo/src/tools.rs:888
+msgid "Imágenes GIF"
+msgstr "GIF 이미지"
+
+#: nucleo/src/tools.rs:889
+msgid "Imágenes BMP"
+msgstr "BMP 이미지"
+
+#: nucleo/src/tools.rs:890
+msgid "Imágenes WebP"
+msgstr "WebP 이미지"
+
+#: nucleo/src/tools.rs:891
+msgid "Documentos PDF"
+msgstr "PDF 문서"
+
+#: nucleo/src/tools.rs:892
+msgid "Archivos ZIP y documentos de ofimática (DOCX, XLSX, PPTX, ODT…)"
+msgstr "ZIP 압축 파일 및 오피스 문서(DOCX, XLSX, PPTX, ODT…)"
+
+#: nucleo/src/tools.rs:893
+msgid "Archivos 7z"
+msgstr "7z 압축 파일"
+
+#: nucleo/src/tools.rs:894
+msgid "Archivos RAR"
+msgstr "RAR 압축 파일"
+
+#: nucleo/src/tools.rs:895
+msgid "Vídeos y audio MP4/MOV, fotos HEIC"
+msgstr "MP4/MOV 비디오 및 오디오, HEIC 사진"
+
+#: nucleo/src/tools.rs:896
+#: nucleo/src/tools.rs:931
+msgid "Música MP3"
+msgstr "MP3 음악"
+
+#: nucleo/src/tools.rs:897
+#: nucleo/src/tools.rs:932
+msgid "Audio WAV"
+msgstr "WAV 오디오"
+
+#: nucleo/src/tools.rs:898
+msgid "Vídeos AVI"
+msgstr "AVI 비디오"
+
+#: nucleo/src/tools.rs:899
+msgid "Bases de datos SQLite"
+msgstr "SQLite 데이터베이스"
+
+#: nucleo/src/tools.rs:905
+msgid "Foto JPEG"
+msgstr "JPEG 사진"
+
+#: nucleo/src/tools.rs:906
+msgid "Imagen PNG"
+msgstr "PNG 이미지"
+
+#: nucleo/src/tools.rs:907
+msgid "Imagen GIF"
+msgstr "GIF 이미지"
+
+#: nucleo/src/tools.rs:908
+msgid "Imagen BMP"
+msgstr "BMP 이미지"
+
+#: nucleo/src/tools.rs:909
+msgid "Imagen WebP"
+msgstr "WebP 이미지"
+
+#: nucleo/src/tools.rs:910
+msgid "Documento PDF"
+msgstr "PDF 문서"
+
+#: nucleo/src/tools.rs:911
+msgid "Archivo ZIP"
+msgstr "ZIP 압축 파일"
+
+#: nucleo/src/tools.rs:912
+msgid "Documento de texto (DOCX)"
+msgstr "텍스트 문서(DOCX)"
+
+#: nucleo/src/tools.rs:913
+msgid "Hoja de cálculo (XLSX)"
+msgstr "스프레드시트(XLSX)"
+
+#: nucleo/src/tools.rs:914
+msgid "Presentación (PPTX)"
+msgstr "프레젠테이션(PPTX)"
+
+#: nucleo/src/tools.rs:915
+msgid "Documento de texto (ODT)"
+msgstr "텍스트 문서(ODT)"
+
+#: nucleo/src/tools.rs:916
+msgid "Hoja de cálculo (ODS)"
+msgstr "스프레드시트(ODS)"
+
+#: nucleo/src/tools.rs:917
+msgid "Presentación (ODP)"
+msgstr "프레젠테이션(ODP)"
+
+#: nucleo/src/tools.rs:918
+msgid "Dibujo (ODG)"
+msgstr "그림(ODG)"
+
+#: nucleo/src/tools.rs:919
+msgid "Libro electrónico (EPUB)"
+msgstr "전자책(EPUB)"
+
+#: nucleo/src/tools.rs:920
+msgid "Archivo Java (JAR)"
+msgstr "Java 아카이브(JAR)"
+
+#: nucleo/src/tools.rs:921
+msgid "Aplicación de Android (APK)"
+msgstr "Android 앱(APK)"
+
+#: nucleo/src/tools.rs:922
+msgid "Archivo 7z"
+msgstr "7z 압축 파일"
+
+#: nucleo/src/tools.rs:923
+msgid "Archivo RAR"
+msgstr "RAR 압축 파일"
+
+#: nucleo/src/tools.rs:924
+msgid "Vídeo MP4"
+msgstr "MP4 비디오"
+
+#: nucleo/src/tools.rs:925
+msgid "Vídeo M4V"
+msgstr "M4V 비디오"
+
+#: nucleo/src/tools.rs:926
+msgid "Vídeo MOV"
+msgstr "MOV 비디오"
+
+#: nucleo/src/tools.rs:927
+msgid "Vídeo 3GP"
+msgstr "3GP 비디오"
+
+#: nucleo/src/tools.rs:928
+msgid "Audio M4A"
+msgstr "M4A 오디오"
+
+#: nucleo/src/tools.rs:929
+msgid "Foto HEIC"
+msgstr "HEIC 사진"
+
+#: nucleo/src/tools.rs:930
+msgid "Imagen AVIF"
+msgstr "AVIF 이미지"
+
+#: nucleo/src/tools.rs:933
+msgid "Vídeo AVI"
+msgstr "AVI 비디오"
+
+#: nucleo/src/tools.rs:934
+msgid "Base de datos SQLite"
+msgstr "SQLite 데이터베이스"
+
+#: nucleo/src/tools.rs:969
+msgid "Buscando archivos…"
+msgstr "파일을 검색하는 중…"
+
+#: nucleo/src/tools.rs:1168
+msgid "no se ha encontrado ningún archivo"
+msgstr "찾은 파일 없음"
+
+#: nucleo/src/tools.rs:1169
+msgid "se ha encontrado {n} archivo"
+msgstr "파일 {n}개 발견"
+
+#: nucleo/src/tools.rs:1169
+msgid "se han encontrado {n} archivos"
+msgstr "파일 {n}개 발견"
+
+#: nucleo/src/tools.rs:1173
+msgid "Búsqueda interrumpida tras analizar {done} de {all}: {files}."
+msgstr "{all} 중 {done}을(를) 분석한 뒤 검색이 중단됨: {files}."
+
+#: nucleo/src/tools.rs:1175
+msgid "Búsqueda interrumpida: se ha alcanzado el máximo de {max} archivos tras analizar {done} de {all}. Recupera estos archivos y repite la búsqueda por tipos para ver el resto."
+msgstr "검색 중단됨: {all} 중 {done}을(를) 분석한 뒤 최대치인 파일 {max}개에 도달했습니다. 이 파일들을 복구한 다음 종류별로 다시 검색해 나머지를 확인하세요."
+
+#: nucleo/src/tools.rs:1177
+msgid "Búsqueda detenida tras analizar {done} de {all}: {files}."
+msgstr "{all} 중 {done}을(를) 분석한 뒤 검색이 중지됨: {files}."
+
+#: nucleo/src/tools.rs:1179
+msgid "El dispositivo es más pequeño de lo esperado: solo se han podido analizar {done} de {all}; {files}. Actualiza la lista de discos y repite la búsqueda."
+msgstr "장치가 예상보다 작아 {all} 중 {done}만 분석할 수 있었습니다: {files}. 디스크 목록을 새로 고친 뒤 다시 검색하세요."
+
+#: nucleo/src/tools.rs:1181
+msgid "Búsqueda completada: {files}."
+msgstr "검색 완료: {files}."
+
+#: nucleo/src/tools.rs:1186
+msgid "Se ha ignorado {n} cabecera sin un archivo completo detrás (archivo incompleto o fragmentado)."
+msgstr "뒤에 완전한 파일이 없는 헤더 {n}개를 무시했습니다(불완전하거나 조각난 파일)."
+
+#: nucleo/src/tools.rs:1186
+msgid "Se han ignorado {n} cabeceras sin un archivo completo detrás (archivos incompletos o fragmentados)."
+msgstr "뒤에 완전한 파일이 없는 헤더 {n}개를 무시했습니다(불완전하거나 조각난 파일)."
+
+#: nucleo/src/tools.rs:1190
+msgid "No se ha podido leer {n} bloque del disco."
+msgstr "디스크의 블록 {n}개를 읽지 못했습니다."
+
+#: nucleo/src/tools.rs:1190
+msgid "No se han podido leer {n} bloques del disco."
+msgstr "디스크의 블록 {n}개를 읽지 못했습니다."
+
+#: nucleo/src/tools.rs:1308
+msgid "Comprobando un posible archivo grande ({size} leídos)…"
+msgstr "큰 파일일 가능성이 있는 데이터를 확인하는 중({size} 읽음)…"
+
+#: nucleo/src/tools.rs:2445
+msgid "No se ha guardado ningún archivo."
+msgstr "저장된 파일이 없습니다."
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se ha guardado {n} archivo."
+msgstr "그 전에 파일 {n}개를 저장했습니다."
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se han guardado {n} archivos."
+msgstr "그 전에 파일 {n}개를 저장했습니다."
+
+#: nucleo/src/tools.rs:2469
+msgid "No tienes permiso para escribir en «{dest}». Elige otra carpeta."
+msgstr "‘{dest}’에 쓸 권한이 없습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/tools.rs:2470
+msgid "«{dest}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "‘{dest}’은(는) 읽기 전용 볼륨에 있습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/tools.rs:2471
+msgid "No se pudo crear la carpeta «{dest}»: {error}"
+msgstr "‘{dest}’ 폴더를 만들 수 없습니다: {error}"
+
+#: nucleo/src/tools.rs:2485
+#: nucleo/src/tools.rs:2521
+msgid "No queda espacio en «{dest}»."
+msgstr "‘{dest}’에 공간이 없습니다."
+
+#: nucleo/src/tools.rs:2487
+#: nucleo/src/tools.rs:2522
+msgid "«{dest}» está en un volumen de solo lectura."
+msgstr "‘{dest}’은(는) 읽기 전용 볼륨에 있습니다."
+
+#: nucleo/src/tools.rs:2488
+msgid "No se pudo crear un archivo en «{dest}»: {error}."
+msgstr "‘{dest}’에 파일을 만들 수 없습니다: {error}."
+
+#: nucleo/src/tools.rs:2523
+msgid "No se pudo escribir «{name}»: {error}."
+msgstr "‘{name}’을(를) 기록할 수 없습니다: {error}."
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloque ilegible, rellenado con ceros."
+msgstr "{name}: 읽을 수 없는 블록 {n}개가 있어 0으로 채웠습니다."
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloques ilegibles, rellenados con ceros."
+msgstr "{name}: 읽을 수 없는 블록 {n}개가 있어 0으로 채웠습니다."
+
+#: nucleo/src/tools.rs:2542
+msgid "Archivo {index} ({kind}): no se ha guardado porque queda fuera del dispositivo."
+msgstr "파일 {index} ({kind}): 장치 범위를 벗어나 저장하지 않았습니다."
+
+#: nucleo/src/tools.rs:2641
+msgid "La carpeta de destino está en «{disk}», el mismo disco que se está analizando. Elige una carpeta de otro disco: si guardas aquí, podrías sobrescribir los archivos que quieres recuperar."
+msgstr "대상 폴더가 분석 중인 디스크와 같은 ‘{disk}’에 있습니다. 다른 디스크의 폴더를 선택하세요. 여기에 저장하면 복구하려는 파일을 덮어쓸 수 있습니다."
+
+#: nucleo/src/tools.rs:2717
+msgid "{hours} h ({days} días)"
+msgstr "{hours} h ({days}일)"
+
+#: nucleo/src/tools.rs:2726
+msgid "Errores de lectura"
+msgstr "읽기 오류"
+
+#: nucleo/src/tools.rs:2727
+msgid "Rendimiento de transferencia"
+msgstr "전송 성능"
+
+#: nucleo/src/tools.rs:2728
+msgid "Tiempo de arranque del motor"
+msgstr "모터 기동 시간"
+
+#: nucleo/src/tools.rs:2729
+msgid "Arranques y paradas del motor"
+msgstr "모터 기동/정지 횟수"
+
+#: nucleo/src/tools.rs:2731
+msgid "Errores de posicionamiento"
+msgstr "탐색 오류"
+
+#: nucleo/src/tools.rs:2732
+msgid "Rendimiento de posicionamiento"
+msgstr "탐색 성능"
+
+#: nucleo/src/tools.rs:2733
+#: nucleo/src/tools.rs:2878
+#: nucleo/src/tools.rs:2967
+msgid "Tiempo encendido"
+msgstr "전원 켜진 시간"
+
+#: nucleo/src/tools.rs:2734
+msgid "Reintentos de arranque del motor"
+msgstr "모터 기동 재시도"
+
+#: nucleo/src/tools.rs:2735
+msgid "Reintentos de calibración"
+msgstr "보정 재시도"
+
+#: nucleo/src/tools.rs:2736
+#: nucleo/src/tools.rs:2879
+#: nucleo/src/tools.rs:2968
+msgid "Ciclos de encendido"
+msgstr "전원 켜짐 횟수"
+
+#: nucleo/src/tools.rs:2737
+msgid "Reserva de bloques disponible"
+msgstr "사용 가능한 예비 블록"
+
+#: nucleo/src/tools.rs:2738
+msgid "Fallos de programación"
+msgstr "프로그램 실패"
+
+#: nucleo/src/tools.rs:2739
+msgid "Fallos de borrado"
+msgstr "지우기 실패"
+
+#: nucleo/src/tools.rs:2740
+msgid "Nivelación de desgaste"
+msgstr "마모 평준화"
+
+#: nucleo/src/tools.rs:2741
+#: nucleo/src/tools.rs:2880
+msgid "Apagados inesperados"
+msgstr "비정상 전원 차단"
+
+#: nucleo/src/tools.rs:2742
+msgid "Fallos de protección ante cortes de luz"
+msgstr "전원 손실 보호 실패"
+
+#: nucleo/src/tools.rs:2743
+msgid "Bloques de reserva usados"
+msgstr "사용한 예비 블록"
+
+#: nucleo/src/tools.rs:2744
+msgid "Errores de conexión SATA"
+msgstr "SATA 연결 오류"
+
+#: nucleo/src/tools.rs:2745
+msgid "Errores de extremo a extremo"
+msgstr "종단 간 오류"
+
+#: nucleo/src/tools.rs:2746
+msgid "Errores no corregibles notificados"
+msgstr "보고된 수정 불가 오류"
+
+#: nucleo/src/tools.rs:2747
+msgid "Órdenes sin respuesta a tiempo"
+msgstr "명령 시간 초과"
+
+#: nucleo/src/tools.rs:2748
+msgid "Escrituras a altura incorrecta"
+msgstr "잘못된 높이에서의 쓰기"
+
+#: nucleo/src/tools.rs:2750
+msgid "Errores por golpes o vibración"
+msgstr "충격·진동 오류"
+
+#: nucleo/src/tools.rs:2751
+msgid "Ciclos de aparcado de cabezales"
+msgstr "헤드 파킹 횟수"
+
+#: nucleo/src/tools.rs:2752
+msgid "Errores corregidos por hardware"
+msgstr "하드웨어가 수정한 오류"
+
+#: nucleo/src/tools.rs:2753
+msgid "Operaciones de reasignación"
+msgstr "재할당 작업"
+
+#: nucleo/src/tools.rs:2754
+msgid "Sectores pendientes de reasignar"
+msgstr "재할당 대기 섹터"
+
+#: nucleo/src/tools.rs:2755
+msgid "Sectores no corregibles"
+msgstr "수정 불가 섹터"
+
+#: nucleo/src/tools.rs:2756
+msgid "Errores de comunicación con el cable"
+msgstr "케이블 통신 오류"
+
+#: nucleo/src/tools.rs:2757
+msgid "Errores de escritura"
+msgstr "쓰기 오류"
+
+#: nucleo/src/tools.rs:2758
+msgid "Vida útil restante"
+msgstr "남은 수명"
+
+#: nucleo/src/tools.rs:2759
+msgid "Bloques válidos y defectuosos"
+msgstr "정상 및 불량 블록"
+
+#: nucleo/src/tools.rs:2760
+msgid "Tiempo de cabezales en movimiento"
+msgstr "헤드 이동 시간"
+
+#: nucleo/src/tools.rs:2761
+msgid "Total escrito"
+msgstr "총 기록량"
+
+#: nucleo/src/tools.rs:2762
+msgid "Total leído"
+msgstr "총 읽기량"
+
+#: nucleo/src/tools.rs:2768
+msgid "Atributo {id}"
+msgstr "속성 {id}"
+
+#: nucleo/src/tools.rs:2798
+msgid "Hace falta autorización de administrador para consultar el estado del disco."
+msgstr "디스크 상태를 조회하려면 관리자 인증이 필요합니다."
+
+#: nucleo/src/tools.rs:2800
+msgid "El adaptador USB de este disco no permite consultar su estado SMART."
+msgstr "이 디스크의 USB 어댑터는 SMART 상태 조회를 지원하지 않습니다."
+
+#: nucleo/src/tools.rs:2802
+msgid "El disco ya no está conectado."
+msgstr "디스크가 더 이상 연결되어 있지 않습니다."
+
+#: nucleo/src/tools.rs:2804
+msgid "El disco está en reposo. Accede a él y vuelve a intentarlo."
+msgstr "디스크가 절전 상태입니다. 디스크에 접근한 뒤 다시 시도하세요."
+
+#: nucleo/src/tools.rs:2806
+msgid "Este disco no ofrece información SMART."
+msgstr "이 디스크는 SMART 정보를 제공하지 않습니다."
+
+#: nucleo/src/tools.rs:2808
+msgid "SMART está desactivado en este disco."
+msgstr "이 디스크에서 SMART가 꺼져 있습니다."
+
+#: nucleo/src/tools.rs:2811
+msgid "No se ha podido leer el estado SMART de este disco ({detail})."
+msgstr "이 디스크의 SMART 상태를 읽을 수 없습니다({detail})."
+
+#: nucleo/src/tools.rs:2812
+msgid "No se ha podido leer el estado SMART de este disco."
+msgstr "이 디스크의 SMART 상태를 읽을 수 없습니다."
+
+#: nucleo/src/tools.rs:2822
+msgid "No se ha recibido información SMART. Comprueba que el paquete «smartmontools» está instalado."
+msgstr "SMART 정보를 받지 못했습니다. ‘smartmontools’ 패키지가 설치되어 있는지 확인하세요."
+
+#: nucleo/src/tools.rs:2828
+msgid "No se ha podido interpretar la información SMART del disco."
+msgstr "디스크의 SMART 정보를 해석할 수 없습니다."
+
+#: nucleo/src/tools.rs:2874
+msgid "Reserva disponible"
+msgstr "사용 가능한 예비 공간"
+
+#: nucleo/src/tools.rs:2875
+msgid "Umbral mínimo de reserva"
+msgstr "예비 공간 최소 임계값"
+
+#: nucleo/src/tools.rs:2876
+msgid "Datos escritos"
+msgstr "기록한 데이터"
+
+#: nucleo/src/tools.rs:2877
+msgid "Datos leídos"
+msgstr "읽은 데이터"
+
+#: nucleo/src/tools.rs:2881
+msgid "Errores de integridad de datos"
+msgstr "데이터 무결성 오류"
+
+#: nucleo/src/tools.rs:2882
+msgid "Entradas en el registro de errores"
+msgstr "오류 로그 항목 수"
+
+#: nucleo/src/tools.rs:2883
+msgid "Tiempo por encima de la temperatura de aviso"
+msgstr "경고 온도 초과 시간"
+
+#: nucleo/src/tools.rs:2884
+msgid "Tiempo a temperatura crítica"
+msgstr "임계 온도 도달 시간"
+
+#: nucleo/src/tools.rs:2887
+msgid "queda poca reserva de bloques"
+msgstr "예비 블록이 얼마 남지 않음"
+
+#: nucleo/src/tools.rs:2888
+msgid "temperatura fuera de los límites"
+msgstr "온도가 허용 범위를 벗어남"
+
+#: nucleo/src/tools.rs:2889
+msgid "la fiabilidad se ha degradado"
+msgstr "신뢰성이 저하됨"
+
+#: nucleo/src/tools.rs:2890
+msgid "el disco ha pasado a solo lectura"
+msgstr "디스크가 읽기 전용으로 전환됨"
+
+#: nucleo/src/tools.rs:2891
+msgid "ha fallado la protección de la memoria volátil"
+msgstr "휘발성 메모리 보호에 실패함"
+
+#: nucleo/src/tools.rs:2892
+msgid "la memoria persistente no es fiable"
+msgstr "영구 메모리를 신뢰할 수 없음"
+
+#: nucleo/src/tools.rs:2898
+msgid "Avisos críticos"
+msgstr "심각한 경고"
+
+#: nucleo/src/tools.rs:2898
+msgid "código {code}"
+msgstr "코드 {code}"
+
+#: nucleo/src/tools.rs:2950
+msgid "{value} — por debajo del umbral de fallo"
+msgstr "{value} — 고장 임계값 미만"
+
+#: nucleo/src/tools.rs:2951
+msgid "{value} — estuvo por debajo del umbral de fallo"
+msgstr "{value} — 고장 임계값 미만이었던 적 있음"
+
+#: nucleo/src/tools.rs:2969
+msgid "Sectores defectuosos reasignados"
+msgstr "재할당된 불량 섹터"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sector reasignado"
+msgstr "재할당된 섹터 {count}개"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sectores reasignados"
+msgstr "재할당된 섹터 {count}개"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sector pendiente de reasignar"
+msgstr "재할당 대기 섹터 {count}개"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sectores pendientes de reasignar"
+msgstr "재할당 대기 섹터 {count}개"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} error de integridad de datos"
+msgstr "데이터 무결성 오류 {count}건"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} errores de integridad de datos"
+msgstr "데이터 무결성 오류 {count}건"
+
+#: nucleo/src/tools.rs:2983
+msgid "desgaste del {percent} %"
+msgstr "마모도 {percent}%"
+
+#: nucleo/src/tools.rs:2986
+msgid "temperatura alta ({degrees} °C)"
+msgstr "높은 온도({degrees} °C)"
+
+#: nucleo/src/tools.rs:2989
+msgid "El disco avisa de un fallo. Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "디스크가 고장을 경고합니다. 가능한 한 빨리 데이터를 백업하고 디스크를 교체하세요."
+
+#: nucleo/src/tools.rs:2990
+msgid "El disco avisa de un fallo ({concerns}). Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "디스크가 고장을 경고합니다({concerns}). 가능한 한 빨리 데이터를 백업하고 디스크를 교체하세요."
+
+#: nucleo/src/tools.rs:2991
+msgid "El disco funciona correctamente."
+msgstr "디스크가 정상적으로 동작합니다."
+
+#: nucleo/src/tools.rs:2992
+msgid "El disco no indica su estado general, pero no se aprecian problemas."
+msgstr "디스크가 전체 상태를 알려 주지 않지만 문제는 보이지 않습니다."
+
+#: nucleo/src/tools.rs:2993
+msgid "El disco funciona, pero conviene vigilarlo: {concerns}. Mantén una copia de seguridad al día."
+msgstr "디스크가 동작하지만 지켜볼 필요가 있습니다: {concerns}. 백업을 최신 상태로 유지하세요."
+
+#: nucleo/src/usage.rs:542
+msgid "El análisis se ha interrumpido por un error interno. Vuelve a intentarlo."
+msgstr "내부 오류로 분석이 중단되었습니다. 다시 시도하세요."
+
+#: nucleo/src/usage.rs:561
+msgid "No se pudo iniciar el análisis porque el sistema no admite más tareas en este momento. Cierra algún programa y vuelve a intentarlo."
+msgstr "지금은 시스템에서 작업을 더 실행할 수 없어 분석을 시작하지 못했습니다. 프로그램을 몇 개 닫은 뒤 다시 시도하세요."
+
+#: nucleo/src/usage.rs:569
+msgid "La carpeta «{path}» no existe. Puede que se haya movido, borrado o que el disco ya no esté conectado."
+msgstr "‘{path}’ 폴더가 없습니다. 이동 또는 삭제되었거나 디스크가 더 이상 연결되어 있지 않을 수 있습니다."
+
+#: nucleo/src/usage.rs:570
+msgid "No tienes permiso para leer «{path}». Elige otra carpeta."
+msgstr "‘{path}’을(를) 읽을 권한이 없습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/usage.rs:571
+msgid "«{path}» no es una carpeta."
+msgstr "‘{path}’은(는) 폴더가 아닙니다."
+
+#: nucleo/src/usage.rs:572
+msgid "No se pudo abrir «{path}»: hay un bucle de enlaces simbólicos que se apuntan entre sí. Elige la carpeta real."
+msgstr "‘{path}’을(를) 열 수 없습니다. 서로를 가리키는 심볼릭 링크가 순환하고 있습니다. 실제 폴더를 선택하세요."
+
+#: nucleo/src/usage.rs:573
+msgid "No se pudo abrir «{path}»: la ruta o alguno de sus nombres es demasiado largo. Elige otra carpeta."
+msgstr "‘{path}’을(를) 열 수 없습니다. 경로 또는 그 안의 이름이 너무 깁니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/usage.rs:574
+msgid "La ruta «{path}» no es válida. Elige otra carpeta."
+msgstr "‘{path}’ 경로가 유효하지 않습니다. 다른 폴더를 선택하세요."
+
+#: nucleo/src/usage.rs:575
+msgid "Error de lectura del disco al abrir «{path}». El disco puede estar dañado: copia cuanto antes lo que necesites."
+msgstr "‘{path}’을(를) 여는 중 디스크 읽기 오류가 발생했습니다. 디스크가 손상되었을 수 있으니 필요한 내용을 가능한 한 빨리 복사하세요."
+
+#: nucleo/src/usage.rs:577
+msgid "«{path}» ya no responde. Si es una carpeta de red o un disco externo, comprueba la conexión y vuelve a intentarlo."
+msgstr "‘{path}’이(가) 더 이상 응답하지 않습니다. 네트워크 폴더나 외장 디스크라면 연결을 확인한 뒤 다시 시도하세요."
+
+#: nucleo/src/usage.rs:579
+msgid "El sistema no tiene recursos libres para leer «{path}» ahora mismo. Cierra algún programa y vuelve a intentarlo."
+msgstr "지금은 시스템에 ‘{path}’을(를) 읽을 여유 자원이 없습니다. 프로그램을 몇 개 닫은 뒤 다시 시도하세요."
+
+#: nucleo/src/usage.rs:580
+msgid "No se pudo leer «{path}» (código de error {code}). Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "‘{path}’을(를) 읽을 수 없습니다(오류 코드 {code}). 디스크가 아직 연결되어 있는지 확인한 뒤 다시 시도하세요."
+
+#: nucleo/src/usage.rs:581
+msgid "No se pudo leer «{path}». Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "‘{path}’을(를) 읽을 수 없습니다. 디스크가 아직 연결되어 있는지 확인한 뒤 다시 시도하세요."

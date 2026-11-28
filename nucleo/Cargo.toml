@@ -1,0 +1,16 @@
+[package]
+name = "disknova-nucleo"
+version = "2.0.0"
+edition = "2021"
+rust-version = "1.89"
+authors = ["Rafael Salas"]
+license = "MIT"
+description = "Motor de DiskNova: lectura de discos, operaciones de particiones e imágenes"
+
+[lib]
+name = "nucleo"
+path = "src/lib.rs"
+
+[dependencies]
+serde_json = "1"
+libc = "0.2"

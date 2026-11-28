@@ -1,0 +1,5690 @@
+# Traducción de DiskNova: 简体中文 (zh).
+msgid ""
+msgstr ""
+"Project-Id-Version: DiskNova\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs:137
+msgid "Más"
+msgstr "更多"
+
+#: src/app.rs:143
+#: src/app.rs:927
+msgid "Resumen"
+msgstr "概览"
+
+#: src/app.rs:143
+msgid "Espacio"
+msgstr "空间"
+
+#: src/app.rs:143
+#: src/app.rs:929
+msgid "Sectores"
+msgstr "扇区"
+
+#: src/app.rs:143
+#: src/app.rs:930
+msgid "Archivos"
+msgstr "文件"
+
+#: src/app.rs:204
+#: nucleo/src/model.rs:219
+#: nucleo/src/model.rs:459
+msgid "Extendida"
+msgstr "扩展分区"
+
+#: src/app.rs:406
+msgid "Selecciona primero un disco."
+msgstr "请先选择一个磁盘。"
+
+#: src/app.rs:408
+#: src/files_view.rs:512
+msgid "Hay una operación en curso."
+msgstr "有操作正在进行。"
+
+#: src/app.rs:413
+msgid "Es un disco de demostración: no se puede modificar."
+msgstr "这是演示磁盘，无法修改。"
+
+#: src/app.rs:416
+msgid "El disco es de solo lectura."
+msgstr "磁盘为只读。"
+
+#: src/app.rs:420
+#: src/app.rs:516
+#: src/sectors.rs:107
+msgid "No disponible en un disco de demostración."
+msgstr "演示磁盘不支持此操作。"
+
+#: src/app.rs:430
+msgid "Este disco contiene el sistema en uso: no se puede borrar desde aquí."
+msgstr "此磁盘包含正在运行的系统，无法在此抹掉。"
+
+#: src/app.rs:431
+msgid "Este disco contiene el sistema en uso: no se puede sobrescribir con una imagen."
+msgstr "此磁盘包含正在运行的系统，无法用映像覆盖。"
+
+#: src/app.rs:432
+msgid "Este disco contiene el sistema en uso: no se puede cambiar su tabla de particiones."
+msgstr "此磁盘包含正在运行的系统，无法更改其分区表。"
+
+#: src/app.rs:439
+msgid "Hace falta otro disco como destino."
+msgstr "需要另一个磁盘作为目标。"
+
+#: src/app.rs:445
+msgid "El disco no tiene tabla de particiones."
+msgstr "磁盘没有分区表。"
+
+#: src/app.rs:452
+msgid "El disco está en uso por el sistema."
+msgstr "磁盘正被系统使用。"
+
+#: src/app.rs:456
+msgid "Solo se pueden expulsar discos externos e imágenes."
+msgstr "只能弹出外置磁盘和映像。"
+
+#: src/app.rs:461
+#: src/overview.rs:123
+msgid "El disco no tiene tabla de particiones. Usa «Borrar disco» para prepararlo."
+msgstr "磁盘没有分区表。请先使用“抹掉磁盘”进行准备。"
+
+#: src/app.rs:464
+msgid "No queda espacio libre en el disco."
+msgstr "磁盘上没有可用空间了。"
+
+#: src/app.rs:467
+msgid "Un disco MBR admite como máximo 4 particiones primarias."
+msgstr "MBR 磁盘最多支持 4 个主分区。"
+
+#: src/app.rs:475
+msgid "Selecciona una partición, no un hueco libre."
+msgstr "请选择一个分区，而不是可用空间。"
+
+#: src/app.rs:475
+msgid "Selecciona una partición."
+msgstr "请选择一个分区。"
+
+#: src/app.rs:479
+msgid "La partición extendida solo contiene a las lógicas."
+msgstr "扩展分区只用于容纳逻辑分区。"
+
+#: src/app.rs:482
+msgid "La partición es de solo lectura."
+msgstr "分区为只读。"
+
+#: src/app.rs:488
+msgid "El disco no tiene particiones: usa «Borrar disco»."
+msgstr "磁盘没有分区：请使用“抹掉磁盘”。"
+
+#: src/app.rs:491
+#: src/app.rs:535
+msgid "Está en uso por el sistema."
+msgstr "正被系统使用。"
+
+#: src/app.rs:494
+msgid "Contiene un volumen cifrado o LVM abierto. Ciérralo antes: desmóntalo o bloquéalo desde el explorador de archivos."
+msgstr "包含已打开的加密卷或 LVM。请先将其关闭：在文件管理器中卸载或锁定。"
+
+#: src/app.rs:499
+msgid "Solo se redimensionan particiones."
+msgstr "只能调整分区的大小。"
+
+#: src/app.rs:503
+msgid "Este tipo de volumen no admite nombre."
+msgstr "此类卷不支持名称。"
+
+#: src/app.rs:505
+msgid "No tiene formato: formatéalo antes de ponerle nombre."
+msgstr "尚未格式化：请先格式化再命名。"
+
+#: src/app.rs:513
+msgid "Ya está montado."
+msgstr "已挂载。"
+
+#: src/app.rs:520
+msgid "Está cifrado. Desbloquéalo desde el explorador de archivos: esta aplicación no abre volúmenes cifrados."
+msgstr "已加密。请在文件管理器中解锁：本应用不能打开加密卷。"
+
+#: src/app.rs:522
+msgid "Está cifrado y ya desbloqueado: su contenido se monta desde el explorador de archivos."
+msgstr "已加密且已解锁：其内容需在文件管理器中挂载。"
+
+#: src/app.rs:526
+msgid "No contiene un sistema de archivos que se pueda montar."
+msgstr "不包含可挂载的文件系统。"
+
+#: src/app.rs:532
+msgid "No está montado."
+msgstr "未挂载。"
+
+#: src/app.rs:541
+msgid "Móntalo primero."
+msgstr "请先挂载。"
+
+#: src/app.rs:547
+msgid "La marca de arranque solo existe en discos MBR."
+msgstr "只有 MBR 磁盘才有启动标志。"
+
+#: src/app.rs:623
+msgid "Montando…"
+msgstr "正在挂载…"
+
+#: src/app.rs:624
+msgid "{note} Carpeta: {path}"
+msgstr "{note}文件夹：{path}"
+
+#: src/app.rs:625
+#: src/app.rs:1125
+#: src/overview.rs:133
+msgid "Montado en {path}"
+msgstr "已挂载到 {path}"
+
+#: src/app.rs:629
+msgid "Desmontando…"
+msgstr "正在卸载…"
+
+#: src/app.rs:629
+msgid "Desmontado"
+msgstr "已卸载"
+
+#: src/app.rs:641
+msgid "Desconectando la imagen…"
+msgstr "正在断开映像…"
+
+#: src/app.rs:641
+msgid "Expulsando…"
+msgstr "正在弹出…"
+
+#: src/app.rs:650
+msgid "Imagen «{name}» desconectada"
+msgstr "已断开映像“{name}”"
+
+#: src/app.rs:653
+msgid "Ya puedes desconectar «{name}»"
+msgstr "现在可以拔出“{name}”了"
+
+#: src/app.rs:674
+msgid "Esa imagen ya está abierta."
+msgstr "该映像已经打开。"
+
+#: src/app.rs:679
+msgid "Abriendo la imagen…"
+msgstr "正在打开映像…"
+
+#: src/app.rs:682
+msgid "Imagen abierta"
+msgstr "映像已打开"
+
+#: src/app.rs:837
+msgid "Crear imagen de la partición"
+msgstr "创建分区映像"
+
+#: src/app.rs:839
+msgid "Crear imagen del disco"
+msgstr "创建磁盘映像"
+
+#: src/app.rs:846
+msgid "Crear imagen de la partición…"
+msgstr "创建分区映像…"
+
+#: src/app.rs:848
+msgid "Crear imagen del disco…"
+msgstr "创建磁盘映像…"
+
+#: src/app.rs:855
+#: src/app.rs:1157
+msgid "Borrar disco…"
+msgstr "抹掉磁盘…"
+
+#: src/app.rs:858
+msgid "Restaurar imagen en el disco…"
+msgstr "将映像还原到磁盘…"
+
+#: src/app.rs:859
+msgid "Clonar en otro disco…"
+msgstr "克隆到其他磁盘…"
+
+#: src/app.rs:861
+msgid "Guardar tabla de particiones…"
+msgstr "保存分区表…"
+
+#: src/app.rs:862
+msgid "Restaurar tabla de particiones…"
+msgstr "还原分区表…"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Desconectar imagen"
+msgstr "断开映像"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Expulsar"
+msgstr "弹出"
+
+#: src/app.rs:871
+#: src/app.rs:1153
+#: src/overview.rs:416
+msgid "Nueva partición…"
+msgstr "新建分区…"
+
+#: src/app.rs:873
+#: src/app.rs:1155
+msgid "Formatear…"
+msgstr "格式化…"
+
+#: src/app.rs:874
+#: src/app.rs:1159
+msgid "Redimensionar…"
+msgstr "调整大小…"
+
+#: src/app.rs:875
+#: src/files_view.rs:1055
+msgid "Cambiar nombre…"
+msgstr "重命名…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+msgid "Eliminar…"
+msgstr "删除…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+#: src/sheets.rs:749
+msgid "Supr"
+msgstr "Delete"
+
+#: src/app.rs:879
+#: src/app.rs:1162
+#: src/app.rs:1162
+msgid "Desmontar"
+msgstr "卸载"
+
+#: src/app.rs:881
+#: src/app.rs:1162
+#: src/app.rs:1162
+#: src/overview.rs:351
+#: src/usage_view.rs:143
+msgid "Montar"
+msgstr "挂载"
+
+#: src/app.rs:883
+#: src/tool_sheets.rs:449
+msgid "Abrir carpeta"
+msgstr "打开文件夹"
+
+#: src/app.rs:885
+#: src/app.rs:1167
+msgid "Primeros auxilios…"
+msgstr "急救…"
+
+#: src/app.rs:887
+msgid "Quitar marca de arranque"
+msgstr "移除启动标志"
+
+#: src/app.rs:887
+msgid "Marcar como arranque"
+msgstr "设为启动分区"
+
+#: src/app.rs:901
+#: nucleo/src/tools.rs:935
+msgid "Archivo"
+msgstr "文件"
+
+#: src/app.rs:903
+msgid "Abrir imagen de disco…"
+msgstr "打开磁盘映像…"
+
+#: src/app.rs:905
+#: src/files_view.rs:1058
+msgid "Actualizar"
+msgstr "刷新"
+
+#: src/app.rs:907
+#: src/sheets.rs:760
+msgid "Salir"
+msgstr "退出"
+
+#: src/app.rs:909
+msgid "Disco"
+msgstr "磁盘"
+
+#: src/app.rs:913
+msgid "Partición"
+msgstr "分区"
+
+#: src/app.rs:917
+msgid "Herramientas"
+msgstr "工具"
+
+#: src/app.rs:919
+msgid "Estado de salud (SMART)"
+msgstr "健康状态 (SMART)"
+
+#: src/app.rs:920
+msgid "Prueba de velocidad"
+msgstr "速度测试"
+
+#: src/app.rs:921
+msgid "Explorar la superficie"
+msgstr "表面扫描"
+
+#: src/app.rs:923
+msgid "Recuperar archivos borrados…"
+msgstr "恢复已删除的文件…"
+
+#: src/app.rs:925
+msgid "Ver"
+msgstr "显示"
+
+#: src/app.rs:928
+msgid "Uso del espacio"
+msgstr "空间占用"
+
+#: src/app.rs:933
+msgid "Tema claro"
+msgstr "浅色主题"
+
+#: src/app.rs:935
+msgid "Tema oscuro"
+msgstr "深色主题"
+
+#: src/app.rs:938
+msgid "Color de acento"
+msgstr "强调色"
+
+#: src/app.rs:958
+msgid "Idioma"
+msgstr "语言"
+
+#: src/app.rs:960
+msgid "Automático"
+msgstr "自动"
+
+#: src/app.rs:974
+msgid "Ayuda"
+msgstr "帮助"
+
+#: src/app.rs:976
+#: src/sheets.rs:737
+msgid "Atajos de teclado"
+msgstr "键盘快捷键"
+
+#: src/app.rs:978
+msgid "Acerca de {name}"
+msgstr "关于 {name}"
+
+#: src/app.rs:1014
+#: src/files_view.rs:1027
+msgid "Actualizar (F5)"
+msgstr "刷新 (F5)"
+
+#: src/app.rs:1026
+msgid "Modo demostración"
+msgstr "演示模式"
+
+#: src/app.rs:1028
+msgid "Acceso a los discos autorizado"
+msgstr "已获得磁盘访问授权"
+
+#: src/app.rs:1030
+msgid "Leer o cambiar pide contraseña"
+msgstr "读取或更改时需要密码"
+
+#: src/app.rs:1043
+msgid "Leyendo los discos…"
+msgstr "正在读取磁盘…"
+
+#: src/app.rs:1048
+msgid "Internos"
+msgstr "内置"
+
+#: src/app.rs:1049
+msgid "Externos"
+msgstr "外置"
+
+#: src/app.rs:1050
+#: src/image_sheet.rs:252
+#: src/sheets.rs:123
+msgid "Imágenes de disco"
+msgstr "磁盘映像"
+
+#: src/app.rs:1067
+msgid "No se ha encontrado ningún disco"
+msgstr "未找到任何磁盘"
+
+#: src/app.rs:1153
+#: src/sheets.rs:540
+msgid "Nueva partición"
+msgstr "新建分区"
+
+#: src/app.rs:1155
+#: src/sheets.rs:580
+#: src/sheets.rs:746
+msgid "Formatear"
+msgstr "格式化"
+
+#: src/app.rs:1157
+msgid "Borrar disco"
+msgstr "抹掉磁盘"
+
+#: src/app.rs:1159
+#: src/sheets.rs:625
+#: src/sheets.rs:747
+msgid "Redimensionar"
+msgstr "调整大小"
+
+#: src/app.rs:1160
+#: src/files_view.rs:827
+#: src/files_view.rs:997
+#: src/sheets.rs:664
+msgid "Eliminar"
+msgstr "删除"
+
+#: src/app.rs:1167
+#: src/sheets.rs:751
+msgid "Primeros auxilios"
+msgstr "急救"
+
+#: src/app.rs:1168
+#: src/image_sheet.rs:320
+msgid "Crear imagen"
+msgstr "创建映像"
+
+#: src/app.rs:1180
+msgid "Más acciones"
+msgstr "更多操作"
+
+#: src/app.rs:1230
+msgid "No se han podido leer los discos"
+msgstr "无法读取磁盘"
+
+#: src/app.rs:1233
+msgid "Reintentar"
+msgstr "重试"
+
+#: src/app.rs:1251
+msgid "No hay ningún disco seleccionado"
+msgstr "未选择磁盘"
+
+#: src/app.rs:1252
+msgid "Conecta un disco o abre una imagen con Archivo → Abrir imagen de disco."
+msgstr "请连接磁盘，或通过“文件 → 打开磁盘映像”打开映像。"
+
+#: src/app.rs:1368
+msgid "Hay una operación en curso: espera a que termine, o detenla, antes de cerrar."
+msgstr "有操作正在进行：请等待完成或将其停止后再关闭。"
+
+#: src/files_view.rs:35
+#: nucleo/src/model.rs:206
+msgid "Carpeta personal"
+msgstr "主文件夹"
+
+#: src/files_view.rs:37
+msgid "Equipo"
+msgstr "计算机"
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres copiar."
+msgstr "请选择要复制的项目。"
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres mover."
+msgstr "请选择要移动的项目。"
+
+#: src/files_view.rs:522
+msgid "La carpeta del otro panel no se puede abrir."
+msgstr "另一个面板的文件夹无法打开。"
+
+#: src/files_view.rs:525
+msgid "Los dos paneles muestran la misma carpeta."
+msgstr "两个面板显示的是同一个文件夹。"
+
+#: src/files_view.rs:531
+msgid "Esta carpeta no se puede abrir."
+msgstr "此文件夹无法打开。"
+
+#: src/files_view.rs:537
+msgid "Selecciona el elemento al que quieres cambiar el nombre."
+msgstr "请选择要重命名的项目。"
+
+#: src/files_view.rs:538
+msgid "Selecciona un solo elemento."
+msgstr "请只选择一个项目。"
+
+#: src/files_view.rs:542
+msgid "Selecciona lo que quieres eliminar."
+msgstr "请选择要删除的项目。"
+
+#: src/files_view.rs:564
+msgid "Carpeta nueva"
+msgstr "新建文件夹"
+
+#: src/files_view.rs:597
+msgid "No se puede mover"
+msgstr "无法移动"
+
+#: src/files_view.rs:597
+msgid "No se puede copiar"
+msgstr "无法复制"
+
+#: src/files_view.rs:619
+#: nucleo/src/files.rs:61
+msgid "Operación cancelada."
+msgstr "操作已取消。"
+
+#: src/files_view.rs:623
+#: src/image_sheet.rs:378
+msgid "Copia detenida"
+msgstr "复制已停止"
+
+#: src/files_view.rs:624
+msgid "Traslado detenido"
+msgstr "移动已停止"
+
+#: src/files_view.rs:625
+msgid "Eliminación detenida"
+msgstr "删除已停止"
+
+#: src/files_view.rs:629
+#: src/files_view.rs:630
+#: src/image_sheet.rs:380
+#: src/sheets.rs:167
+msgid "No se ha podido completar"
+msgstr "未能完成"
+
+#: src/files_view.rs:631
+msgid "Terminado con incidencias"
+msgstr "已完成，但有问题"
+
+#: src/files_view.rs:657
+msgid "Preparando el traslado…"
+msgstr "正在准备移动…"
+
+#: src/files_view.rs:657
+msgid "Preparando la copia…"
+msgstr "正在准备复制…"
+
+#: src/files_view.rs:658
+msgid "Contando los archivos y comprobando el destino."
+msgstr "正在统计文件并检查目标位置。"
+
+#: src/files_view.rs:662
+#: src/files_view.rs:862
+#: src/sheets.rs:384
+#: src/sheets.rs:694
+#: src/tool_sheets.rs:232
+msgid "Cancelar"
+msgstr "取消"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elemento a «{dest}»"
+msgstr "正在将 {n} 个项目复制到“{dest}”"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elementos a «{dest}»"
+msgstr "正在将 {n} 个项目复制到“{dest}”"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elemento a «{dest}»"
+msgstr "正在将 {n} 个项目移动到“{dest}”"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elementos a «{dest}»"
+msgstr "正在将 {n} 个项目移动到“{dest}”"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elemento"
+msgstr "正在删除 {n} 个项目"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elementos"
+msgstr "正在删除 {n} 个项目"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elemento"
+msgstr "{done} / {n} 个项目"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elementos"
+msgstr "{done} / {n} 个项目"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivo"
+msgstr "{bytes} / {total} · {done} / {n} 个文件"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivos"
+msgstr "{bytes} / {total} · {done} / {n} 个文件"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+msgid "Deteniendo…"
+msgstr "正在停止…"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+#: src/usage_view.rs:173
+msgid "Detener"
+msgstr "停止"
+
+#: src/files_view.rs:734
+#: src/files_view.rs:734
+msgid "{names} y {n} más"
+msgstr "{names} 及其他 {n} 项"
+
+#: src/files_view.rs:744
+#: src/files_view.rs:1241
+#: src/overview.rs:331
+#: src/overview.rs:362
+#: src/sheets.rs:442
+msgid "Nombre"
+msgstr "名称"
+
+#: src/files_view.rs:771
+#: src/files_view.rs:995
+msgid "Nueva carpeta"
+msgstr "新建文件夹"
+
+#: src/files_view.rs:771
+msgid "Se creará en «{folder}»."
+msgstr "将创建在“{folder}”中。"
+
+#: src/files_view.rs:774
+#: src/sheets.rs:553
+msgid "Crear"
+msgstr "创建"
+
+#: src/files_view.rs:792
+#: src/files_view.rs:996
+#: src/sheets.rs:642
+#: src/sheets.rs:748
+msgid "Cambiar nombre"
+msgstr "重命名"
+
+#: src/files_view.rs:792
+msgid "Nombre nuevo para «{name}»."
+msgstr "“{name}”的新名称。"
+
+#: src/files_view.rs:795
+#: src/sheets.rs:649
+msgid "Guardar"
+msgstr "保存"
+
+#: src/files_view.rs:815
+#: src/sheets.rs:659
+msgid "¿Eliminar «{name}»?"
+msgstr "要删除“{name}”吗？"
+
+#: src/files_view.rs:816
+msgid "La carpeta se eliminará para siempre, con todo lo que contiene. No hay papelera: no se puede deshacer."
+msgstr "该文件夹及其全部内容将被永久删除。没有回收站，此操作无法撤销。"
+
+#: src/files_view.rs:816
+msgid "Se eliminará para siempre. No hay papelera: no se puede deshacer."
+msgstr "它将被永久删除。没有回收站，此操作无法撤销。"
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elemento?"
+msgstr "要删除 {n} 个项目吗？"
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elementos?"
+msgstr "要删除 {n} 个项目吗？"
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre, con todo lo que contienen las carpetas. No hay papelera: no se puede deshacer."
+msgstr "这些项目将被永久删除，文件夹中的全部内容也一并删除。没有回收站，此操作无法撤销。"
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre. No hay papelera: no se puede deshacer."
+msgstr "这些项目将被永久删除。没有回收站，此操作无法撤销。"
+
+#: src/files_view.rs:840
+msgid "«{name}» ya existe en el destino"
+msgstr "目标位置已存在“{name}”"
+
+#: src/files_view.rs:841
+msgid "{n} elemento ya existe en el destino"
+msgstr "目标位置已存在 {n} 个项目"
+
+#: src/files_view.rs:841
+msgid "{n} elementos ya existen en el destino"
+msgstr "目标位置已存在 {n} 个项目"
+
+#: src/files_view.rs:843
+msgid "En «{dest}» ya hay elementos con el mismo nombre. Reemplazar los sustituye (las carpetas se fusionan), Conservar ambos trae los nuevos con otro nombre y Omitir los deja como están."
+msgstr "“{dest}”中已有同名项目。“替换”会将其覆盖（文件夹会合并），“保留两者”会以其他名称存入新项目，“跳过”则保持原样。"
+
+#: src/files_view.rs:853
+msgid "Conservar ambos"
+msgstr "保留两者"
+
+#: src/files_view.rs:856
+msgid "Reemplazar"
+msgstr "替换"
+
+#: src/files_view.rs:859
+msgid "Omitir"
+msgstr "跳过"
+
+#: src/files_view.rs:993
+#: src/files_view.rs:1052
+msgid "Copiar"
+msgstr "复制"
+
+#: src/files_view.rs:993
+msgid "Copia lo seleccionado a la carpeta del otro panel"
+msgstr "将所选项目复制到另一个面板的文件夹"
+
+#: src/files_view.rs:994
+#: src/files_view.rs:1053
+msgid "Mover"
+msgstr "移动"
+
+#: src/files_view.rs:994
+msgid "Mueve lo seleccionado a la carpeta del otro panel"
+msgstr "将所选项目移动到另一个面板的文件夹"
+
+#: src/files_view.rs:995
+msgid "Crea una carpeta en el panel activo (Ctrl+N)"
+msgstr "在当前面板中新建文件夹 (Ctrl+N)"
+
+#: src/files_view.rs:996
+msgid "Cambia el nombre del elemento seleccionado (F2)"
+msgstr "重命名所选项目 (F2)"
+
+#: src/files_view.rs:997
+msgid "Elimina lo seleccionado para siempre (Supr)"
+msgstr "永久删除所选项目 (Delete)"
+
+#: src/files_view.rs:1038
+msgid "Mostrar ocultos (activado)"
+msgstr "显示隐藏文件（已开启）"
+
+#: src/files_view.rs:1038
+#: src/files_view.rs:1057
+msgid "Mostrar ocultos"
+msgstr "显示隐藏文件"
+
+#: src/files_view.rs:1054
+msgid "Nueva carpeta…"
+msgstr "新建文件夹…"
+
+#: src/files_view.rs:1101
+msgid "{n} elemento"
+msgstr "{n} 个项目"
+
+#: src/files_view.rs:1101
+msgid "{n} elementos"
+msgstr "{n} 个项目"
+
+#: src/files_view.rs:1102
+msgid "{n} elemento · {free} libres"
+msgstr "{n} 个项目 · {free} 可用"
+
+#: src/files_view.rs:1102
+msgid "{n} elementos · {free} libres"
+msgstr "{n} 个项目 · {free} 可用"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionado de {total}"
+msgstr "已选择 {n} 项，共 {total} 项"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionados de {total}"
+msgstr "已选择 {n} 项，共 {total} 项"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionado de {total} · {free} libres"
+msgstr "已选择 {n} 项，共 {total} 项 · {free} 可用"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionados de {total} · {free} libres"
+msgstr "已选择 {n} 项，共 {total} 项 · {free} 可用"
+
+#: src/files_view.rs:1170
+#: src/sheets.rs:606
+msgid "{size} libres"
+msgstr "{size} 可用"
+
+#: src/files_view.rs:1178
+msgid "Sin montar"
+msgstr "未挂载"
+
+#: src/files_view.rs:1180
+msgid "Montar «{name}»"
+msgstr "挂载“{name}”"
+
+#: src/files_view.rs:1218
+msgid "Subir un nivel (Retroceso)"
+msgstr "返回上一级 (Backspace)"
+
+#: src/files_view.rs:1242
+#: src/image_sheet.rs:263
+#: src/overview.rs:364
+#: src/overview.rs:432
+#: src/sheets.rs:547
+msgid "Tamaño"
+msgstr "大小"
+
+#: src/files_view.rs:1244
+msgid "Modificado"
+msgstr "修改时间"
+
+#: src/files_view.rs:1275
+#: src/usage_view.rs:330
+#: src/usage_view.rs:426
+msgid "Carpeta vacía"
+msgstr "空文件夹"
+
+#: src/files_view.rs:1355
+msgid "Enlace simbólico"
+msgstr "符号链接"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para abrir esta carpeta"
+msgstr "你没有权限打开此文件夹"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para leer este archivo"
+msgstr "你没有权限读取此文件"
+
+#: src/image_sheet.rs:55
+msgid "«{name}» contiene un volumen cifrado o un grupo LVM abierto. Ciérralo o desactívalo antes de sobrescribir el disco."
+msgstr "“{name}”包含已打开的加密卷或 LVM 卷组。请先将其关闭或停用，再覆盖磁盘。"
+
+#: src/image_sheet.rs:73
+msgid ""
+"{error}\n"
+"Los volúmenes de este disco que estaban montados se han quedado desmontados."
+msgstr ""
+"{error}\n"
+"此磁盘上原先已挂载的卷现在处于卸载状态。"
+
+#: src/image_sheet.rs:127
+#: src/jobs.rs:134
+#: src/sectors.rs:105
+#: src/tool_sheets.rs:89
+#: src/tool_sheets.rs:581
+msgid "Esperando autorización…"
+msgstr "正在等待授权…"
+
+#: src/image_sheet.rs:182
+#: src/image_sheet.rs:301
+msgid "El disco de destino ha cambiado o se ha desconectado. Vuelve a elegirlo."
+msgstr "目标磁盘已更改或已断开连接。请重新选择。"
+
+#: src/image_sheet.rs:229
+msgid "Guarda en un archivo una copia exacta de esta partición ({size}). Contiene solo la partición, no el disco entero ni su tabla de particiones."
+msgstr "将此分区（{size}）的精确副本保存到文件。其中只包含该分区，不包含整个磁盘及其分区表。"
+
+#: src/image_sheet.rs:231
+msgid "Guarda en un archivo una copia exacta del disco entero ({size}). Sirve como copia de seguridad o para restaurarla después en otro disco."
+msgstr "将整个磁盘（{size}）的精确副本保存到文件。可用作备份，也可以日后还原到其他磁盘。"
+
+#: src/image_sheet.rs:233
+msgid "Crear una imagen de «{name}»"
+msgstr "创建“{name}”的映像"
+
+#: src/image_sheet.rs:234
+msgid "Guardar en"
+msgstr "保存到"
+
+#: src/image_sheet.rs:235
+#: src/image_sheet.rs:250
+msgid "Ningún archivo elegido"
+msgstr "未选择文件"
+
+#: src/image_sheet.rs:236
+#: src/image_sheet.rs:251
+msgid "Elegir…"
+msgstr "选择…"
+
+#: src/image_sheet.rs:238
+msgid "Guardar la imagen de disco"
+msgstr "保存磁盘映像"
+
+#: src/image_sheet.rs:248
+msgid "Restaurar una imagen en «{name}»"
+msgstr "将映像还原到“{name}”"
+
+#: src/image_sheet.rs:248
+msgid "El contenido actual del disco ({size}) se sustituirá por el de la imagen. Esta acción no se puede deshacer."
+msgstr "磁盘上现有的内容（{size}）将被映像的内容取代。此操作无法撤销。"
+
+#: src/image_sheet.rs:249
+msgid "Imagen"
+msgstr "映像"
+
+#: src/image_sheet.rs:252
+msgid "Imagen que restaurar"
+msgstr "要还原的映像"
+
+#: src/image_sheet.rs:252
+#: src/sheets.rs:112
+#: src/sheets.rs:124
+msgid "Todos los archivos"
+msgstr "所有文件"
+
+#: src/image_sheet.rs:264
+msgid "{size} (el disco tiene {disk_size})"
+msgstr "{size}（磁盘容量为 {disk_size}）"
+
+#: src/image_sheet.rs:272
+#: src/image_sheet.rs:306
+msgid "Verificar la copia al terminar"
+msgstr "完成后校验副本"
+
+#: src/image_sheet.rs:276
+msgid "Clonar «{name}»"
+msgstr "克隆“{name}”"
+
+#: src/image_sheet.rs:276
+msgid "Copia el disco entero, sector a sector, en otro disco. Todo lo que haya en el disco de destino se perderá."
+msgstr "将整个磁盘逐扇区复制到另一个磁盘。目标磁盘上的所有内容都将丢失。"
+
+#: src/image_sheet.rs:278
+msgid "Destino"
+msgstr "目标"
+
+#: src/image_sheet.rs:279
+msgid "Elige un disco"
+msgstr "选择磁盘"
+
+#: src/image_sheet.rs:321
+#: src/sheets.rs:708
+msgid "Restaurar"
+msgstr "还原"
+
+#: src/image_sheet.rs:322
+msgid "Clonar"
+msgstr "克隆"
+
+#: src/image_sheet.rs:337
+msgid "Creando la imagen"
+msgstr "正在创建映像"
+
+#: src/image_sheet.rs:338
+msgid "Restaurando la imagen"
+msgstr "正在还原映像"
+
+#: src/image_sheet.rs:339
+msgid "Clonando el disco"
+msgstr "正在克隆磁盘"
+
+#: src/image_sheet.rs:348
+msgid "Verificando · {done} de {total}"
+msgstr "正在校验 · {done} / {total}"
+
+#: src/image_sheet.rs:350
+#: src/tool_sheets.rs:424
+msgid "{done} de {total}"
+msgstr "{done} / {total}"
+
+#: src/image_sheet.rs:356
+msgid "{speed} MB/s · quedan {time}"
+msgstr "{speed} MB/s · 剩余 {time}"
+
+#: src/image_sheet.rs:376
+msgid "La imagen incompleta se ha borrado."
+msgstr "未完成的映像已删除。"
+
+#: src/image_sheet.rs:376
+msgid "El disco de destino ha quedado a medias: su contenido no es válido."
+msgstr "目标磁盘只写入了一部分：其内容无效。"
+
+#: src/image_sheet.rs:381
+#: nucleo/src/imaging.rs:317
+msgid "Terminado"
+msgstr "已完成"
+
+#: src/image_sheet.rs:381
+msgid "La copia se ha completado."
+msgstr "复制已完成。"
+
+#: src/image_sheet.rs:385
+#: src/sheets.rs:726
+msgid "Aceptar"
+msgstr "好"
+
+#: src/jobs.rs:40
+msgid "No se pudo localizar el programa: {error}"
+msgstr "找不到程序：{error}"
+
+#: src/jobs.rs:55
+msgid "No se pudo iniciar el proceso auxiliar."
+msgstr "无法启动辅助进程。"
+
+#: src/jobs.rs:140
+#: nucleo/src/imaging.rs:302
+msgid "Preparando…"
+msgstr "正在准备…"
+
+#: src/main.rs:44
+msgid ""
+"{name} {version} — utilidad de discos\n"
+"\n"
+"Uso: disknova [opciones] [imagen]\n"
+"\n"
+"  imagen       Archivo de imagen de disco que se abre al arrancar\n"
+"  --demo       Muestra discos de demostración (no toca ningún disco real)\n"
+"  --version    Muestra la versión\n"
+"  --help       Muestra esta ayuda"
+msgstr ""
+"{name} {version} — 磁盘工具\n"
+"\n"
+"用法：disknova [选项] [映像]\n"
+"\n"
+"  映像         启动时打开的磁盘映像文件\n"
+"  --demo       显示演示磁盘（不会改动任何真实磁盘）\n"
+"  --version    显示版本\n"
+"  --help       显示此帮助"
+
+#: src/overview.rs:13
+msgid "Sí"
+msgstr "是"
+
+#: src/overview.rs:13
+msgid "No"
+msgstr "否"
+
+#: src/overview.rs:27
+msgid "{size} ({count} bytes)"
+msgstr "{size}（{count} 字节）"
+
+#: src/overview.rs:41
+msgid "Disco de demostración. Sirve para probar la aplicación: ninguna operación lo modifica."
+msgstr "演示磁盘。用于试用本应用：任何操作都不会修改它。"
+
+#: src/overview.rs:59
+#: src/overview.rs:152
+msgid "Espacio libre"
+msgstr "可用空间"
+
+#: src/overview.rs:59
+msgid "{size} sin asignar en {disk}"
+msgstr "{disk} 上有 {size} 未分配"
+
+#: src/overview.rs:76
+msgid "En uso por el sistema"
+msgstr "系统正在使用"
+
+#: src/overview.rs:76
+msgid "Contiene el sistema que está en marcha: no se puede borrar ni desmontar desde aquí."
+msgstr "包含正在运行的系统：无法在此抹掉或卸载。"
+
+#: src/overview.rs:80
+msgid "Montado"
+msgstr "已挂载"
+
+#: src/overview.rs:84
+#: src/overview.rs:336
+msgid "Solo lectura"
+msgstr "只读"
+
+#: src/overview.rs:87
+#: src/overview.rs:335
+msgid "Externo"
+msgstr "外置"
+
+#: src/overview.rs:112
+#: nucleo/src/model.rs:26
+msgid "Sin tabla de particiones"
+msgstr "无分区表"
+
+#: src/overview.rs:147
+#: src/overview.rs:264
+msgid "Libre"
+msgstr "可用"
+
+#: src/overview.rs:152
+msgid "Espacio libre (zona lógica)"
+msgstr "可用空间（逻辑区域）"
+
+#: src/overview.rs:255
+#: src/overview.rs:323
+msgid "Capacidad"
+msgstr "容量"
+
+#: src/overview.rs:257
+msgid "{percent} % usado"
+msgstr "已使用 {percent}%"
+
+#: src/overview.rs:264
+msgid "Usado"
+msgstr "已用"
+
+#: src/overview.rs:264
+msgid "Total"
+msgstr "总计"
+
+#: src/overview.rs:317
+#: src/overview.rs:360
+#: src/overview.rs:392
+msgid "Dispositivo"
+msgstr "设备"
+
+#: src/overview.rs:318
+msgid "Modelo"
+msgstr "型号"
+
+#: src/overview.rs:319
+msgid "Número de serie"
+msgstr "序列号"
+
+#: src/overview.rs:320
+msgid "Firmware"
+msgstr "固件"
+
+#: src/overview.rs:321
+msgid "Conexión"
+msgstr "连接方式"
+
+#: src/overview.rs:322
+msgid "Tipo"
+msgstr "类型"
+
+#: src/overview.rs:322
+#: nucleo/src/model.rs:49
+#: nucleo/src/model.rs:312
+msgid "Imagen de disco"
+msgstr "磁盘映像"
+
+#: src/overview.rs:322
+msgid "Disco duro (HDD)"
+msgstr "机械硬盘 (HDD)"
+
+#: src/overview.rs:322
+msgid "Estado sólido (SSD)"
+msgstr "固态硬盘 (SSD)"
+
+#: src/overview.rs:324
+#: src/sheets.rs:112
+msgid "Tabla de particiones"
+msgstr "分区表"
+
+#: src/overview.rs:327
+msgid "Particiones"
+msgstr "分区"
+
+#: src/overview.rs:328
+msgid "Sin asignar"
+msgstr "未分配"
+
+#: src/overview.rs:330
+#: src/overview.rs:361
+msgid "Sistema de archivos"
+msgstr "文件系统"
+
+#: src/overview.rs:332
+#: src/overview.rs:363
+msgid "Montado en"
+msgstr "挂载于"
+
+#: src/overview.rs:334
+msgid "Tamaño de sector"
+msgstr "扇区大小"
+
+#: src/overview.rs:334
+msgid "{size} bytes"
+msgstr "{size} 字节"
+
+#: src/overview.rs:334
+msgid "{size} bytes (físico {physical})"
+msgstr "{size} 字节（物理 {physical}）"
+
+#: src/overview.rs:338
+msgid "Archivo de imagen"
+msgstr "映像文件"
+
+#: src/overview.rs:340
+msgid "Información del disco"
+msgstr "磁盘信息"
+
+#: src/overview.rs:349
+msgid "Monta el volumen para ver cuánto espacio tiene ocupado."
+msgstr "挂载此卷即可查看已用空间。"
+
+#: src/overview.rs:363
+msgid "Intercambio activo"
+msgstr "交换空间已启用"
+
+#: src/overview.rs:365
+msgid "Tipo de partición"
+msgstr "分区类型"
+
+#: src/overview.rs:366
+msgid "Nombre de la partición"
+msgstr "分区名称"
+
+#: src/overview.rs:367
+msgid "Número"
+msgstr "编号"
+
+#: src/overview.rs:368
+msgid "{number} (lógica)"
+msgstr "{number}（逻辑）"
+
+#: src/overview.rs:369
+msgid "{number} (extendida)"
+msgstr "{number}（扩展）"
+
+#: src/overview.rs:370
+msgid "{number} (primaria)"
+msgstr "{number}（主）"
+
+#: src/overview.rs:373
+#: src/overview.rs:433
+msgid "Inicio"
+msgstr "起始"
+
+#: src/overview.rs:373
+#: src/overview.rs:374
+#: src/overview.rs:433
+#: src/overview.rs:434
+msgid "{size} (sector {sector})"
+msgstr "{size}（扇区 {sector}）"
+
+#: src/overview.rs:374
+#: src/overview.rs:434
+msgid "Fin"
+msgstr "结束"
+
+#: src/overview.rs:376
+msgid "UUID de la partición"
+msgstr "分区 UUID"
+
+#: src/overview.rs:379
+#: nucleo/src/model.rs:205
+msgid "Arranque"
+msgstr "启动"
+
+#: src/overview.rs:381
+msgid "Información del volumen"
+msgstr "卷信息"
+
+#: src/overview.rs:385
+msgid "Contiene"
+msgstr "包含"
+
+#: src/overview.rs:389
+msgid "Volumen cifrado abierto"
+msgstr "已打开的加密卷"
+
+#: src/overview.rs:390
+msgid "Volumen lógico LVM"
+msgstr "LVM 逻辑卷"
+
+#: src/overview.rs:396
+msgid "{size} · {fs} · montado en {path}"
+msgstr "{size} · {fs} · 挂载于 {path}"
+
+#: src/overview.rs:411
+msgid "Espacio sin asignar"
+msgstr "未分配空间"
+
+#: src/overview.rs:412
+msgid "Puedes crear aquí una partición nueva o ampliar la partición anterior."
+msgstr "可以在此新建分区，或扩大前一个分区。"
+
+#: src/overview.rs:435
+msgid "Zona"
+msgstr "区域"
+
+#: src/overview.rs:435
+msgid "Dentro de la partición extendida"
+msgstr "位于扩展分区内"
+
+#: src/overview.rs:435
+msgid "Primaria"
+msgstr "主分区"
+
+#: src/overview.rs:437
+msgid "Información del hueco"
+msgstr "可用空间信息"
+
+#: src/sectors.rs:97
+msgid "Visor de sectores"
+msgstr "扇区查看器"
+
+#: src/sectors.rs:98
+msgid "Muestra el contenido en bruto de «{name}», byte a byte. Solo lectura."
+msgstr "逐字节显示“{name}”的原始内容。只读。"
+
+#: src/sectors.rs:108
+msgid "Leer sectores"
+msgstr "读取扇区"
+
+#: src/sectors.rs:170
+msgid "Primer sector"
+msgstr "第一个扇区"
+
+#: src/sectors.rs:173
+msgid "Sector anterior (Re Pág)"
+msgstr "上一个扇区 (Page Up)"
+
+#: src/sectors.rs:176
+msgid "Sector siguiente (Av Pág)"
+msgstr "下一个扇区 (Page Down)"
+
+#: src/sectors.rs:179
+msgid "Último sector"
+msgstr "最后一个扇区"
+
+#: src/sectors.rs:183
+msgid "Sector {number}"
+msgstr "扇区 {number}"
+
+#: src/sectors.rs:184
+msgid "de {total} · {size} bytes · desplazamiento {offset}"
+msgstr "共 {total} 个 · {size} 字节 · 偏移量 {offset}"
+
+#: src/sectors.rs:187
+msgid "Ir"
+msgstr "前往"
+
+#: src/sectors.rs:188
+msgid "Nº de sector"
+msgstr "扇区号"
+
+#: src/sectors.rs:195
+msgid "El último sector es el {number}."
+msgstr "最后一个扇区是 {number}。"
+
+#: src/sectors.rs:196
+msgid "Escribe un número de sector (decimal, o hexadecimal con 0x)."
+msgstr "请输入扇区号（十进制，或以 0x 开头的十六进制）。"
+
+#: src/sectors.rs:226
+msgid "Leyendo…"
+msgstr "正在读取…"
+
+#: src/sheets.rs:112
+msgid "Copia de la tabla de particiones"
+msgstr "分区表备份"
+
+#: src/sheets.rs:122
+msgid "Abrir imagen de disco"
+msgstr "打开磁盘映像"
+
+#: src/sheets.rs:133
+msgid "Guardar la tabla de particiones"
+msgstr "保存分区表"
+
+#: src/sheets.rs:137
+msgid "Guardando la tabla de particiones…"
+msgstr "正在保存分区表…"
+
+#: src/sheets.rs:161
+msgid "Hecho"
+msgstr "完成"
+
+#: src/sheets.rs:163
+msgid "Operación terminada"
+msgstr "操作已完成"
+
+#: src/sheets.rs:205
+msgid "El disco ha cambiado o se ha desconectado: la acción se ha cancelado."
+msgstr "磁盘已更改或已断开连接：操作已取消。"
+
+#: src/sheets.rs:264
+msgid "No se puede hacer"
+msgstr "无法执行"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Ocultar detalles"
+msgstr "隐藏详细信息"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Mostrar detalles"
+msgstr "显示详细信息"
+
+#: src/sheets.rs:314
+msgid "No desconectes el disco ni cierres la aplicación."
+msgstr "请勿断开磁盘或关闭应用。"
+
+#: src/sheets.rs:426
+msgid "El formato habitual de Linux. No se lee desde Windows ni macOS."
+msgstr "Linux 的常用格式。Windows 和 macOS 无法读取。"
+
+#: src/sheets.rs:427
+msgid "Compatible con casi todo. Los archivos no pueden pasar de 4 GB."
+msgstr "几乎兼容所有系统。单个文件不能超过 4 GB。"
+
+#: src/sheets.rs:428
+msgid "Para memorias y discos externos: funciona en Linux, Windows y macOS."
+msgstr "适合 U 盘和外置磁盘：Linux、Windows 和 macOS 均可使用。"
+
+#: src/sheets.rs:429
+msgid "El formato de Windows. Linux lo lee y escribe."
+msgstr "Windows 的格式。Linux 可以读写。"
+
+#: src/sheets.rs:430
+msgid "Formato moderno de Linux con instantáneas y compresión."
+msgstr "Linux 的新式格式，支持快照和压缩。"
+
+#: src/sheets.rs:431
+msgid "Formato de Linux pensado para archivos muy grandes."
+msgstr "为超大文件设计的 Linux 格式。"
+
+#: src/sheets.rs:432
+msgid "Memoria de intercambio para Linux."
+msgstr "Linux 的交换空间。"
+
+#: src/sheets.rs:433
+msgid "Se crea la partición vacía, sin formato."
+msgstr "创建不带格式的空分区。"
+
+#: src/sheets.rs:444
+msgid "Sin nombre"
+msgstr "未命名"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} carácter"
+msgstr "最多 {n} 个字符"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} caracteres"
+msgstr "最多 {n} 个字符"
+
+#: src/sheets.rs:491
+msgid "Mínimo {size}"
+msgstr "最小 {size}"
+
+#: src/sheets.rs:492
+msgid "Máximo {size}"
+msgstr "最大 {size}"
+
+#: src/sheets.rs:506
+msgid "¿Borrar «{name}»?"
+msgstr "要抹掉“{name}”吗？"
+
+#: src/sheets.rs:506
+msgid "Se eliminarán todas las particiones y todos los datos del disco ({size}). Esta acción no se puede deshacer."
+msgstr "磁盘（{size}）上的所有分区和所有数据都将被删除。此操作无法撤销。"
+
+#: src/sheets.rs:508
+#: src/sheets.rs:542
+#: src/sheets.rs:565
+msgid "Formato"
+msgstr "格式"
+
+#: src/sheets.rs:511
+msgid "El disco queda vacío: solo con la tabla de particiones, sin ninguna partición."
+msgstr "磁盘将变为空盘：只有分区表，没有任何分区。"
+
+#: src/sheets.rs:514
+msgid "Esquema"
+msgstr "方案"
+
+#: src/sheets.rs:521
+msgid "GPT es el esquema actual: recomendado salvo para equipos muy antiguos."
+msgstr "GPT 是现行方案：除非是很旧的电脑，否则建议使用。"
+
+#: src/sheets.rs:521
+msgid "MBR solo hace falta para equipos antiguos; admite hasta 2 TB."
+msgstr "只有旧电脑才需要 MBR；最大支持 2 TB。"
+
+#: src/sheets.rs:528
+msgid "Borrar"
+msgstr "抹掉"
+
+#: src/sheets.rs:540
+msgid "Se creará en el espacio libre de «{name}» ({size} disponibles)."
+msgstr "将创建在“{name}”的可用空间中（{size} 可用）。"
+
+#: src/sheets.rs:563
+msgid "¿Formatear «{name}»?"
+msgstr "要格式化“{name}”吗？"
+
+#: src/sheets.rs:563
+msgid "Se borrará todo su contenido. Las demás particiones del disco no se tocan. Esta acción no se puede deshacer."
+msgstr "其中的所有内容都将被清除。磁盘上的其他分区不受影响。此操作无法撤销。"
+
+#: src/sheets.rs:573
+msgid "No hay ningún formato disponible: faltan los programas que los crean. Pasa el ratón por cada formato de la lista para ver cuál instalar."
+msgstr "没有可用的格式：缺少创建它们的程序。将鼠标悬停在列表中的各个格式上，可查看需要安装的程序。"
+
+#: src/sheets.rs:592
+msgid "Redimensionar «{name}»"
+msgstr "调整“{name}”的大小"
+
+#: src/sheets.rs:592
+msgid "Cambia el tamaño conservando los datos. Conviene tener una copia de seguridad antes de reducir una partición."
+msgstr "更改大小并保留数据。缩小分区之前，最好先做一份备份。"
+
+#: src/sheets.rs:608
+msgid "Tamaño nuevo"
+msgstr "新大小"
+
+#: src/sheets.rs:609
+msgid "Tamaño actual"
+msgstr "当前大小"
+
+#: src/sheets.rs:612
+msgid "{size} · {used} ocupados"
+msgstr "{size} · 已用 {used}"
+
+#: src/sheets.rs:623
+msgid "Reducir mueve datos y puede tardar. No interrumpas la operación."
+msgstr "缩小时需要移动数据，可能耗时较长。请勿中断操作。"
+
+#: src/sheets.rs:638
+msgid "Esta partición no tiene formato: el nombre se guarda en la tabla de particiones del disco."
+msgstr "此分区没有格式：名称将保存在磁盘的分区表中。"
+
+#: src/sheets.rs:640
+msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador de archivos."
+msgstr "名称即卷在文件管理器中显示的卷标。"
+
+#: src/sheets.rs:675
+msgid "Primeros auxilios para «{name}»"
+msgstr "“{name}”的急救"
+
+#: src/sheets.rs:675
+msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
+msgstr "检查文件系统是否有错误。检查不会修改任何内容；修复会纠正发现的错误。"
+
+#: src/sheets.rs:682
+msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
+msgstr "修复前需要卸载该卷，这一步会自动完成。"
+
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "检查"
+
+#: src/sheets.rs:691
+msgid "Reparar"
+msgstr "修复"
+
+#: src/sheets.rs:703
+msgid "¿Restaurar la tabla de particiones?"
+msgstr "要还原分区表吗？"
+
+#: src/sheets.rs:703
+msgid "Se sustituirá la tabla de «{name}» por la guardada en {file}. Los datos no se mueven: si las particiones ya no están donde dice la copia, dejarán de ser accesibles."
+msgstr "“{name}”的分区表将被替换为 {file} 中保存的分区表。数据不会移动：如果分区已不在备份所记录的位置，将无法再访问。"
+
+#: src/sheets.rs:737
+msgid "En la pestaña Archivos, los atajos de discos y particiones no actúan."
+msgstr "在“文件”标签页中，磁盘和分区的快捷键不起作用。"
+
+#: src/sheets.rs:741
+msgid "Actualizar la lista de discos"
+msgstr "刷新磁盘列表"
+
+#: src/sheets.rs:742
+msgid "Abrir una imagen de disco"
+msgstr "打开磁盘映像"
+
+#: src/sheets.rs:743
+msgid "Crear imagen del disco o de la partición seleccionada"
+msgstr "为所选磁盘或分区创建映像"
+
+#: src/sheets.rs:744
+msgid "Expulsar el disco o desconectar la imagen"
+msgstr "弹出磁盘或断开映像"
+
+#: src/sheets.rs:745
+msgid "Nueva partición (en Archivos, nueva carpeta)"
+msgstr "新建分区（在“文件”中为新建文件夹）"
+
+#: src/sheets.rs:749
+msgid "Eliminar la partición (en Archivos, lo seleccionado)"
+msgstr "删除分区（在“文件”中为删除所选项目）"
+
+#: src/sheets.rs:750
+msgid "Montar o desmontar"
+msgstr "挂载或卸载"
+
+#: src/sheets.rs:752
+msgid "Resumen, Uso del espacio, Sectores y Archivos"
+msgstr "概览、空间占用、扇区和文件"
+
+#: src/sheets.rs:753
+msgid "Arriba · Abajo"
+msgstr "↑ · ↓"
+
+#: src/sheets.rs:753
+msgid "Recorrer discos y particiones (en Archivos, la lista)"
+msgstr "在磁盘和分区间移动（在“文件”中为列表）"
+
+#: src/sheets.rs:754
+msgid "En Archivos, pasar al otro panel"
+msgstr "在“文件”中切换到另一个面板"
+
+#: src/sheets.rs:755
+msgid "Intro · Retroceso"
+msgstr "Enter · Backspace"
+
+#: src/sheets.rs:755
+msgid "En Archivos, entrar en la carpeta o subir un nivel"
+msgstr "在“文件”中进入文件夹或返回上一级"
+
+#: src/sheets.rs:756
+msgid "En Archivos, seleccionar todo"
+msgstr "在“文件”中全选"
+
+#: src/sheets.rs:757
+msgid "Re Pág · Av Pág"
+msgstr "Page Up · Page Down"
+
+#: src/sheets.rs:757
+msgid "Sector anterior o siguiente"
+msgstr "上一个或下一个扇区"
+
+#: src/sheets.rs:758
+msgid "Cerrar la hoja abierta"
+msgstr "关闭打开的对话框"
+
+#: src/sheets.rs:759
+msgid "Ver esta lista de atajos"
+msgstr "查看此快捷键列表"
+
+#: src/sheets.rs:779
+#: src/sheets.rs:807
+#: src/tool_sheets.rs:197
+#: src/tool_sheets.rs:445
+#: src/tool_sheets.rs:569
+msgid "Cerrar"
+msgstr "关闭"
+
+#: src/sheets.rs:799
+msgid "Versión {version}"
+msgstr "版本 {version}"
+
+#: src/sheets.rs:801
+msgid "Utilidad de discos para Linux: particiones, formato, imágenes de disco, diagnóstico y recuperación de archivos."
+msgstr "Linux 磁盘工具：分区、格式化、磁盘映像、诊断和文件恢复。"
+
+#: src/sheets.rs:803
+msgid "Creado por Rafael Salas"
+msgstr "作者：Rafael Salas"
+
+#: src/sheets.rs:804
+msgid "Software libre bajo licencia MIT"
+msgstr "自由软件，采用 MIT 许可证"
+
+#: src/sheets.rs:805
+msgid "No se conecta a Internet ni envía ningún dato."
+msgstr "不连接互联网，也不发送任何数据。"
+
+#: src/theme.rs:12
+msgid "Violeta"
+msgstr "紫色"
+
+#: src/theme.rs:13
+msgid "Azul"
+msgstr "蓝色"
+
+#: src/theme.rs:14
+msgid "Turquesa"
+msgstr "青绿色"
+
+#: src/theme.rs:15
+msgid "Verde"
+msgstr "绿色"
+
+#: src/theme.rs:16
+msgid "Naranja"
+msgstr "橙色"
+
+#: src/theme.rs:17
+msgid "Rosa"
+msgstr "粉色"
+
+#: src/tool_sheets.rs:78
+msgid "Para leer el estado de salud hace falta el programa «smartctl». {hint}"
+msgstr "读取健康状态需要“smartctl”程序。{hint}"
+
+#: src/tool_sheets.rs:226
+msgid "Estado de salud de «{name}»"
+msgstr "“{name}”的健康状态"
+
+#: src/tool_sheets.rs:226
+msgid "Leyendo el autodiagnóstico del disco…"
+msgstr "正在读取磁盘的自检信息…"
+
+#: src/tool_sheets.rs:239
+msgid "No se ha podido leer el estado de salud"
+msgstr "无法读取健康状态"
+
+#: src/tool_sheets.rs:243
+msgid "«{name}» no informa de su estado"
+msgstr "“{name}”未报告自身状态"
+
+#: src/tool_sheets.rs:248
+msgid "Buen estado: «{name}»"
+msgstr "状态良好：“{name}”"
+
+#: src/tool_sheets.rs:249
+msgid "El disco avisa de un fallo: «{name}»"
+msgstr "磁盘报告故障：“{name}”"
+
+#: src/tool_sheets.rs:250
+msgid "Estado de salud: «{name}»"
+msgstr "健康状态：“{name}”"
+
+#: src/tool_sheets.rs:256
+#: nucleo/src/tools.rs:2749
+#: nucleo/src/tools.rs:2872
+#: nucleo/src/tools.rs:2966
+msgid "Temperatura"
+msgstr "温度"
+
+#: src/tool_sheets.rs:259
+msgid "Encendido"
+msgstr "通电时间"
+
+#: src/tool_sheets.rs:259
+msgid "{n} día"
+msgstr "{n} 天"
+
+#: src/tool_sheets.rs:259
+msgid "{n} días"
+msgstr "{n} 天"
+
+#: src/tool_sheets.rs:262
+msgid "Arranques"
+msgstr "通电次数"
+
+#: src/tool_sheets.rs:265
+#: nucleo/src/tools.rs:2873
+msgid "Desgaste"
+msgstr "磨损"
+
+#: src/tool_sheets.rs:268
+msgid "Escrito"
+msgstr "已写入"
+
+#: src/tool_sheets.rs:271
+msgid "Leído"
+msgstr "已读取"
+
+#: src/tool_sheets.rs:274
+#: nucleo/src/tools.rs:2730
+msgid "Sectores reasignados"
+msgstr "重新分配的扇区"
+
+#: src/tool_sheets.rs:277
+msgid "Sectores pendientes"
+msgstr "待处理的扇区"
+
+#: src/tool_sheets.rs:281
+msgid "Todos los atributos"
+msgstr "所有属性"
+
+#: src/tool_sheets.rs:301
+msgid "No se ha podido medir la velocidad"
+msgstr "无法测量速度"
+
+#: src/tool_sheets.rs:304
+msgid "Velocidad de lectura de «{name}»"
+msgstr "“{name}”的读取速度"
+
+#: src/tool_sheets.rs:304
+msgid "Prueba terminada. Solo se ha leído: no se ha escrito nada en el disco."
+msgstr "测试已完成。只进行了读取：没有向磁盘写入任何内容。"
+
+#: src/tool_sheets.rs:311
+msgid "Secuencial (1 MB)"
+msgstr "顺序 (1 MB)"
+
+#: src/tool_sheets.rs:312
+msgid "Aleatoria (4 KB)"
+msgstr "随机 (4 KB)"
+
+#: src/tool_sheets.rs:313
+msgid "Operaciones"
+msgstr "操作数"
+
+#: src/tool_sheets.rs:316
+msgid "No se ha podido evitar la caché del sistema: las cifras pueden salir más altas que las reales."
+msgstr "未能绕过系统缓存：数值可能高于实际速度。"
+
+#: src/tool_sheets.rs:339
+msgid "No se ha podido explorar la superficie"
+msgstr "无法扫描表面"
+
+#: src/tool_sheets.rs:344
+msgid "Leyendo todo el disco para localizar zonas lentas o ilegibles. {done} de {total} · {speed} MB/s"
+msgstr "正在读取整个磁盘，以查找读取缓慢或无法读取的区域。{done} / {total} · {speed} MB/s"
+
+#: src/tool_sheets.rs:348
+msgid "Se ha encontrado {n} sector ilegible. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "发现 {n} 个无法读取的扇区。建议尽快将数据复制到其他磁盘。"
+
+#: src/tool_sheets.rs:349
+msgid "Se han encontrado {n} sectores ilegibles. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "发现 {n} 个无法读取的扇区。建议尽快将数据复制到其他磁盘。"
+
+#: src/tool_sheets.rs:352
+msgid "Exploración detenida al {percent} %. En la parte leída no hay sectores ilegibles."
+msgstr "扫描在 {percent}% 处停止。已读取的部分没有无法读取的扇区。"
+
+#: src/tool_sheets.rs:354
+msgid "No se ha encontrado ningún sector ilegible."
+msgstr "未发现无法读取的扇区。"
+
+#: src/tool_sheets.rs:363
+msgid "Superficie de «{name}»"
+msgstr "“{name}”的表面"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloque lento"
+msgstr "· {n} 个慢速块"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloques lentos"
+msgstr "· {n} 个慢速块"
+
+#: src/tool_sheets.rs:403
+msgid "Sectores ilegibles (de {size} bytes): {list} y {extra} más"
+msgstr "无法读取的扇区（每个 {size} 字节）：{list} 及其他 {extra} 个"
+
+#: src/tool_sheets.rs:405
+msgid "Sectores ilegibles (de {size} bytes): {list}"
+msgstr "无法读取的扇区（每个 {size} 字节）：{list}"
+
+#: src/tool_sheets.rs:424
+msgid "Guardando los archivos recuperados"
+msgstr "正在保存恢复的文件"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivo guardado"
+msgstr "已保存 {n} 个文件"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivos guardados"
+msgstr "已保存 {n} 个文件"
+
+#: src/tool_sheets.rs:431
+msgid "Están en {path}."
+msgstr "位于 {path}。"
+
+#: src/tool_sheets.rs:438
+msgid "No se han podido guardar los archivos"
+msgstr "无法保存文件"
+
+#: src/tool_sheets.rs:453
+msgid "Volver a la lista"
+msgstr "返回列表"
+
+#: src/tool_sheets.rs:464
+msgid "Recuperar archivos de «{name}»"
+msgstr "从“{name}”恢复文件"
+
+#: src/tool_sheets.rs:464
+msgid "Busca en todo el volumen archivos borrados reconociéndolos por su contenido. No se recuperan los nombres ni las carpetas originales, y un archivo que estuviera fragmentado puede salir incompleto."
+msgstr "在整个卷中搜索已删除的文件，并根据内容识别它们。原来的文件名和文件夹无法恢复，有碎片的文件可能恢复不完整。"
+
+#: src/tool_sheets.rs:465
+msgid "Tipos que buscar"
+msgstr "要搜索的类型"
+
+#: src/tool_sheets.rs:481
+msgid "Buscar"
+msgstr "搜索"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivo encontrado"
+msgstr "{done} / {total} · 已找到 {n} 个文件"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivos encontrados"
+msgstr "{done} / {total} · 已找到 {n} 个文件"
+
+#: src/tool_sheets.rs:498
+msgid "Buscando en «{name}»"
+msgstr "正在搜索“{name}”"
+
+#: src/tool_sheets.rs:506
+msgid "No se ha podido buscar"
+msgstr "无法搜索"
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivo encontrado."
+msgstr "找到 {n} 个文件。"
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivos encontrados."
+msgstr "找到 {n} 个文件。"
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloque no se ha podido leer."
+msgstr "{text}有 {n} 个块无法读取。"
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloques no se han podido leer."
+msgstr "{text}有 {n} 个块无法读取。"
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivo recuperable"
+msgstr "{n} 个可恢复的文件"
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivos recuperables"
+msgstr "{n} 个可恢复的文件"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivo · {size}"
+msgstr "{n} 个文件 · {size}"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivos · {size}"
+msgstr "{n} 个文件 · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivo · {size}"
+msgstr "已选择：{n} 个文件 · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivos · {size}"
+msgstr "已选择：{n} 个文件 · {size}"
+
+#: src/tool_sheets.rs:566
+msgid "Guardar en…"
+msgstr "保存到…"
+
+#: src/tool_sheets.rs:606
+msgid "Carpeta donde guardar los archivos recuperados"
+msgstr "用于保存恢复文件的文件夹"
+
+#: src/tool_sheets.rs:612
+msgid "El disco ya no está abierto. Repite la búsqueda."
+msgstr "磁盘已不再处于打开状态。请重新搜索。"
+
+#: src/usage_view.rs:131
+msgid "¿Qué ocupa el espacio?"
+msgstr "空间被什么占用了？"
+
+#: src/usage_view.rs:132
+msgid "Analiza {path} para ver el tamaño de cada carpeta."
+msgstr "分析 {path}，查看每个文件夹的大小。"
+
+#: src/usage_view.rs:134
+msgid "Analizar"
+msgstr "分析"
+
+#: src/usage_view.rs:140
+msgid "Selecciona un volumen montado"
+msgstr "请选择一个已挂载的卷"
+
+#: src/usage_view.rs:141
+msgid "El análisis recorre las carpetas del volumen, así que tiene que estar montado."
+msgstr "分析需要遍历卷中的文件夹，因此卷必须已挂载。"
+
+#: src/usage_view.rs:148
+msgid "Elegir una carpeta…"
+msgstr "选择文件夹…"
+
+#: src/usage_view.rs:149
+msgid "Carpeta que analizar"
+msgstr "要分析的文件夹"
+
+#: src/usage_view.rs:164
+msgid "Analizando…"
+msgstr "正在分析…"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivo"
+msgstr "{n} 个文件"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivos"
+msgstr "{n} 个文件"
+
+#: src/usage_view.rs:168
+msgid "{n} carpeta"
+msgstr "{n} 个文件夹"
+
+#: src/usage_view.rs:168
+msgid "{n} carpetas"
+msgstr "{n} 个文件夹"
+
+#: src/usage_view.rs:225
+msgid "{size} · {files} · análisis parcial"
+msgstr "{size} · {files} · 部分分析"
+
+#: src/usage_view.rs:227
+msgid "{size} · {files} · {errors} sin permiso"
+msgstr "{size} · {files} · {errors} 个无权限"
+
+#: src/usage_view.rs:280
+msgid "Analizar de nuevo"
+msgstr "重新分析"
+
+#: src/usage_view.rs:286
+msgid "Abrir esta carpeta en el explorador de archivos"
+msgstr "在文件管理器中打开此文件夹"
+
+#: src/usage_view.rs:289
+msgid "Subir un nivel"
+msgstr "返回上一级"
+
+#: src/usage_view.rs:292
+msgid "Cerrar el análisis"
+msgstr "关闭分析"
+
+#: src/usage_view.rs:340
+msgid "Archivos de esta carpeta"
+msgstr "此文件夹中的文件"
+
+#: src/usage_view.rs:341
+msgid "Otras carpetas"
+msgstr "其他文件夹"
+
+#: src/usage_view.rs:391
+msgid "Carpetas"
+msgstr "文件夹"
+
+#: src/usage_view.rs:391
+msgid "Grandes"
+msgstr "大文件"
+
+#: src/usage_view.rs:391
+msgid "Tipos"
+msgstr "类型"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivo más pequeño"
+msgstr "…以及 {n} 个更小的文件"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivos más pequeños"
+msgstr "…以及 {n} 个更小的文件"
+
+#: src/usage_view.rs:434
+msgid "Pulsa para abrir su carpeta"
+msgstr "点击以打开其所在文件夹"
+
+#: src/usage_view.rs:439
+msgid "No hay archivos"
+msgstr "没有文件"
+
+#: src/usage_view.rs:445
+msgid "Sin extensión"
+msgstr "无扩展名"
+
+#: nucleo/src/files.rs:63
+#: nucleo/src/tools.rs:329
+msgid "Se ha producido un error interno y la tarea no ha podido terminar."
+msgstr "发生内部错误，任务未能完成。"
+
+#: nucleo/src/files.rs:94
+#: nucleo/src/imaging.rs:1061
+msgid "La carpeta «{dir}» no existe."
+msgstr "文件夹“{dir}”不存在。"
+
+#: nucleo/src/files.rs:95
+msgid "No tienes permiso para ver la carpeta «{dir}»."
+msgstr "你没有权限查看文件夹“{dir}”。"
+
+#: nucleo/src/files.rs:96
+#: nucleo/src/imaging.rs:1060
+msgid "«{dir}» no es una carpeta."
+msgstr "“{dir}”不是文件夹。"
+
+#: nucleo/src/files.rs:97
+msgid "No se puede abrir la carpeta «{dir}»: {reason}."
+msgstr "无法打开文件夹“{dir}”：{reason}。"
+
+#: nucleo/src/files.rs:269
+msgid "Escribe un nombre."
+msgstr "请输入名称。"
+
+#: nucleo/src/files.rs:272
+msgid "«.» y «..» no se pueden usar como nombre."
+msgstr "“.”和“..”不能用作名称。"
+
+#: nucleo/src/files.rs:275
+msgid "El nombre no puede contener una barra («/»)."
+msgstr "名称不能包含斜杠（“/”）。"
+
+#: nucleo/src/files.rs:278
+msgid "El nombre contiene un carácter que no está permitido."
+msgstr "名称包含不允许使用的字符。"
+
+#: nucleo/src/files.rs:281
+msgid "El nombre es demasiado largo."
+msgstr "名称太长。"
+
+#: nucleo/src/files.rs:292
+#: nucleo/src/files.rs:309
+msgid "Ya existe un elemento llamado «{name}» en esta carpeta."
+msgstr "此文件夹中已有名为“{name}”的项目。"
+
+#: nucleo/src/files.rs:293
+msgid "No se ha podido crear la carpeta «{name}»: {reason}."
+msgstr "无法创建文件夹“{name}”：{reason}。"
+
+#: nucleo/src/files.rs:302
+msgid "«{path}» no se puede renombrar."
+msgstr "“{path}”无法重命名。"
+
+#: nucleo/src/files.rs:308
+msgid "No se ha podido cambiar el nombre de «{name}»: {reason}."
+msgstr "无法重命名“{name}”：{reason}。"
+
+#: nucleo/src/files.rs:408
+#: nucleo/src/ops.rs:1310
+msgid "no tienes permiso"
+msgstr "没有权限"
+
+#: nucleo/src/files.rs:409
+msgid "ya no existe"
+msgstr "已不存在"
+
+#: nucleo/src/files.rs:410
+msgid "no queda espacio libre"
+msgstr "没有可用空间了"
+
+#: nucleo/src/files.rs:411
+msgid "has agotado tu cuota de espacio"
+msgstr "空间配额已用完"
+
+#: nucleo/src/files.rs:412
+msgid "el sistema de archivos es de solo lectura"
+msgstr "文件系统为只读"
+
+#: nucleo/src/files.rs:413
+msgid "el nombre o la ruta son demasiado largos"
+msgstr "名称或路径太长"
+
+#: nucleo/src/files.rs:414
+msgid "la carpeta no está vacía"
+msgstr "文件夹不为空"
+
+#: nucleo/src/files.rs:415
+msgid "ya existe un elemento con ese nombre"
+msgstr "已存在同名项目"
+
+#: nucleo/src/files.rs:416
+msgid "está en uso"
+msgstr "正在使用中"
+
+#: nucleo/src/files.rs:417
+msgid "el disco ha dado un error de lectura o de escritura"
+msgstr "磁盘发生读取或写入错误"
+
+#: nucleo/src/files.rs:418
+msgid "es demasiado grande para el sistema de archivos de destino"
+msgstr "对目标文件系统来说太大"
+
+#: nucleo/src/files.rs:419
+msgid "hay demasiados enlaces simbólicos encadenados"
+msgstr "符号链接嵌套层数过多"
+
+#: nucleo/src/files.rs:420
+msgid "el sistema de archivos no admite ese nombre o esa operación"
+msgstr "文件系统不支持该名称或该操作"
+
+#: nucleo/src/files.rs:421
+msgid "una parte de la ruta no es una carpeta"
+msgstr "路径中有一部分不是文件夹"
+
+#: nucleo/src/files.rs:422
+#: nucleo/src/ops.rs:1314
+msgid "es una carpeta"
+msgstr "是文件夹"
+
+#: nucleo/src/files.rs:423
+msgid "hay demasiados archivos abiertos"
+msgstr "打开的文件过多"
+
+#: nucleo/src/files.rs:424
+msgid "no queda memoria"
+msgstr "内存不足"
+
+#: nucleo/src/files.rs:425
+msgid "está en otro sistema de archivos"
+msgstr "位于另一个文件系统"
+
+#: nucleo/src/files.rs:426
+msgid "es un programa que se está ejecutando"
+msgstr "是正在运行的程序"
+
+#: nucleo/src/files.rs:427
+msgid "error {code} del sistema"
+msgstr "系统错误 {code}"
+
+#: nucleo/src/files.rs:428
+msgid "error inesperado del sistema"
+msgstr "意外的系统错误"
+
+#: nucleo/src/files.rs:474
+msgid "No hay ningún elemento seleccionado."
+msgstr "未选择任何项目。"
+
+#: nucleo/src/files.rs:477
+msgid "La carpeta de destino «{dest}» no existe."
+msgstr "目标文件夹“{dest}”不存在。"
+
+#: nucleo/src/files.rs:478
+#: nucleo/src/files.rs:483
+msgid "No se puede usar «{dest}» como destino: {reason}."
+msgstr "无法将“{dest}”用作目标：{reason}。"
+
+#: nucleo/src/files.rs:481
+msgid "El destino «{dest}» no es una carpeta."
+msgstr "目标“{dest}”不是文件夹。"
+
+#: nucleo/src/files.rs:486
+msgid "El destino «{dest}» es de solo lectura: no se puede escribir en él."
+msgstr "目标“{dest}”为只读：无法写入。"
+
+#: nucleo/src/files.rs:489
+#: nucleo/src/tools.rs:2486
+msgid "No tienes permiso para escribir en «{dest}»."
+msgstr "你没有权限写入“{dest}”。"
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede mover."
+msgstr "“{item}”无法移动。"
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede copiar."
+msgstr "“{item}”无法复制。"
+
+#: nucleo/src/files.rs:501
+msgid "«{item}» ya no existe."
+msgstr "“{item}”已不存在。"
+
+#: nucleo/src/files.rs:502
+msgid "No se puede leer «{item}»: {reason}."
+msgstr "无法读取“{item}”：{reason}。"
+
+#: nucleo/src/files.rs:505
+msgid "No se puede mover la carpeta «{name}» dentro de sí misma."
+msgstr "无法将文件夹“{name}”移动到它自身之内。"
+
+#: nucleo/src/files.rs:505
+msgid "No se puede copiar la carpeta «{name}» dentro de sí misma."
+msgstr "无法将文件夹“{name}”复制到它自身之内。"
+
+#: nucleo/src/files.rs:509
+msgid "«{name}» ya está en la carpeta de destino."
+msgstr "“{name}”已在目标文件夹中。"
+
+#: nucleo/src/files.rs:533
+msgid "No hay espacio suficiente en el destino: hacen falta {needed} y quedan {free} libres."
+msgstr "目标位置空间不足：需要 {needed}，仅剩 {free} 可用。"
+
+#: nucleo/src/files.rs:764
+msgid "No se ha podido iniciar la tarea: el sistema no permite crear más hilos."
+msgstr "无法启动任务：系统不允许创建更多线程。"
+
+#: nucleo/src/files.rs:823
+msgid "«{path}»: {reason}"
+msgstr "“{path}”：{reason}"
+
+#: nucleo/src/files.rs:858
+msgid "No se ha copiado nada."
+msgstr "没有复制任何内容。"
+
+#: nucleo/src/files.rs:859
+msgid "Se ha copiado {n} elemento."
+msgstr "已复制 {n} 个项目。"
+
+#: nucleo/src/files.rs:859
+msgid "Se han copiado {n} elementos."
+msgstr "已复制 {n} 个项目。"
+
+#: nucleo/src/files.rs:860
+msgid "No se ha movido nada."
+msgstr "没有移动任何内容。"
+
+#: nucleo/src/files.rs:861
+msgid "Se ha movido {n} elemento."
+msgstr "已移动 {n} 个项目。"
+
+#: nucleo/src/files.rs:861
+msgid "Se han movido {n} elementos."
+msgstr "已移动 {n} 个项目。"
+
+#: nucleo/src/files.rs:862
+msgid "No se ha eliminado nada."
+msgstr "没有删除任何内容。"
+
+#: nucleo/src/files.rs:863
+msgid "Se ha eliminado {n} elemento."
+msgstr "已删除 {n} 个项目。"
+
+#: nucleo/src/files.rs:863
+msgid "Se han eliminado {n} elementos."
+msgstr "已删除 {n} 个项目。"
+
+#: nucleo/src/files.rs:870
+msgid "La operación se ha detenido antes de terminar."
+msgstr "操作在完成前已停止。"
+
+#: nucleo/src/files.rs:874
+msgid "{n} se ha dejado como estaba porque ya existía en el destino."
+msgstr "有 {n} 个项目因目标位置已存在而保持原样。"
+
+#: nucleo/src/files.rs:874
+msgid "{n} se han dejado como estaban porque ya existían en el destino."
+msgstr "有 {n} 个项目因目标位置已存在而保持原样。"
+
+#: nucleo/src/files.rs:877
+msgid "{n} elemento no se ha podido tratar."
+msgstr "有 {n} 个项目未能处理。"
+
+#: nucleo/src/files.rs:877
+msgid "{n} elementos no se han podido tratar."
+msgstr "有 {n} 个项目未能处理。"
+
+#: nucleo/src/files.rs:904
+#: nucleo/src/files.rs:1068
+msgid "La carpeta de destino «{dest}» ya no está disponible."
+msgstr "目标文件夹“{dest}”已不可用。"
+
+#: nucleo/src/files.rs:929
+msgid "no es un elemento que se pueda copiar o mover"
+msgstr "不是可以复制或移动的项目"
+
+#: nucleo/src/files.rs:935
+#: nucleo/src/files.rs:997
+#: nucleo/src/files.rs:1033
+#: nucleo/src/files.rs:1245
+msgid "no se ha podido leer ({reason})"
+msgstr "无法读取（{reason}）"
+
+#: nucleo/src/files.rs:940
+msgid "una carpeta no se puede copiar ni mover dentro de sí misma"
+msgstr "文件夹不能复制或移动到它自身之内"
+
+#: nucleo/src/files.rs:944
+msgid "hay demasiados elementos con ese nombre en el destino"
+msgstr "目标位置的同名项目过多"
+
+#: nucleo/src/files.rs:947
+msgid "ya está en la carpeta de destino"
+msgstr "已在目标文件夹中"
+
+#: nucleo/src/files.rs:1018
+msgid "es una tubería y no se copia"
+msgstr "是管道，不会复制"
+
+#: nucleo/src/files.rs:1020
+msgid "es un socket y no se copia"
+msgstr "是套接字，不会复制"
+
+#: nucleo/src/files.rs:1022
+msgid "es un archivo de dispositivo y no se copia"
+msgstr "是设备文件，不会复制"
+
+#: nucleo/src/files.rs:1040
+msgid "no se ha podido escribir en el destino ({reason})"
+msgstr "无法写入目标位置（{reason}）"
+
+#: nucleo/src/files.rs:1054
+msgid "el origen y el destino son el mismo elemento y se deja como está"
+msgstr "源和目标是同一个项目，保持原样"
+
+#: nucleo/src/files.rs:1057
+msgid "su destino es la propia carpeta de origen y se deja como está"
+msgstr "其目标就是源文件夹本身，保持原样"
+
+#: nucleo/src/files.rs:1087
+msgid "no se ha podido crear la carpeta en el destino ({reason})"
+msgstr "无法在目标位置创建文件夹（{reason}）"
+
+#: nucleo/src/files.rs:1101
+#: nucleo/src/files.rs:1300
+msgid "no se ha podido leer entera ({reason})"
+msgstr "未能完整读取（{reason}）"
+
+#: nucleo/src/files.rs:1108
+#: nucleo/src/files.rs:1290
+msgid "no se ha podido abrir ({reason})"
+msgstr "无法打开（{reason}）"
+
+#: nucleo/src/files.rs:1158
+msgid "ha cambiado mientras se copiaba y ya no es un archivo normal"
+msgstr "在复制过程中发生了变化，已不再是普通文件"
+
+#: nucleo/src/files.rs:1269
+msgid "no se ha quitado del origen porque no se pudo copiar entero"
+msgstr "因未能完整复制，没有从源位置移除"
+
+#: nucleo/src/files.rs:1278
+msgid "no se ha podido mover ({reason})"
+msgstr "无法移动（{reason}）"
+
+#: nucleo/src/files.rs:1310
+msgid "su contenido se ha movido, pero la carpeta no se ha podido quitar ({reason})"
+msgstr "其内容已移动，但文件夹本身未能移除（{reason}）"
+
+#: nucleo/src/files.rs:1324
+msgid "se ha copiado, pero no se ha podido quitar del origen ({reason})"
+msgstr "已复制，但未能从源位置移除（{reason}）"
+
+#: nucleo/src/files.rs:1332
+msgid "se ha copiado, pero no se ha podido quitar del origen"
+msgstr "已复制，但未能从源位置移除"
+
+#: nucleo/src/files.rs:1375
+#: nucleo/src/files.rs:1395
+#: nucleo/src/files.rs:1492
+msgid "no se ha podido eliminar ({reason})"
+msgstr "无法删除（{reason}）"
+
+#: nucleo/src/files.rs:1406
+msgid "es otro sistema de archivos montado aquí y no se toca"
+msgstr "是挂载在此处的另一个文件系统，不会改动"
+
+#: nucleo/src/files.rs:1420
+msgid "ha cambiado mientras se eliminaba y se deja como está"
+msgstr "在删除过程中发生了变化，保持原样"
+
+#: nucleo/src/files.rs:1457
+msgid "en el destino ya hay un archivo con ese nombre y no se sustituye por una carpeta"
+msgstr "目标位置已有同名文件，不会用文件夹替换它"
+
+#: nucleo/src/files.rs:1459
+msgid "en el destino ya hay una carpeta con ese nombre y no se sustituye por un archivo"
+msgstr "目标位置已有同名文件夹，不会用文件替换它"
+
+#: nucleo/src/files.rs:1466
+msgid "El destino se ha quedado sin espacio libre."
+msgstr "目标位置的可用空间已用完。"
+
+#: nucleo/src/files.rs:1467
+msgid "Has agotado tu cuota de espacio en el destino."
+msgstr "你在目标位置的空间配额已用完。"
+
+#: nucleo/src/files.rs:1468
+msgid "El destino es de solo lectura: no se puede escribir en él."
+msgstr "目标为只读：无法写入。"
+
+#: nucleo/src/files.rs:1489
+msgid "no es un elemento que se pueda eliminar"
+msgstr "不是可以删除的项目"
+
+#: nucleo/src/files.rs:1491
+msgid "su nombre no es válido"
+msgstr "名称无效"
+
+#: nucleo/src/files.rs:1499
+msgid "la raíz del sistema no se puede eliminar"
+msgstr "系统根目录不能删除"
+
+#: nucleo/src/files.rs:1503
+msgid "es tu carpeta personal y no se puede eliminar entera"
+msgstr "是你的主文件夹，不能整个删除"
+
+#: nucleo/src/files.rs:1506
+msgid "contiene tu carpeta personal y no se puede eliminar"
+msgstr "包含你的主文件夹，不能删除"
+
+#: nucleo/src/files.rs:1510
+msgid "es un punto de montaje: desmonta el volumen en lugar de eliminarlo"
+msgstr "是挂载点：请卸载该卷，而不是删除它"
+
+#: nucleo/src/helper.rs:85
+msgid "Se ha perdido la conexión con el proceso auxiliar. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "与辅助进程的连接已断开。请重试；届时会再次请求授权。"
+
+#: nucleo/src/helper.rs:99
+#: nucleo/src/helper.rs:109
+msgid "búfer de control insuficiente"
+msgstr "控制缓冲区不足"
+
+#: nucleo/src/helper.rs:178
+#: nucleo/src/helper.rs:216
+msgid "mensaje incompleto"
+msgstr "消息不完整"
+
+#: nucleo/src/helper.rs:189
+#: nucleo/src/helper.rs:212
+msgid "mensaje demasiado grande"
+msgstr "消息过大"
+
+#: nucleo/src/helper.rs:252
+msgid "No se pudieron generar datos aleatorios (/dev/urandom): {error}"
+msgstr "无法生成随机数据 (/dev/urandom)：{error}"
+
+#: nucleo/src/helper.rs:275
+msgid "[…salida anterior omitida…]"
+msgstr "[…已省略之前的输出…]"
+
+#: nucleo/src/helper.rs:306
+msgid "Argumentos del proceso auxiliar no válidos."
+msgstr "辅助进程的参数无效。"
+
+#: nucleo/src/helper.rs:331
+msgid "La variable PKEXEC_UID no contiene un usuario válido."
+msgstr "变量 PKEXEC_UID 中不是有效的用户。"
+
+#: nucleo/src/helper.rs:341
+msgid "El otro extremo del canal no es el usuario que ha pedido la autorización."
+msgstr "通道另一端不是请求授权的用户。"
+
+#: nucleo/src/helper.rs:348
+msgid "La entrada del proceso auxiliar no es el canal de la aplicación. Este modo solo lo usa la propia aplicación."
+msgstr "辅助进程的输入不是应用的通道。此模式仅供应用自身使用。"
+
+#: nucleo/src/helper.rs:355
+msgid "No se pudo comprobar quién está al otro lado del canal: {error}"
+msgstr "无法确认通道另一端的身份：{error}"
+
+#: nucleo/src/helper.rs:357
+msgid "No se pudo abrir /dev/null: {error}"
+msgstr "无法打开 /dev/null：{error}"
+
+#: nucleo/src/helper.rs:361
+msgid "No se pudo cerrar la entrada estándar: {error}"
+msgstr "无法关闭标准输入：{error}"
+
+#: nucleo/src/helper.rs:390
+msgid "No se pudo preparar una carpeta de trabajo vacía para el proceso auxiliar: {error}"
+msgstr "无法为辅助进程准备空的工作文件夹：{error}"
+
+#: nucleo/src/helper.rs:396
+msgid "No se pudo saludar a la aplicación: {error}"
+msgstr "无法与应用握手：{error}"
+
+#: nucleo/src/helper.rs:400
+msgid "respuesta inesperada"
+msgstr "意外的响应"
+
+#: nucleo/src/helper.rs:401
+msgid "La aplicación ha rechazado la conexión: {reason}"
+msgstr "应用拒绝了连接：{reason}"
+
+#: nucleo/src/helper.rs:403
+#: nucleo/src/helper.rs:914
+msgid "La aplicación ha cerrado la conexión."
+msgstr "应用已关闭连接。"
+
+#: nucleo/src/helper.rs:404
+msgid "La aplicación no ha respondido al saludo: {error}"
+msgstr "应用没有响应握手：{error}"
+
+#: nucleo/src/helper.rs:417
+msgid "Petición ilegible."
+msgstr "请求无法读取。"
+
+#: nucleo/src/helper.rs:434
+msgid "Idioma desconocido."
+msgstr "未知的语言。"
+
+#: nucleo/src/helper.rs:437
+msgid "Petición desconocida."
+msgstr "未知的请求。"
+
+#: nucleo/src/helper.rs:449
+#: nucleo/src/helper.rs:713
+#: nucleo/src/helper.rs:862
+msgid "El programa «{name}» no está permitido."
+msgstr "不允许使用程序“{name}”。"
+
+#: nucleo/src/helper.rs:451
+msgid "El programa «{name}» no está instalado."
+msgstr "程序“{name}”未安装。"
+
+#: nucleo/src/helper.rs:453
+msgid "«{name}» no es un programa binario, así que no se puede ejecutar con privilegios."
+msgstr "“{name}”不是二进制程序，因此不能以特权运行。"
+
+#: nucleo/src/helper.rs:681
+msgid "Esa forma de usar «{program}» no está permitida."
+msgstr "不允许以这种方式使用“{program}”。"
+
+#: nucleo/src/helper.rs:696
+msgid "«{path}» no es un disco de /dev, así que no se puede usar con «{program}»."
+msgstr "“{path}”不是 /dev 中的磁盘，因此不能用于“{program}”。"
+
+#: nucleo/src/helper.rs:699
+#: nucleo/src/helper.rs:958
+msgid "La ruta «{path}» no es válida."
+msgstr "路径“{path}”无效。"
+
+#: nucleo/src/helper.rs:716
+msgid "El argumento «{arg}» no es válido: no se admiten rutas con «..»."
+msgstr "参数“{arg}”无效：不允许使用含“..”的路径。"
+
+#: nucleo/src/helper.rs:804
+#: nucleo/src/helper.rs:1133
+msgid "No se pudo ejecutar {program}: {error}"
+msgstr "无法运行 {program}：{error}"
+
+#: nucleo/src/helper.rs:851
+msgid "No se pudo esperar a {program}: {error}"
+msgstr "无法等待 {program} 结束：{error}"
+
+#: nucleo/src/helper.rs:859
+msgid "Falta el nombre del programa."
+msgstr "缺少程序名称。"
+
+#: nucleo/src/helper.rs:871
+#: nucleo/src/helper.rs:875
+msgid "Los argumentos del programa no son válidos."
+msgstr "程序的参数无效。"
+
+#: nucleo/src/helper.rs:880
+msgid "La entrada del programa no es válida."
+msgstr "程序的输入无效。"
+
+#: nucleo/src/helper.rs:942
+#: nucleo/src/helper.rs:962
+msgid "Solo se pueden abrir con privilegios los discos de /dev, y «{path}» no lo es."
+msgstr "只有 /dev 中的磁盘才能以特权打开，而“{path}”不是。"
+
+#: nucleo/src/helper.rs:970
+msgid "Falta la ruta del dispositivo."
+msgstr "缺少设备路径。"
+
+#: nucleo/src/helper.rs:998
+msgid "Has cancelado la autorización. Sin ella no se pueden hacer cambios en los discos."
+msgstr "你已取消授权。没有授权就无法更改磁盘。"
+
+#: nucleo/src/helper.rs:999
+msgid "No hay ningún agente de autenticación en esta sesión, así que no se puede pedir la contraseña de administrador. Inicia sesión en un escritorio gráfico o instala un agente de polkit y vuelve a intentarlo."
+msgstr "此会话中没有身份验证代理，因此无法请求管理员密码。请登录图形桌面或安装 polkit 代理，然后重试。"
+
+#: nucleo/src/helper.rs:1000
+msgid "No se ha concedido la autorización: la contraseña no es correcta o tu usuario no tiene permisos de administrador."
+msgstr "未获得授权：密码不正确，或者你的用户没有管理员权限。"
+
+#: nucleo/src/helper.rs:1001
+msgid "No se ha concedido la autorización de administrador. Detalle: {detail}"
+msgstr "未获得管理员授权。详细信息：{detail}"
+
+#: nucleo/src/helper.rs:1004
+msgid "El proceso auxiliar no se ha podido iniciar (código {code})."
+msgstr "辅助进程无法启动（代码 {code}）。"
+
+#: nucleo/src/helper.rs:1005
+msgid "El proceso auxiliar no se ha podido iniciar (código {code}). Detalle: {detail}"
+msgstr "辅助进程无法启动（代码 {code}）。详细信息：{detail}"
+
+#: nucleo/src/helper.rs:1006
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal)."
+msgstr "辅助进程无法启动（被信号中断）。"
+
+#: nucleo/src/helper.rs:1007
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal). Detalle: {detail}"
+msgstr "辅助进程无法启动（被信号中断）。详细信息：{detail}"
+
+#: nucleo/src/helper.rs:1096
+msgid "No se encuentra el ejecutable de la aplicación ({path}): {error}"
+msgstr "找不到应用的可执行文件（{path}）：{error}"
+
+#: nucleo/src/helper.rs:1101
+msgid "No se puede pedir la autorización de administrador porque falta el programa «pkexec». Instala el paquete «pkexec» (o «policykit-1») y vuelve a intentarlo."
+msgstr "缺少“pkexec”程序，无法请求管理员授权。请安装“pkexec”（或“policykit-1”）软件包，然后重试。"
+
+#: nucleo/src/helper.rs:1116
+msgid "No se pudo preparar la comunicación con el proceso auxiliar: {error}"
+msgstr "无法准备与辅助进程的通信：{error}"
+
+#: nucleo/src/helper.rs:1169
+msgid "El proceso auxiliar ha cerrado la comunicación sin identificarse. Vuelve a intentarlo."
+msgstr "辅助进程未表明身份就关闭了通信。请重试。"
+
+#: nucleo/src/helper.rs:1183
+msgid "No se pudo comprobar el estado del proceso auxiliar: {error}"
+msgstr "无法检查辅助进程的状态：{error}"
+
+#: nucleo/src/helper.rs:1188
+msgid "No se ha recibido la autorización a tiempo. Vuelve a intentarlo."
+msgstr "未及时收到授权。请重试。"
+
+#: nucleo/src/helper.rs:1277
+msgid "El proceso auxiliar ha dado una respuesta inesperada. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "辅助进程给出了意外的响应。请重试；届时会再次请求授权。"
+
+#: nucleo/src/helper.rs:1298
+msgid "El proceso auxiliar no ha respondido. Vuelve a intentarlo."
+msgstr "辅助进程没有响应。请重试。"
+
+#: nucleo/src/helper.rs:1299
+msgid "El proceso auxiliar ha respondido algo que no se entiende, así que se ha descartado. Vuelve a intentarlo."
+msgstr "辅助进程的响应无法理解，因此已被丢弃。请重试。"
+
+#: nucleo/src/helper.rs:1300
+msgid "No se pudo establecer la comunicación con el proceso auxiliar: {error}"
+msgstr "无法与辅助进程建立通信：{error}"
+
+#: nucleo/src/helper.rs:1311
+msgid "El proceso auxiliar no se ha identificado correctamente, así que se ha descartado por seguridad. Vuelve a intentarlo."
+msgstr "辅助进程未能正确表明身份，出于安全考虑已被丢弃。请重试。"
+
+#: nucleo/src/helper.rs:1312
+msgid "identificación incorrecta"
+msgstr "身份验证不正确"
+
+#: nucleo/src/i18n.rs:552
+msgid "ene"
+msgstr "1月"
+
+#: nucleo/src/i18n.rs:552
+msgid "feb"
+msgstr "2月"
+
+#: nucleo/src/i18n.rs:552
+msgid "mar"
+msgstr "3月"
+
+#: nucleo/src/i18n.rs:552
+msgid "abr"
+msgstr "4月"
+
+#: nucleo/src/i18n.rs:552
+msgid "may"
+msgstr "5月"
+
+#: nucleo/src/i18n.rs:552
+msgid "jun"
+msgstr "6月"
+
+#: nucleo/src/i18n.rs:552
+msgid "jul"
+msgstr "7月"
+
+#: nucleo/src/i18n.rs:552
+msgid "ago"
+msgstr "8月"
+
+#: nucleo/src/i18n.rs:552
+msgid "sep"
+msgstr "9月"
+
+#: nucleo/src/i18n.rs:552
+msgid "oct"
+msgstr "10月"
+
+#: nucleo/src/i18n.rs:552
+msgid "nov"
+msgstr "11月"
+
+#: nucleo/src/i18n.rs:552
+msgid "dic"
+msgstr "12月"
+
+#: nucleo/src/i18n.rs:564
+msgid "{day} {month} {year} {time}"
+msgstr "{year}年{month}{day}日 {time}"
+
+#: nucleo/src/imaging.rs:64
+msgid "No se ha guardado ninguna imagen."
+msgstr "没有保存任何映像。"
+
+#: nucleo/src/imaging.rs:65
+msgid "La imagen que ya existía con ese nombre no se ha tocado."
+msgstr "原有的同名映像未被改动。"
+
+#: nucleo/src/imaging.rs:66
+msgid "No se ha escrito nada en el disco de destino."
+msgstr "没有向目标磁盘写入任何内容。"
+
+#: nucleo/src/imaging.rs:68
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a restaurarlo o lo borres."
+msgstr "目标磁盘只写入了一部分：在重新还原或抹掉之前，其内容无效。"
+
+#: nucleo/src/imaging.rs:70
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a clonarlo o lo borres."
+msgstr "目标磁盘只写入了一部分：在重新克隆或抹掉之前，其内容无效。"
+
+#: nucleo/src/imaging.rs:71
+msgid "Verificación cancelada. La copia se ha escrito completa en el disco de destino, pero no se ha comprobado."
+msgstr "校验已取消。副本已完整写入目标磁盘，但尚未校验。"
+
+#: nucleo/src/imaging.rs:89
+msgid "Copiando"
+msgstr "正在复制"
+
+#: nucleo/src/imaging.rs:90
+msgid "Sincronizando"
+msgstr "正在同步"
+
+#: nucleo/src/imaging.rs:91
+msgid "Verificando"
+msgstr "正在校验"
+
+#: nucleo/src/imaging.rs:307
+msgid "Ha ocurrido un error interno y la operación se ha interrumpido. Vuelve a intentarlo."
+msgstr "发生内部错误，操作已中断。请重试。"
+
+#: nucleo/src/imaging.rs:322
+msgid "Cancelado"
+msgstr "已取消"
+
+#: nucleo/src/imaging.rs:326
+msgid "Error"
+msgstr "错误"
+
+#: nucleo/src/imaging.rs:335
+#: nucleo/src/imaging.rs:1050
+msgid "El origen está vacío: no hay nada que guardar."
+msgstr "源是空的：没有可保存的内容。"
+
+#: nucleo/src/imaging.rs:345
+#: nucleo/src/imaging.rs:1069
+msgid "«{}» no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "“{}”不是普通文件。请为映像另选一个名称。"
+
+#: nucleo/src/imaging.rs:348
+msgid "El archivo de destino es el mismo que el origen. Elige otro nombre para la imagen."
+msgstr "目标文件与源相同。请为映像另选一个名称。"
+
+#: nucleo/src/imaging.rs:359
+msgid "Creando la imagen…"
+msgstr "正在创建映像…"
+
+#: nucleo/src/imaging.rs:362
+msgid "Guardando los últimos datos de la imagen…"
+msgstr "正在保存映像的最后一部分数据…"
+
+#: nucleo/src/imaging.rs:372
+msgid "Imagen creada: {size} guardados en «{path}»."
+msgstr "映像已创建：已将 {size} 保存到“{path}”。"
+
+#: nucleo/src/imaging.rs:412
+msgid "Ya hay otra copia en marcha que está guardando «{}». Espera a que termine o elige otro nombre."
+msgstr "另一个正在进行的复制操作正在保存“{}”。请等待其完成，或另选一个名称。"
+
+#: nucleo/src/imaging.rs:415
+msgid "No se puede usar «{}» como archivo provisional porque no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "“{}”不是普通文件，不能用作临时文件。请为映像另选一个名称。"
+
+#: nucleo/src/imaging.rs:441
+msgid "«{}» es una carpeta, no un archivo de imagen."
+msgstr "“{}”是文件夹，不是映像文件。"
+
+#: nucleo/src/imaging.rs:443
+msgid "«{}» no es un archivo de imagen."
+msgstr "“{}”不是映像文件。"
+
+#: nucleo/src/imaging.rs:465
+msgid "La imagen «{}» está vacía."
+msgstr "映像“{}”是空的。"
+
+#: nucleo/src/imaging.rs:479
+msgid "«{path}» está comprimida ({kind}). Descomprímela primero y elige el archivo de imagen resultante."
+msgstr "“{path}”已被压缩（{kind}）。请先解压，再选择得到的映像文件。"
+
+#: nucleo/src/imaging.rs:484
+msgid "«{path}» es un disco de máquina virtual ({kind}), no una copia directa de un disco. Conviértelo antes a una imagen sin formato (.img) y elige el archivo resultante."
+msgstr "“{path}”是虚拟机磁盘（{kind}），不是磁盘的直接副本。请先将其转换为原始映像 (.img)，再选择得到的文件。"
+
+#: nucleo/src/imaging.rs:502
+msgid "Escribiendo la imagen en el disco…"
+msgstr "正在将映像写入磁盘…"
+
+#: nucleo/src/imaging.rs:505
+#: nucleo/src/imaging.rs:551
+msgid "Sincronizando: terminando de escribir en el disco…"
+msgstr "正在同步：正在完成磁盘写入…"
+
+#: nucleo/src/imaging.rs:511
+msgid "Verificando lo escrito…"
+msgstr "正在校验已写入的内容…"
+
+#: nucleo/src/imaging.rs:513
+msgid "Imagen restaurada y verificada: {} escritos en el disco."
+msgstr "映像已还原并通过校验：已向磁盘写入 {}。"
+
+#: nucleo/src/imaging.rs:515
+msgid "Imagen restaurada: {} escritos en el disco."
+msgstr "映像已还原：已向磁盘写入 {}。"
+
+#: nucleo/src/imaging.rs:524
+#: nucleo/src/imaging.rs:1167
+msgid "El disco de origen está vacío: no hay nada que copiar."
+msgstr "源磁盘是空的：没有可复制的内容。"
+
+#: nucleo/src/imaging.rs:530
+msgid "El disco de origen ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "源磁盘已发生变化：现在的大小为 {actual}，预期为 {expected}。请刷新磁盘列表后重试。"
+
+#: nucleo/src/imaging.rs:538
+#: nucleo/src/imaging.rs:1200
+msgid "Los dos discos usan sectores de distinto tamaño ({source} y {target} bytes), así que una copia exacta no funcionaría en el destino. Crea las particiones en el disco nuevo y copia los archivos."
+msgstr "两个磁盘的扇区大小不同（{source} 和 {target} 字节），因此精确副本在目标磁盘上无法使用。请在新磁盘上创建分区，然后复制文件。"
+
+#: nucleo/src/imaging.rs:548
+msgid "Copiando el disco…"
+msgstr "正在复制磁盘…"
+
+#: nucleo/src/imaging.rs:555
+msgid "Verificando la copia…"
+msgstr "正在校验副本…"
+
+#: nucleo/src/imaging.rs:557
+msgid "Disco clonado y verificado: {} copiados."
+msgstr "磁盘已克隆并通过校验：已复制 {}。"
+
+#: nucleo/src/imaging.rs:559
+msgid "Disco clonado: {} copiados."
+msgstr "磁盘已克隆：已复制 {}。"
+
+#: nucleo/src/imaging.rs:569
+msgid "El disco de destino informa de un tamaño de sector no admitido ({sector} bytes)."
+msgstr "目标磁盘报告的扇区大小不受支持（{sector} 字节）。"
+
+#: nucleo/src/imaging.rs:579
+msgid "El origen y el destino son el mismo. Elige un disco de destino distinto."
+msgstr "源和目标相同。请选择其他目标磁盘。"
+
+#: nucleo/src/imaging.rs:586
+msgid "El origen y el destino usan el mismo archivo de imagen. Elige un disco de destino distinto."
+msgstr "源和目标使用同一个映像文件。请选择其他目标磁盘。"
+
+#: nucleo/src/imaging.rs:592
+msgid "El disco de destino ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "目标磁盘已发生变化：现在的大小为 {actual}，预期为 {expected}。请刷新磁盘列表后重试。"
+
+#: nucleo/src/imaging.rs:598
+msgid "El disco de destino ha cambiado (su tamaño de sector es {actual} bytes y se esperaban {expected}). Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "目标磁盘已发生变化（其扇区大小为 {actual} 字节，预期为 {expected}）。请刷新磁盘列表后重试。"
+
+#: nucleo/src/imaging.rs:604
+msgid "La imagen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "映像大小为 {size}，而目标只能容纳 {room}。需要更大的目标磁盘。"
+
+#: nucleo/src/imaging.rs:606
+msgid "El disco de origen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "源磁盘大小为 {size}，而目标只能容纳 {room}。需要更大的目标磁盘。"
+
+#: nucleo/src/imaging.rs:612
+msgid "La imagen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "补齐最后一个扇区后，映像超出了目标的容量。需要更大的目标磁盘。"
+
+#: nucleo/src/imaging.rs:614
+msgid "El disco de origen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "补齐最后一个扇区后，源磁盘超出了目标的容量。需要更大的目标磁盘。"
+
+#: nucleo/src/imaging.rs:704
+msgid "La verificación ha fallado: lo escrito no coincide con el origen a partir del byte {byte} (sector {sector}). El disco de destino puede estar dañado o ser defectuoso; si el origen estaba en uso durante la copia, desmóntalo y repite la operación."
+msgstr "校验失败：从字节 {byte}（扇区 {sector}）起，写入的内容与源不一致。目标磁盘可能已损坏或有缺陷；如果复制期间源正在使用，请将其卸载后重新操作。"
+
+#: nucleo/src/imaging.rs:737
+msgid "El disco de origen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "源磁盘提前结束：{total} 中只读取到 {read}。它可能已断开连接或大小发生了变化。"
+
+#: nucleo/src/imaging.rs:738
+msgid "El archivo de imagen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "映像文件提前结束：{total} 中只读取到 {read}。它可能已断开连接或大小发生了变化。"
+
+#: nucleo/src/imaging.rs:739
+msgid "El disco de destino se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "目标磁盘提前结束：{total} 中只读取到 {read}。它可能已断开连接或大小发生了变化。"
+
+#: nucleo/src/imaging.rs:770
+msgid "Error de escritura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "写入源磁盘时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:771
+msgid "Error de escritura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "写入映像文件时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:772
+msgid "Error de escritura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "写入目标磁盘时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:776
+msgid "Error de lectura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "读取源磁盘时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:777
+msgid "Error de lectura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "读取映像文件时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:778
+msgid "Error de lectura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "读取目标磁盘时出错，位置在 {position} 附近。磁盘可能已损坏或已断开连接。"
+
+#: nucleo/src/imaging.rs:783
+msgid "No queda espacio libre en el disco de origen. Libera espacio o elige otro destino."
+msgstr "源磁盘上没有可用空间了。请释放空间或另选目标。"
+
+#: nucleo/src/imaging.rs:784
+msgid "No queda espacio libre en el archivo de imagen. Libera espacio o elige otro destino."
+msgstr "映像文件所在位置没有可用空间了。请释放空间或另选目标。"
+
+#: nucleo/src/imaging.rs:785
+msgid "No queda espacio libre en el disco de destino. Libera espacio o elige otro destino."
+msgstr "目标磁盘上没有可用空间了。请释放空间或另选目标。"
+
+#: nucleo/src/imaging.rs:788
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de origen."
+msgstr "写入源磁盘时已达到磁盘配额。"
+
+#: nucleo/src/imaging.rs:789
+msgid "Se ha alcanzado la cuota de disco al escribir en el archivo de imagen."
+msgstr "写入映像文件时已达到磁盘配额。"
+
+#: nucleo/src/imaging.rs:790
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de destino."
+msgstr "写入目标磁盘时已达到磁盘配额。"
+
+#: nucleo/src/imaging.rs:792
+msgid "El archivo supera el tamaño máximo que admite el sistema de archivos de destino (en FAT32, 4 GB). Elige un destino con exFAT, NTFS o ext4."
+msgstr "文件超过了目标文件系统支持的最大大小（FAT32 为 4 GB）。请选择使用 exFAT、NTFS 或 ext4 的目标。"
+
+#: nucleo/src/imaging.rs:794
+msgid "El disco de origen se ha desconectado durante la operación."
+msgstr "源磁盘在操作过程中断开了连接。"
+
+#: nucleo/src/imaging.rs:795
+msgid "El archivo de imagen se ha desconectado durante la operación."
+msgstr "映像文件在操作过程中断开了连接。"
+
+#: nucleo/src/imaging.rs:796
+msgid "El disco de destino se ha desconectado durante la operación."
+msgstr "目标磁盘在操作过程中断开了连接。"
+
+#: nucleo/src/imaging.rs:801
+msgid "No hay permiso para escribir en el disco de origen."
+msgstr "没有权限写入源磁盘。"
+
+#: nucleo/src/imaging.rs:802
+msgid "No hay permiso para escribir en el archivo de imagen."
+msgstr "没有权限写入映像文件。"
+
+#: nucleo/src/imaging.rs:803
+msgid "No hay permiso para escribir en el disco de destino."
+msgstr "没有权限写入目标磁盘。"
+
+#: nucleo/src/imaging.rs:807
+msgid "No hay permiso para leer del disco de origen."
+msgstr "没有权限读取源磁盘。"
+
+#: nucleo/src/imaging.rs:808
+msgid "No hay permiso para leer del archivo de imagen."
+msgstr "没有权限读取映像文件。"
+
+#: nucleo/src/imaging.rs:809
+msgid "No hay permiso para leer del disco de destino."
+msgstr "没有权限读取目标磁盘。"
+
+#: nucleo/src/imaging.rs:814
+msgid "El disco de origen es de solo lectura."
+msgstr "源磁盘为只读。"
+
+#: nucleo/src/imaging.rs:815
+msgid "El archivo de imagen es de solo lectura."
+msgstr "映像文件为只读。"
+
+#: nucleo/src/imaging.rs:816
+msgid "El disco de destino es de solo lectura."
+msgstr "目标磁盘为只读。"
+
+#: nucleo/src/imaging.rs:821
+msgid "Error de escritura en el disco de origen: {error}"
+msgstr "写入源磁盘时出错：{error}"
+
+#: nucleo/src/imaging.rs:822
+msgid "Error de escritura en el archivo de imagen: {error}"
+msgstr "写入映像文件时出错：{error}"
+
+#: nucleo/src/imaging.rs:823
+msgid "Error de escritura en el disco de destino: {error}"
+msgstr "写入目标磁盘时出错：{error}"
+
+#: nucleo/src/imaging.rs:827
+msgid "Error de lectura en el disco de origen: {error}"
+msgstr "读取源磁盘时出错：{error}"
+
+#: nucleo/src/imaging.rs:828
+msgid "Error de lectura en el archivo de imagen: {error}"
+msgstr "读取映像文件时出错：{error}"
+
+#: nucleo/src/imaging.rs:829
+msgid "Error de lectura en el disco de destino: {error}"
+msgstr "读取目标磁盘时出错：{error}"
+
+#: nucleo/src/imaging.rs:839
+msgid "No tienes permiso para guardar «{path}». Elige otra carpeta."
+msgstr "你没有权限保存“{path}”。请选择其他文件夹。"
+
+#: nucleo/src/imaging.rs:840
+msgid "La carpeta de «{path}» no existe."
+msgstr "“{path}”所在的文件夹不存在。"
+
+#: nucleo/src/imaging.rs:841
+msgid "No se puede guardar «{path}»: el destino es de solo lectura."
+msgstr "无法保存“{path}”：目标为只读。"
+
+#: nucleo/src/imaging.rs:842
+msgid "No queda espacio libre en el destino."
+msgstr "目标位置没有可用空间了。"
+
+#: nucleo/src/imaging.rs:843
+msgid "«{path}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "“{path}”是文件夹。请为映像输入一个文件名。"
+
+#: nucleo/src/imaging.rs:844
+msgid "No se pudo crear «{path}»: {error}"
+msgstr "无法创建“{path}”：{error}"
+
+#: nucleo/src/imaging.rs:851
+msgid "No se encuentra la imagen «{path}»."
+msgstr "找不到映像“{path}”。"
+
+#: nucleo/src/imaging.rs:852
+msgid "No tienes permiso para leer la imagen «{path}»."
+msgstr "你没有权限读取映像“{path}”。"
+
+#: nucleo/src/imaging.rs:853
+msgid "No se pudo abrir la imagen «{path}»: {error}"
+msgstr "无法打开映像“{path}”：{error}"
+
+#: nucleo/src/imaging.rs:941
+msgid "el destino no admite más datos"
+msgstr "目标无法再容纳更多数据"
+
+#: nucleo/src/imaging.rs:1047
+msgid "Es un disco de demostración: no se puede crear una imagen de él."
+msgstr "这是演示磁盘：无法为它创建映像。"
+
+#: nucleo/src/imaging.rs:1053
+msgid "Escribe un nombre de archivo para la imagen."
+msgstr "请为映像输入一个文件名。"
+
+#: nucleo/src/imaging.rs:1066
+msgid "«{}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "“{}”是文件夹。请为映像输入一个文件名。"
+
+#: nucleo/src/imaging.rs:1072
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro nombre."
+msgstr "该文件就是作为此磁盘连接的映像。请另选一个名称。"
+
+#: nucleo/src/imaging.rs:1083
+msgid "La carpeta «{}» está dentro de la partición de la que quieres crear la imagen. Guárdala en otra partición o en otro disco."
+msgstr "文件夹“{}”位于要创建映像的分区内。请将映像保存到其他分区或其他磁盘。"
+
+#: nucleo/src/imaging.rs:1091
+msgid "La carpeta «{}» está en el mismo disco del que quieres crear la imagen. Guárdala en otro disco."
+msgstr "文件夹“{}”位于要创建映像的磁盘上。请将映像保存到其他磁盘。"
+
+#: nucleo/src/imaging.rs:1099
+msgid "«{}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "“{}”位于只读卷上。请选择其他文件夹。"
+
+#: nucleo/src/imaging.rs:1102
+msgid "No tienes permiso para guardar archivos en «{}». Elige otra carpeta."
+msgstr "你没有权限在“{}”中保存文件。请选择其他文件夹。"
+
+#: nucleo/src/imaging.rs:1107
+msgid "El destino usa FAT32, que no admite archivos de más de 4 GB, y la imagen ocupa {}. Elige un disco con exFAT, NTFS o ext4."
+msgstr "目标使用 FAT32，不支持超过 4 GB 的文件，而映像大小为 {}。请选择使用 exFAT、NTFS 或 ext4 的磁盘。"
+
+#: nucleo/src/imaging.rs:1118
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres. La imagen que ya existe con ese nombre se conserva hasta que la nueva esté completa; si ya no la necesitas, bórrala antes para hacer sitio."
+msgstr "“{path}”中空间不足：映像大小为 {size}，而仅剩 {free} 可用。原有的同名映像会保留到新映像完成为止；如果不再需要，可以先将其删除以腾出空间。"
+
+#: nucleo/src/imaging.rs:1124
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres."
+msgstr "“{path}”中空间不足：映像大小为 {size}，而仅剩 {free} 可用。"
+
+#: nucleo/src/imaging.rs:1136
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro disco de destino."
+msgstr "该文件就是作为此磁盘连接的映像。请选择其他目标磁盘。"
+
+#: nucleo/src/imaging.rs:1139
+msgid "La imagen está guardada en el mismo disco en el que quieres escribirla. Cópiala antes a otro disco."
+msgstr "映像就保存在要写入的磁盘上。请先将其复制到其他磁盘。"
+
+#: nucleo/src/imaging.rs:1143
+msgid "La imagen ocupa {size} y el disco solo tiene {capacity}. Hace falta un disco más grande."
+msgstr "映像大小为 {size}，而磁盘只有 {capacity}。需要更大的磁盘。"
+
+#: nucleo/src/imaging.rs:1155
+msgid "El disco de origen es de demostración: no se puede clonar."
+msgstr "源磁盘是演示磁盘：无法克隆。"
+
+#: nucleo/src/imaging.rs:1158
+msgid "El origen y el destino son el mismo disco. Elige un disco de destino distinto."
+msgstr "源和目标是同一个磁盘。请选择其他目标磁盘。"
+
+#: nucleo/src/imaging.rs:1162
+msgid "El origen y el destino son la misma imagen, conectada dos veces. Elige un disco de destino distinto."
+msgstr "源和目标是同一个映像，只是连接了两次。请选择其他目标磁盘。"
+
+#: nucleo/src/imaging.rs:1171
+msgid "«{}» contiene el sistema que está en marcha, y una copia hecha mientras se usa no sería fiable. Para clonarlo, arranca el equipo desde otro disco (por ejemplo, un USB de instalación) y hazlo desde allí."
+msgstr "“{}”包含正在运行的系统，在使用期间制作的副本并不可靠。要克隆它，请从其他磁盘（例如安装 U 盘）启动电脑，再从那里进行克隆。"
+
+#: nucleo/src/imaging.rs:1177
+msgid "«{}» está en uso: tiene volúmenes montados o abiertos. Desmóntalos antes de clonarlo para que la copia sea fiable."
+msgstr "“{}”正在使用中：它有已挂载或已打开的卷。克隆前请先将其卸载，以确保副本可靠。"
+
+#: nucleo/src/imaging.rs:1183
+msgid "El destino es una imagen guardada dentro del disco de origen. Elige otro destino."
+msgstr "目标是保存在源磁盘内的映像。请另选目标。"
+
+#: nucleo/src/imaging.rs:1188
+msgid "El origen es una imagen guardada dentro del disco de destino. Elige otro destino."
+msgstr "源是保存在目标磁盘内的映像。请另选目标。"
+
+#: nucleo/src/imaging.rs:1193
+msgid "El disco de origen ({source}) es mayor que el de destino ({target}). Hace falta un disco de destino igual o más grande."
+msgstr "源磁盘（{source}）比目标磁盘（{target}）大。需要同样大或更大的目标磁盘。"
+
+#: nucleo/src/imaging.rs:1211
+msgid "Es un disco de demostración: no se puede escribir en él."
+msgstr "这是演示磁盘：无法写入。"
+
+#: nucleo/src/imaging.rs:1214
+msgid "«{}» es de solo lectura: no se puede escribir en él."
+msgstr "“{}”为只读：无法写入。"
+
+#: nucleo/src/imaging.rs:1218
+msgid "«{}» contiene el sistema que está en marcha. No se puede sobrescribir; elige otro disco."
+msgstr "“{}”包含正在运行的系统，不能覆盖；请选择其他磁盘。"
+
+#: nucleo/src/imaging.rs:1223
+msgid "«{}» no tiene ningún medio o su tamaño es cero."
+msgstr "“{}”中没有介质，或者其大小为零。"
+
+#: nucleo/src/model.rs:19
+msgid "Sin tabla"
+msgstr "无分区表"
+
+#: nucleo/src/model.rs:24
+msgid "Tabla de particiones GUID (GPT)"
+msgstr "GUID 分区表 (GPT)"
+
+#: nucleo/src/model.rs:25
+msgid "Registro de arranque maestro (MBR)"
+msgstr "主引导记录 (MBR)"
+
+#: nucleo/src/model.rs:48
+#: nucleo/src/model.rs:311
+msgid "Tarjeta de memoria"
+msgstr "存储卡"
+
+#: nucleo/src/model.rs:50
+msgid "Otro"
+msgstr "其他"
+
+#: nucleo/src/model.rs:136
+#: nucleo/src/ops.rs:53
+msgid "Sin formato"
+msgstr "无格式"
+
+#: nucleo/src/model.rs:142
+#: nucleo/src/model.rs:200
+msgid "Intercambio"
+msgstr "交换空间"
+
+#: nucleo/src/model.rs:143
+msgid "Cifrado LUKS"
+msgstr "LUKS 加密"
+
+#: nucleo/src/model.rs:144
+msgid "Volumen físico LVM"
+msgstr "LVM 物理卷"
+
+#: nucleo/src/model.rs:145
+msgid "Miembro de RAID"
+msgstr "RAID 成员"
+
+#: nucleo/src/model.rs:203
+#: nucleo/src/sys.rs:690
+msgid "Sistema"
+msgstr "系统"
+
+#: nucleo/src/model.rs:227
+msgid "Volumen de {size}"
+msgstr "{size} 卷"
+
+#: nucleo/src/model.rs:310
+msgid "Unidad USB"
+msgstr "USB 驱动器"
+
+#: nucleo/src/model.rs:313
+msgid "Disco {name}"
+msgstr "磁盘 {name}"
+
+#: nucleo/src/model.rs:442
+msgid "Sistema EFI"
+msgstr "EFI 系统"
+
+#: nucleo/src/model.rs:444
+msgid "Intercambio de Linux"
+msgstr "Linux 交换空间"
+
+#: nucleo/src/model.rs:448
+msgid "Raíz de Linux (x86-64)"
+msgstr "Linux 根 (x86-64)"
+
+#: nucleo/src/model.rs:449
+msgid "Arranque de Linux"
+msgstr "Linux 启动"
+
+#: nucleo/src/model.rs:450
+msgid "Datos básicos"
+msgstr "基本数据"
+
+#: nucleo/src/model.rs:451
+msgid "Reservada de Microsoft"
+msgstr "Microsoft 保留"
+
+#: nucleo/src/model.rs:452
+msgid "Recuperación de Windows"
+msgstr "Windows 恢复"
+
+#: nucleo/src/model.rs:453
+msgid "Arranque BIOS"
+msgstr "BIOS 启动"
+
+#: nucleo/src/model.rs:460
+msgid "Protección GPT"
+msgstr "GPT 保护"
+
+#: nucleo/src/ops.rs:47
+msgid "FAT32 (compatible)"
+msgstr "FAT32（兼容）"
+
+#: nucleo/src/ops.rs:52
+msgid "Intercambio (Linux)"
+msgstr "交换空间 (Linux)"
+
+#: nucleo/src/ops.rs:66
+msgid "intercambio"
+msgstr "交换空间"
+
+#: nucleo/src/ops.rs:67
+msgid "sin formato"
+msgstr "无格式"
+
+#: nucleo/src/ops.rs:202
+msgid "No se puede formatear como {fs} porque falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "缺少“{program}”程序，无法格式化为 {fs}。请安装“{package}”软件包，然后重试。"
+
+#: nucleo/src/ops.rs:220
+msgid "El nombre no puede contener saltos de línea ni caracteres de control."
+msgstr "名称不能包含换行符或控制字符。"
+
+#: nucleo/src/ops.rs:223
+msgid "El nombre no puede empezar por un guion."
+msgstr "名称不能以连字符开头。"
+
+#: nucleo/src/ops.rs:228
+msgid "El nombre no puede contener «/»."
+msgstr "名称不能包含“/”。"
+
+#: nucleo/src/ops.rs:231
+msgid "El nombre no puede ser «..» ni contenerlo como palabra suelta."
+msgstr "名称不能是“..”，也不能包含独立的“..”。"
+
+#: nucleo/src/ops.rs:236
+msgid "En FAT32 el nombre solo admite letras sin tilde, números, espacios, guiones y guiones bajos."
+msgstr "在 FAT32 中，名称只能使用英文字母、数字、空格、连字符和下划线。"
+
+#: nucleo/src/ops.rs:239
+msgid "En FAT32 el nombre no puede contener «{symbol}»."
+msgstr "在 FAT32 中，名称不能包含“{symbol}”。"
+
+#: nucleo/src/ops.rs:245
+msgid "En exFAT el nombre no puede contener «{symbol}»."
+msgstr "在 exFAT 中，名称不能包含“{symbol}”。"
+
+#: nucleo/src/ops.rs:251
+msgid "En XFS el nombre no puede contener espacios."
+msgstr "在 XFS 中，名称不能包含空格。"
+
+#: nucleo/src/ops.rs:256
+msgid "En XFS el nombre no puede contener «{symbol}»."
+msgstr "在 XFS 中，名称不能包含“{symbol}”。"
+
+#: nucleo/src/ops.rs:269
+msgid "El nombre es demasiado largo: el nombre de una partición admite como máximo {max} caracteres."
+msgstr "名称太长：分区名称最多 {max} 个字符。"
+
+#: nucleo/src/ops.rs:271
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres."
+msgstr "名称太长：{fs} 卷的名称最多 {max} 个字符。"
+
+#: nucleo/src/ops.rs:273
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres, y las letras con tilde y la «ñ» cuentan doble."
+msgstr "名称太长：{fs} 卷的名称最多 {max} 个字符，而汉字等非英文字符每个要占多个字符。"
+
+#: nucleo/src/ops.rs:361
+msgid "El disco ha cambiado desde la última lectura; actualiza la lista de discos y vuelve a intentarlo."
+msgstr "磁盘自上次读取后已发生变化；请刷新磁盘列表后重试。"
+
+#: nucleo/src/ops.rs:362
+msgid "Esta operación solo se puede hacer sobre un disco conectado. Si es un archivo de imagen, conéctalo antes como disco."
+msgstr "此操作只能对已连接的磁盘进行。如果是映像文件，请先将其作为磁盘连接。"
+
+#: nucleo/src/ops.rs:363
+msgid "Es un disco de demostración: sirve para ver cómo funciona DiskNova, pero no se puede modificar."
+msgstr "这是演示磁盘：用于了解 DiskNova 的工作方式，但无法修改。"
+
+#: nucleo/src/ops.rs:364
+msgid "El volumen ha quedado desmontado."
+msgstr "该卷现在处于卸载状态。"
+
+#: nucleo/src/ops.rs:365
+msgid "Para hacer la operación se han desmontado volúmenes de este disco, y siguen desmontados."
+msgstr "为完成操作，此磁盘上的卷已被卸载，目前仍处于卸载状态。"
+
+#: nucleo/src/ops.rs:366
+msgid "El volumen se desconectó sin cerrar bien y tiene cambios pendientes de anotar. Móntalo y desmóntalo una vez para que se ponga al día y vuelve a intentarlo."
+msgstr "该卷上次未正常关闭就断开了连接，还有尚未写入的更改。请将其挂载再卸载一次以完成更新，然后重试。"
+
+#: nucleo/src/ops.rs:367
+msgid "No se han encontrado errores."
+msgstr "未发现错误。"
+
+#: nucleo/src/ops.rs:368
+msgid "Se han corregido errores."
+msgstr "错误已修复。"
+
+#: nucleo/src/ops.rs:369
+msgid "Hay errores que requieren reparación."
+msgstr "存在需要修复的错误。"
+
+#: nucleo/src/ops.rs:370
+msgid "El sistema no ha podido releer la tabla de particiones: desconecta y vuelve a conectar el disco, o reinicia el equipo, para ver los cambios."
+msgstr "系统未能重新读取分区表：请断开并重新连接磁盘，或重新启动电脑，以查看更改。"
+
+#: nucleo/src/ops.rs:371
+msgid "En NTFS solo se hace una revisión básica; la comprobación completa se hace desde Windows con «chkdsk /f»."
+msgstr "对 NTFS 只做基本检查；完整检查需在 Windows 中使用“chkdsk /f”进行。"
+
+#: nucleo/src/ops.rs:372
+msgid "El volumen está en uso, así que el resultado es orientativo: una comprobación fiable exige tenerlo desmontado."
+msgstr "该卷正在使用中，因此结果仅供参考：要得到可靠的检查结果，必须先将其卸载。"
+
+#: nucleo/src/ops.rs:377
+msgid "{text} {note}"
+msgstr "{text}{note}"
+
+#: nucleo/src/ops.rs:382
+msgid "{what}. {error}"
+msgstr "{what}。{error}"
+
+#: nucleo/src/ops.rs:387
+msgid "{what}."
+msgstr "{what}。"
+
+#: nucleo/src/ops.rs:417
+msgid "La partición {number} ya no existe en este disco. Actualiza la lista de discos."
+msgstr "此磁盘上已不存在分区 {number}。请刷新磁盘列表。"
+
+#: nucleo/src/ops.rs:445
+msgid "Este disco tiene tabla de particiones: elige una de sus particiones."
+msgstr "此磁盘有分区表：请选择其中一个分区。"
+
+#: nucleo/src/ops.rs:457
+msgid "partición {number}"
+msgstr "分区 {number}"
+
+#: nucleo/src/ops.rs:469
+msgid "contiene el sistema que está en marcha"
+msgstr "包含正在运行的系统"
+
+#: nucleo/src/ops.rs:476
+msgid "es la memoria de intercambio que el sistema está usando"
+msgstr "是系统正在使用的交换空间"
+
+#: nucleo/src/ops.rs:477
+msgid "el sistema lo está usando en {mountpoint}"
+msgstr "系统正在使用它（挂载于 {mountpoint}）"
+
+#: nucleo/src/ops.rs:478
+msgid "el sistema lo está usando"
+msgstr "系统正在使用它"
+
+#: nucleo/src/ops.rs:485
+msgid "un volumen cifrado abierto"
+msgstr "已打开的加密卷"
+
+#: nucleo/src/ops.rs:487
+msgid "volúmenes LVM activos"
+msgstr "活动的 LVM 卷"
+
+#: nucleo/src/ops.rs:489
+msgid "un RAID activo"
+msgstr "活动的 RAID"
+
+#: nucleo/src/ops.rs:491
+msgid "otros dispositivos que dependen de él"
+msgstr "依赖它的其他设备"
+
+#: nucleo/src/ops.rs:497
+msgid "{what} ({names})"
+msgstr "{what}（{names}）"
+
+#: nucleo/src/ops.rs:513
+msgid "No se puede eliminar «{name}»: {reason}."
+msgstr "无法删除“{name}”：{reason}。"
+
+#: nucleo/src/ops.rs:514
+msgid "No se puede formatear «{name}»: {reason}."
+msgstr "无法格式化“{name}”：{reason}。"
+
+#: nucleo/src/ops.rs:520
+msgid "No se puede eliminar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法删除“{name}”，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:521
+msgid "No se puede formatear «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法格式化“{name}”，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:529
+msgid "«{name}» es de solo lectura y no se puede modificar."
+msgstr "“{name}”为只读，无法修改。"
+
+#: nucleo/src/ops.rs:549
+msgid "{fs} necesita al menos {min}; aquí solo hay {size}."
+msgstr "{fs} 至少需要 {min}；这里只有 {size}。"
+
+#: nucleo/src/ops.rs:554
+msgid "{fs} no admite volúmenes de más de {max}; este tendría {size}. Elige exFAT, que tampoco tiene problemas de compatibilidad."
+msgstr "{fs} 不支持超过 {max} 的卷；此卷将有 {size}。请选择 exFAT，它同样没有兼容性问题。"
+
+#: nucleo/src/ops.rs:569
+msgid "El intercambio"
+msgstr "交换空间"
+
+#: nucleo/src/ops.rs:570
+msgid "Una partición sin formato"
+msgstr "无格式的分区"
+
+#: nucleo/src/ops.rs:580
+msgid "Borrar «{name}»"
+msgstr "抹掉“{name}”"
+
+#: nucleo/src/ops.rs:581
+msgid "Crear partición de {size}"
+msgstr "创建 {size} 的分区"
+
+#: nucleo/src/ops.rs:582
+msgid "Eliminar «{name}»"
+msgstr "删除“{name}”"
+
+#: nucleo/src/ops.rs:586
+msgid "Vaciar «{name}»"
+msgstr "清空“{name}”"
+
+#: nucleo/src/ops.rs:588
+msgid "Formatear «{name}» como {fs}"
+msgstr "将“{name}”格式化为 {fs}"
+
+#: nucleo/src/ops.rs:602
+msgid "Ampliar «{name}» a {size}"
+msgstr "将“{name}”扩大到 {size}"
+
+#: nucleo/src/ops.rs:604
+msgid "Reducir «{name}» a {size}"
+msgstr "将“{name}”缩小到 {size}"
+
+#: nucleo/src/ops.rs:610
+msgid "Quitar el nombre de «{name}»"
+msgstr "移除“{name}”的名称"
+
+#: nucleo/src/ops.rs:612
+msgid "Renombrar «{name}» como «{label}»"
+msgstr "将“{name}”重命名为“{label}”"
+
+#: nucleo/src/ops.rs:618
+msgid "Marcar «{name}» como partición de arranque"
+msgstr "将“{name}”设为启动分区"
+
+#: nucleo/src/ops.rs:620
+msgid "Quitar la marca de arranque de «{name}»"
+msgstr "移除“{name}”的启动标志"
+
+#: nucleo/src/ops.rs:626
+msgid "Reparar «{name}»"
+msgstr "修复“{name}”"
+
+#: nucleo/src/ops.rs:628
+msgid "Comprobar «{name}»"
+msgstr "检查“{name}”"
+
+#: nucleo/src/ops.rs:631
+msgid "Guardar una copia de la tabla de particiones"
+msgstr "保存分区表备份"
+
+#: nucleo/src/ops.rs:632
+msgid "Restaurar la tabla de particiones"
+msgstr "还原分区表"
+
+#: nucleo/src/ops.rs:649
+msgid "Se borrarán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "“{name}”（{size}）上的所有数据都将被抹掉。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:652
+msgid "Se borrarán todos los datos y su partición de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "“{name}”（{size}）上的所有数据及其分区都将被抹掉。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:653
+msgid "Se borrarán todos los datos y sus {n} particiones de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "“{name}”（{size}）上的所有数据及其 {n} 个分区都将被抹掉。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:661
+msgid "Se creará una partición vacía en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "将在可用空间中创建一个空分区。其他卷不受影响。"
+
+#: nucleo/src/ops.rs:663
+msgid "Se creará una partición {fs} en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "将在可用空间中创建一个 {fs} 分区。其他卷不受影响。"
+
+#: nucleo/src/ops.rs:668
+msgid "Se perderán todos los datos de «{name}» ({size}) y su espacio quedará libre. Esta acción no se puede deshacer."
+msgstr "“{name}”（{size}）上的所有数据都将丢失，其空间将变为可用空间。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:670
+msgid "Las particiones lógicas que van detrás cambiarán de número."
+msgstr "排在后面的逻辑分区编号会发生变化。"
+
+#: nucleo/src/ops.rs:678
+msgid "Se perderán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "“{name}”（{size}）上的所有数据都将丢失。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:684
+msgid "Los datos se conservan, pero conviene tener una copia de seguridad antes de reducir un volumen. Puede tardar varios minutos: no desconectes el disco."
+msgstr "数据会保留，但缩小卷之前最好先做一份备份。可能需要几分钟：请勿断开磁盘。"
+
+#: nucleo/src/ops.rs:686
+msgid "Los datos se conservan. No desconectes el disco hasta que termine."
+msgstr "数据会保留。完成之前请勿断开磁盘。"
+
+#: nucleo/src/ops.rs:689
+msgid "El volumen se desmontará mientras dure la operación."
+msgstr "操作期间该卷将被卸载。"
+
+#: nucleo/src/ops.rs:699
+msgid "Solo cambia el nombre; los datos no se tocan. El volumen se desmontará para hacerlo."
+msgstr "只更改名称，不会改动数据。为此需要卸载该卷。"
+
+#: nucleo/src/ops.rs:701
+msgid "Solo cambia el nombre; los datos no se tocan."
+msgstr "只更改名称，不会改动数据。"
+
+#: nucleo/src/ops.rs:708
+msgid "El equipo intentará arrancar desde esta partición. Las demás particiones del disco dejarán de estar marcadas."
+msgstr "电脑将尝试从此分区启动。磁盘上其他分区的启动标志将被移除。"
+
+#: nucleo/src/ops.rs:710
+msgid "El disco se quedará sin partición de arranque marcada; algunos equipos antiguos no podrán arrancar desde él."
+msgstr "磁盘上将没有带启动标志的分区；一些旧电脑将无法从它启动。"
+
+#: nucleo/src/ops.rs:716
+msgid "Se revisará el sistema de archivos y se corregirán los errores que se encuentren. Puede tardar varios minutos."
+msgstr "将检查文件系统并修复发现的错误。可能需要几分钟。"
+
+#: nucleo/src/ops.rs:718
+msgid "Se revisará el sistema de archivos sin modificar nada. Puede tardar varios minutos."
+msgstr "将检查文件系统，不做任何修改。可能需要几分钟。"
+
+#: nucleo/src/ops.rs:721
+msgid "El volumen se desmontará para hacerlo."
+msgstr "为此需要卸载该卷。"
+
+#: nucleo/src/ops.rs:726
+msgid "Se guardará la posición y el tamaño de las particiones, no su contenido. Sirve para recuperarlas si la tabla se daña."
+msgstr "将保存各分区的位置和大小，不包括其内容。分区表损坏时可用它来恢复分区。"
+
+#: nucleo/src/ops.rs:728
+msgid "La tabla de particiones de «{name}» se sustituirá por la de la copia. Las particiones creadas o cambiadas después de hacer la copia dejarán de ser accesibles. Esta acción no se puede deshacer."
+msgstr "“{name}”的分区表将被替换为备份中的分区表。备份之后创建或更改的分区将无法再访问。此操作无法撤销。"
+
+#: nucleo/src/ops.rs:777
+msgid "La partición extendida contiene particiones lógicas. Elimínalas antes de eliminar la extendida."
+msgstr "扩展分区中包含逻辑分区。请先删除它们，再删除扩展分区。"
+
+#: nucleo/src/ops.rs:788
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso: {reason}. Para eliminarla, arranca el equipo desde otro disco o memoria USB."
+msgstr "删除此分区会使后面的分区编号发生变化，而“{name}”正在使用中：{reason}。要删除它，请从其他磁盘或 U 盘启动电脑。"
+
+#: nucleo/src/ops.rs:793
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso. Desmóntala antes."
+msgstr "删除此分区会使后面的分区编号发生变化，而“{name}”正在使用中。请先将其卸载。"
+
+#: nucleo/src/ops.rs:796
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "删除此分区会使后面的分区编号发生变化，而“{name}”包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:807
+msgid "La partición extendida solo es un contenedor de particiones lógicas y no se puede formatear."
+msgstr "扩展分区只是逻辑分区的容器，无法格式化。"
+
+#: nucleo/src/ops.rs:824
+msgid "El tamaño nuevo debe ser un múltiplo del tamaño de sector del disco."
+msgstr "新大小必须是磁盘扇区大小的整数倍。"
+
+#: nucleo/src/ops.rs:828
+msgid "«{name}» no se puede reducir en este momento; solo se puede ampliar."
+msgstr "“{name}”目前无法缩小，只能扩大。"
+
+#: nucleo/src/ops.rs:830
+msgid "«{name}» no se puede reducir por debajo de {min}."
+msgstr "“{name}”不能缩小到 {min} 以下。"
+
+#: nucleo/src/ops.rs:835
+msgid "«{name}» no se puede ampliar: no hay espacio libre justo a continuación."
+msgstr "“{name}”无法扩大：其后没有紧邻的可用空间。"
+
+#: nucleo/src/ops.rs:837
+msgid "«{name}» no se puede ampliar por encima de {max}: no hay más espacio libre a continuación."
+msgstr "“{name}”不能扩大到 {max} 以上：其后没有更多可用空间。"
+
+#: nucleo/src/ops.rs:841
+msgid "«{name}» ya tiene ese tamaño."
+msgstr "“{name}”已经是这个大小。"
+
+#: nucleo/src/ops.rs:853
+msgid "No se puede cambiar el nombre de «{name}» mientras el sistema lo usa: {reason}."
+msgstr "系统正在使用“{name}”，无法重命名：{reason}。"
+
+#: nucleo/src/ops.rs:862
+msgid "La partición extendida no lleva nombre."
+msgstr "扩展分区没有名称。"
+
+#: nucleo/src/ops.rs:868
+msgid "«{name}» no tiene formato, así que no puede llevar nombre. Formatéalo primero."
+msgstr "“{name}”没有格式，因此不能命名。请先格式化。"
+
+#: nucleo/src/ops.rs:870
+msgid "No se puede cambiar el nombre de un volumen de tipo {fs}."
+msgstr "{fs} 类型的卷无法重命名。"
+
+#: nucleo/src/ops.rs:878
+msgid "La marca de arranque solo existe en los discos MBR. En un disco GPT el equipo arranca desde la partición «Sistema EFI»."
+msgstr "只有 MBR 磁盘才有启动标志。在 GPT 磁盘上，电脑从“EFI 系统”分区启动。"
+
+#: nucleo/src/ops.rs:881
+msgid "Solo las particiones primarias pueden marcarse como partición de arranque."
+msgstr "只有主分区才能设为启动分区。"
+
+#: nucleo/src/ops.rs:886
+msgid "«{name}» ya es la partición de arranque."
+msgstr "“{name}”已经是启动分区。"
+
+#: nucleo/src/ops.rs:888
+msgid "«{name}» no está marcada como partición de arranque."
+msgstr "“{name}”没有被设为启动分区。"
+
+#: nucleo/src/ops.rs:896
+msgid "Este disco no tiene tabla de particiones, así que no hay nada que guardar."
+msgstr "此磁盘没有分区表，因此没有可保存的内容。"
+
+#: nucleo/src/ops.rs:899
+msgid "Elige dónde guardar la copia."
+msgstr "请选择备份的保存位置。"
+
+#: nucleo/src/ops.rs:902
+msgid "Elige un archivo normal para guardar la copia, no un dispositivo."
+msgstr "请选择普通文件来保存备份，而不是设备。"
+
+#: nucleo/src/ops.rs:928
+msgid "No se puede borrar «{name}»: {reason}."
+msgstr "无法抹掉“{name}”：{reason}。"
+
+#: nucleo/src/ops.rs:929
+msgid "No se puede restaurar la tabla de «{name}»: {reason}."
+msgstr "无法还原“{name}”的分区表：{reason}。"
+
+#: nucleo/src/ops.rs:930
+#: nucleo/src/ops.rs:1897
+msgid "No se puede desmontar «{name}»: {reason}."
+msgstr "无法卸载“{name}”：{reason}。"
+
+#: nucleo/src/ops.rs:937
+msgid "No se puede borrar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "无法抹掉“{name}”，因为它的分区“{partition}”正在使用中：{reason}。"
+
+#: nucleo/src/ops.rs:939
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "无法还原“{name}”的分区表，因为它的分区“{partition}”正在使用中：{reason}。"
+
+#: nucleo/src/ops.rs:941
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "无法卸载“{name}”，因为它的分区“{partition}”正在使用中：{reason}。"
+
+#: nucleo/src/ops.rs:947
+msgid "No se puede borrar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法抹掉“{name}”，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:948
+msgid "No se puede restaurar la tabla de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法还原“{name}”的分区表，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:949
+#: nucleo/src/ops.rs:1892
+msgid "No se puede desmontar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法卸载“{name}”，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:957
+msgid "No se puede borrar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法抹掉“{name}”，因为它的分区“{partition}”包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:960
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法还原“{name}”的分区表，因为它的分区“{partition}”包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:966
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法卸载“{name}”，因为它的分区“{partition}”包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:984
+msgid "Una tabla MBR no puede usar discos de más de 2 TiB. Elige GPT para este disco."
+msgstr "MBR 分区表不能用于超过 2 TiB 的磁盘。请为此磁盘选择 GPT。"
+
+#: nucleo/src/ops.rs:991
+msgid "El disco es demasiado pequeño para tener tabla de particiones."
+msgstr "磁盘太小，无法容纳分区表。"
+
+#: nucleo/src/ops.rs:1001
+msgid "Este disco no tiene tabla de particiones. Usa «Borrar» sobre el disco para prepararlo y después podrás crear particiones."
+msgstr "此磁盘没有分区表。请先对磁盘使用“抹掉”进行准备，之后即可创建分区。"
+
+#: nucleo/src/ops.rs:1004
+msgid "La posición y el tamaño de la partición nueva deben ser múltiplos de 1 MiB."
+msgstr "新分区的位置和大小必须是 1 MiB 的整数倍。"
+
+#: nucleo/src/ops.rs:1006
+msgid "El tamaño indicado no es válido."
+msgstr "指定的大小无效。"
+
+#: nucleo/src/ops.rs:1017
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente. Aquí la partición nueva puede medir como máximo {size}."
+msgstr "下一个逻辑分区之前必须留出 1 MiB 的空闲空间。在这里，新分区最大为 {size}。"
+
+#: nucleo/src/ops.rs:1021
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente, y en este hueco no queda sitio."
+msgstr "下一个逻辑分区之前必须留出 1 MiB 的空闲空间，而这块可用空间已容纳不下。"
+
+#: nucleo/src/ops.rs:1024
+msgid "La partición nueva no cabe en el espacio libre elegido. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "所选的可用空间容纳不下新分区。请刷新磁盘列表后重试。"
+
+#: nucleo/src/ops.rs:1029
+msgid "Este disco MBR ya tiene sus cuatro particiones primarias. Solo se pueden crear más dentro de la partición extendida."
+msgstr "此 MBR 磁盘已有四个主分区。只能在扩展分区内继续创建分区。"
+
+#: nucleo/src/ops.rs:1031
+msgid "Un disco MBR admite como máximo cuatro particiones y este ya las tiene. Elimina alguna, o borra el disco con una tabla GPT."
+msgstr "MBR 磁盘最多支持四个分区，而此磁盘已达上限。请删除其中一个，或改用 GPT 分区表抹掉磁盘。"
+
+#: nucleo/src/ops.rs:1035
+msgid "Este disco ya tiene {max} particiones, el máximo de una tabla GPT."
+msgstr "此磁盘已有 {max} 个分区，达到了 GPT 分区表的上限。"
+
+#: nucleo/src/ops.rs:1054
+msgid "«{name}» no tiene formato: no hay nada que comprobar."
+msgstr "“{name}”没有格式：没有可检查的内容。"
+
+#: nucleo/src/ops.rs:1055
+msgid "El espacio de intercambio no guarda archivos y no necesita comprobación."
+msgstr "交换空间不存放文件，无需检查。"
+
+#: nucleo/src/ops.rs:1056
+msgid "No se puede comprobar un volumen de tipo {fs}."
+msgstr "{fs} 类型的卷无法检查。"
+
+#: nucleo/src/ops.rs:1060
+msgid "No se puede comprobar «{name}» porque contiene {holders}."
+msgstr "无法检查“{name}”，因为它包含{holders}。"
+
+#: nucleo/src/ops.rs:1065
+msgid "Btrfs se repara por sí mismo mientras está en uso; aquí solo se puede comprobar."
+msgstr "Btrfs 在使用过程中会自行修复；在这里只能进行检查。"
+
+#: nucleo/src/ops.rs:1069
+msgid "No se puede reparar «{name}» mientras el sistema lo usa: {reason}. Arranca el equipo desde otro disco o memoria USB para repararlo."
+msgstr "系统正在使用“{name}”，无法修复：{reason}。请从其他磁盘或 U 盘启动电脑后再修复。"
+
+#: nucleo/src/ops.rs:1075
+msgid "No se puede comprobar «{name}» mientras el sistema lo usa: {reason}."
+msgstr "系统正在使用“{name}”，无法检查：{reason}。"
+
+#: nucleo/src/ops.rs:1156
+msgid "La partición ya no existe en este disco. Actualiza la lista de discos."
+msgstr "此磁盘上已不存在该分区。请刷新磁盘列表。"
+
+#: nucleo/src/ops.rs:1160
+msgid "La partición extendida no se puede redimensionar; redimensiona las particiones lógicas que contiene."
+msgstr "扩展分区无法调整大小；请调整其中逻辑分区的大小。"
+
+#: nucleo/src/ops.rs:1163
+msgid "No se puede cambiar el tamaño de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "无法调整“{name}”的大小，因为它包含{holders}。请先将其关闭或停用。"
+
+#: nucleo/src/ops.rs:1174
+msgid "Los volúmenes {fs} no se pueden redimensionar conservando los datos. Copia su contenido a otro sitio, elimina la partición y créala de nuevo con el tamaño que quieras."
+msgstr "{fs} 卷无法在保留数据的情况下调整大小。请将其内容复制到别处，删除该分区，再按所需大小重新创建。"
+
+#: nucleo/src/ops.rs:1178
+msgid "No se puede cambiar el tamaño de un volumen de tipo {fs}."
+msgstr "{fs} 类型的卷无法调整大小。"
+
+#: nucleo/src/ops.rs:1181
+msgid "«{name}» está en uso por el sistema, así que solo se puede ampliar, y no hay espacio libre justo a continuación."
+msgstr "“{name}”正被系统使用，因此只能扩大，而其后没有紧邻的可用空间。"
+
+#: nucleo/src/ops.rs:1185
+msgid "No se puede cambiar el tamaño de «{name}» mientras el sistema lo usa."
+msgstr "系统正在使用“{name}”，无法调整其大小。"
+
+#: nucleo/src/ops.rs:1193
+msgid "Los volúmenes {fs} solo se pueden ampliar, y no hay espacio libre justo a continuación de «{name}»."
+msgstr "{fs} 卷只能扩大，而“{name}”之后没有紧邻的可用空间。"
+
+#: nucleo/src/ops.rs:1196
+msgid "Los volúmenes {fs} se amplían mientras están montados. Monta «{name}» y vuelve a intentarlo."
+msgstr "{fs} 卷需要在挂载状态下扩大。请挂载“{name}”后重试。"
+
+#: nucleo/src/ops.rs:1202
+msgid "«{name}» es memoria de intercambio en uso. Desactívala antes de cambiar su tamaño."
+msgstr "“{name}”是正在使用的交换空间。请先将其停用，再调整大小。"
+
+#: nucleo/src/ops.rs:1209
+msgid "«{name}» no se puede cambiar de tamaño: no admite reducirse más y no hay espacio libre justo a continuación."
+msgstr "“{name}”无法调整大小：它不能再缩小，其后也没有紧邻的可用空间。"
+
+#: nucleo/src/ops.rs:1250
+msgid "No se ha podido interpretar la tabla de particiones del disco."
+msgstr "无法解析磁盘的分区表。"
+
+#: nucleo/src/ops.rs:1299
+#: nucleo/src/ops.rs:1732
+msgid "No se ha podido abrir {file}: {reason}."
+msgstr "无法打开 {file}：{reason}。"
+
+#: nucleo/src/ops.rs:1301
+#: nucleo/src/ops.rs:1304
+msgid "{file} no es una copia de la tabla de particiones."
+msgstr "{file} 不是分区表备份。"
+
+#: nucleo/src/ops.rs:1303
+msgid "No se ha podido leer {file}: {reason}."
+msgstr "无法读取 {file}：{reason}。"
+
+#: nucleo/src/ops.rs:1309
+msgid "el archivo o la carpeta no existe"
+msgstr "文件或文件夹不存在"
+
+#: nucleo/src/ops.rs:1312
+msgid "no queda espacio en el destino"
+msgstr "目标位置没有空间了"
+
+#: nucleo/src/ops.rs:1313
+msgid "el destino es de solo lectura"
+msgstr "目标为只读"
+
+#: nucleo/src/ops.rs:1346
+msgid "El archivo no es una copia de la tabla de particiones hecha con DiskNova o con sfdisk."
+msgstr "该文件不是用 DiskNova 或 sfdisk 制作的分区表备份。"
+
+#: nucleo/src/ops.rs:1372
+msgid "La copia usa un tipo de tabla ({kind}) que DiskNova no gestiona."
+msgstr "备份使用的分区表类型（{kind}）不受 DiskNova 支持。"
+
+#: nucleo/src/ops.rs:1395
+msgid "La copia es de un disco con sectores de {dump_sector} bytes y este los tiene de {sector}: no se puede restaurar aquí."
+msgstr "备份来自扇区大小为 {dump_sector} 字节的磁盘，而此磁盘为 {sector} 字节：无法在此还原。"
+
+#: nucleo/src/ops.rs:1403
+msgid "La copia es de un disco más grande: necesita al menos {needed} y este tiene {size}."
+msgstr "备份来自更大的磁盘：至少需要 {needed}，而此磁盘只有 {size}。"
+
+#: nucleo/src/ops.rs:1568
+msgid "Falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "缺少“{program}”程序。请安装“{package}”软件包，然后重试。"
+
+#: nucleo/src/ops.rs:1575
+msgid "El dispositivo está en uso: cierra los programas que lo estén usando, desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "设备正在使用中：请关闭正在使用它的程序，卸载其中的卷，然后重试。"
+
+#: nucleo/src/ops.rs:1577
+msgid "No hay permiso para modificar este dispositivo."
+msgstr "没有权限修改此设备。"
+
+#: nucleo/src/ops.rs:1579
+msgid "El disco ya no está conectado. Actualiza la lista de discos."
+msgstr "磁盘已不再连接。请刷新磁盘列表。"
+
+#: nucleo/src/ops.rs:1581
+msgid "El dispositivo está protegido contra escritura."
+msgstr "设备已写保护。"
+
+#: nucleo/src/ops.rs:1583
+msgid "Ha habido un error de lectura o escritura: el disco puede estar dañado."
+msgstr "发生读取或写入错误：磁盘可能已损坏。"
+
+#: nucleo/src/ops.rs:1612
+msgid "{what} (código de error {code})."
+msgstr "{what}（错误代码 {code}）。"
+
+#: nucleo/src/ops.rs:1615
+msgid ""
+"{what}. {hint}\n"
+"{detail}"
+msgstr ""
+"{what}。{hint}\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1616
+msgid ""
+"{what}:\n"
+"{detail}"
+msgstr ""
+"{what}：\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1704
+msgid "Actualizando la lista de particiones…"
+msgstr "正在更新分区列表…"
+
+#: nucleo/src/ops.rs:1725
+msgid "No se ha podido leer el tamaño de {device}"
+msgstr "无法读取 {device} 的大小"
+
+#: nucleo/src/ops.rs:1738
+#: nucleo/src/ops.rs:2643
+msgid "No se ha podido leer la tabla de particiones"
+msgstr "无法读取分区表"
+
+#: nucleo/src/ops.rs:1752
+msgid "Comprobando el estado del disco…"
+msgstr "正在检查磁盘状态…"
+
+#: nucleo/src/ops.rs:1810
+msgid "«{name}» está en uso por el sistema y no se puede desmontar."
+msgstr "“{name}”正被系统使用，无法卸载。"
+
+#: nucleo/src/ops.rs:1812
+#: nucleo/src/ops.rs:1915
+msgid "Desmontando «{name}»…"
+msgstr "正在卸载“{name}”…"
+
+#: nucleo/src/ops.rs:1813
+msgid "No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo"
+msgstr "无法卸载“{name}”，因为它正在使用中。请关闭正在使用它的程序和文件夹，然后重试"
+
+#: nucleo/src/ops.rs:1856
+msgid "No se ha podido comprobar qué hay montado en el disco"
+msgstr "无法确认磁盘上挂载了哪些内容"
+
+#: nucleo/src/ops.rs:1919
+msgid "No se ha podido desactivar el intercambio de «{name}»"
+msgstr "无法停用“{name}”的交换空间"
+
+#: nucleo/src/ops.rs:1921
+msgid "No se ha podido desmontar «{name}»"
+msgstr "无法卸载“{name}”"
+
+#: nucleo/src/ops.rs:1930
+msgid ""
+"No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo.\n"
+"{detail}"
+msgstr ""
+"无法卸载“{name}”，因为它正在使用中。请关闭正在使用它的程序和文件夹，然后重试。\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1944
+msgid "No se ha podido desmontar todo lo que hay montado en «{name}». Desmonta sus volúmenes a mano y vuelve a intentarlo."
+msgstr "无法卸载“{name}”上挂载的全部内容。请手动卸载其中的卷，然后重试。"
+
+#: nucleo/src/ops.rs:1953
+msgid "No se ha podido borrar el contenido anterior"
+msgstr "无法清除原有内容"
+
+#: nucleo/src/ops.rs:1964
+msgid "Formateando como {fs}…"
+msgstr "正在格式化为 {fs}…"
+
+#: nucleo/src/ops.rs:1982
+msgid "No se ha podido formatear como {fs}"
+msgstr "无法格式化为 {fs}"
+
+#: nucleo/src/ops.rs:1998
+#: nucleo/src/ops.rs:2122
+msgid "Borrando el contenido anterior…"
+msgstr "正在清除原有内容…"
+
+#: nucleo/src/ops.rs:2014
+msgid "«{name}» se ha borrado por completo y ha quedado vacío."
+msgstr "“{name}”已被完全抹掉，现在是空的。"
+
+#: nucleo/src/ops.rs:2017
+#: nucleo/src/ops.rs:2039
+msgid "«{name}» se ha borrado y formateado como {fs}."
+msgstr "“{name}”已抹掉并格式化为 {fs}。"
+
+#: nucleo/src/ops.rs:2020
+msgid "Creando la tabla de particiones {table}…"
+msgstr "正在创建 {table} 分区表…"
+
+#: nucleo/src/ops.rs:2026
+msgid "No se ha podido crear la tabla de particiones"
+msgstr "无法创建分区表"
+
+#: nucleo/src/ops.rs:2029
+msgid "«{name}» se ha borrado y tiene una tabla de particiones {table} vacía."
+msgstr "“{name}”已抹掉，现有一个空的 {table} 分区表。"
+
+#: nucleo/src/ops.rs:2032
+msgid "No se ha podido poner nombre a la partición"
+msgstr "无法为分区命名"
+
+#: nucleo/src/ops.rs:2038
+msgid "El disco se ha borrado y tiene una partición nueva, pero no se ha podido formatear. {error}"
+msgstr "磁盘已抹掉并有了一个新分区，但未能格式化。{error}"
+
+#: nucleo/src/ops.rs:2071
+msgid "Creando la partición…"
+msgstr "正在创建分区…"
+
+#: nucleo/src/ops.rs:2074
+msgid "No se ha podido crear la partición"
+msgstr "无法创建分区"
+
+#: nucleo/src/ops.rs:2078
+msgid "La partición se ha creado, pero no se ha podido localizar. Actualiza la lista de discos antes de seguir."
+msgstr "分区已创建，但无法找到它。请先刷新磁盘列表再继续。"
+
+#: nucleo/src/ops.rs:2082
+msgid "La partición se ha creado, pero no se le ha podido poner nombre"
+msgstr "分区已创建，但未能为其命名"
+
+#: nucleo/src/ops.rs:2086
+msgid "Se ha creado una partición sin formato de {size}."
+msgstr "已创建 {size} 的无格式分区。"
+
+#: nucleo/src/ops.rs:2089
+msgid "La partición se ha creado, pero no se ha podido formatear. {error}"
+msgstr "分区已创建，但未能格式化。{error}"
+
+#: nucleo/src/ops.rs:2090
+msgid "Se ha creado una partición {fs} de {size}."
+msgstr "已创建 {size} 的 {fs} 分区。"
+
+#: nucleo/src/ops.rs:2103
+msgid "Borrando el contenido…"
+msgstr "正在清除内容…"
+
+#: nucleo/src/ops.rs:2106
+msgid "Eliminando «{name}»…"
+msgstr "正在删除“{name}”…"
+
+#: nucleo/src/ops.rs:2107
+msgid "No se ha podido eliminar la partición"
+msgstr "无法删除分区"
+
+#: nucleo/src/ops.rs:2109
+msgid "Se ha eliminado «{name}»; su espacio ha quedado libre."
+msgstr "已删除“{name}”；其空间已变为可用空间。"
+
+#: nucleo/src/ops.rs:2126
+msgid "«{name}» se ha vaciado y ha quedado sin formato."
+msgstr "“{name}”已清空，现在没有格式。"
+
+#: nucleo/src/ops.rs:2136
+msgid "Ajustando el tipo de partición…"
+msgstr "正在调整分区类型…"
+
+#: nucleo/src/ops.rs:2137
+msgid "No se ha podido ajustar el tipo de la partición"
+msgstr "无法调整分区类型"
+
+#: nucleo/src/ops.rs:2142
+#: nucleo/src/ops.rs:2414
+msgid "No se ha podido cambiar el nombre de la partición"
+msgstr "无法更改分区名称"
+
+#: nucleo/src/ops.rs:2149
+msgid "«{name}» ha quedado vacío. {error}"
+msgstr "“{name}”现在是空的。{error}"
+
+#: nucleo/src/ops.rs:2151
+msgid "«{name}» se ha formateado como {fs}."
+msgstr "“{name}”已格式化为 {fs}。"
+
+#: nucleo/src/ops.rs:2158
+msgid "Cambiando el tamaño de la partición…"
+msgstr "正在调整分区大小…"
+
+#: nucleo/src/ops.rs:2161
+msgid "No se ha podido cambiar el tamaño de la partición"
+msgstr "无法调整分区大小"
+
+#: nucleo/src/ops.rs:2168
+#: nucleo/src/ops.rs:2224
+#: nucleo/src/ops.rs:2521
+msgid "Comprobando el sistema de archivos…"
+msgstr "正在检查文件系统…"
+
+#: nucleo/src/ops.rs:2169
+#: nucleo/src/ops.rs:2522
+msgid "No se ha podido comprobar el sistema de archivos"
+msgstr "无法检查文件系统"
+
+#: nucleo/src/ops.rs:2173
+msgid "El sistema de archivos tiene errores. Repáralo con «Reparar» y vuelve a intentarlo; no se ha cambiado nada."
+msgstr "文件系统有错误。请用“修复”将其修复后重试；未做任何更改。"
+
+#: nucleo/src/ops.rs:2180
+#: nucleo/src/ops.rs:2243
+#: nucleo/src/ops.rs:2247
+#: nucleo/src/ops.rs:2314
+msgid "Ajustando el sistema de archivos…"
+msgstr "正在调整文件系统…"
+
+#: nucleo/src/ops.rs:2182
+msgid "No se ha podido ajustar el tamaño del sistema de archivos"
+msgstr "无法调整文件系统的大小"
+
+#: nucleo/src/ops.rs:2187
+msgid "No se ha podido calcular el tamaño mínimo del volumen"
+msgstr "无法计算卷的最小大小"
+
+#: nucleo/src/ops.rs:2225
+msgid "No se ha podido comprobar el volumen NTFS. Si se usa también con Windows, apágalo del todo (sin inicio rápido ni hibernación) y pasa «chkdsk /f» desde Windows"
+msgstr "无法检查 NTFS 卷。如果它也在 Windows 中使用，请将 Windows 完全关机（不使用快速启动和休眠），并在 Windows 中运行“chkdsk /f”"
+
+#: nucleo/src/ops.rs:2232
+msgid "No se ha podido calcular el tamaño mínimo del volumen NTFS."
+msgstr "无法计算 NTFS 卷的最小大小。"
+
+#: nucleo/src/ops.rs:2237
+msgid "No se ha podido ajustar el tamaño del volumen NTFS"
+msgstr "无法调整 NTFS 卷的大小"
+
+#: nucleo/src/ops.rs:2241
+msgid "Simulando el cambio de tamaño…"
+msgstr "正在模拟调整大小…"
+
+#: nucleo/src/ops.rs:2264
+msgid "Preparando de nuevo el intercambio…"
+msgstr "正在重新准备交换空间…"
+
+#: nucleo/src/ops.rs:2273
+msgid "No se ha podido preparar el espacio de intercambio"
+msgstr "无法准备交换空间"
+
+#: nucleo/src/ops.rs:2303
+msgid "Monta «{name}» y vuelve a intentarlo."
+msgstr "请挂载“{name}”后重试。"
+
+#: nucleo/src/ops.rs:2315
+msgid "No se ha podido ampliar el sistema de archivos"
+msgstr "无法扩大文件系统"
+
+#: nucleo/src/ops.rs:2328
+msgid "«{name}» no se puede redimensionar."
+msgstr "“{name}”无法调整大小。"
+
+#: nucleo/src/ops.rs:2333
+msgid "«{name}» se ha ampliado a {size}."
+msgstr "“{name}”已扩大到 {size}。"
+
+#: nucleo/src/ops.rs:2363
+msgid "«{name}» no se puede reducir."
+msgstr "“{name}”无法缩小。"
+
+#: nucleo/src/ops.rs:2369
+msgid "«{name}» se ha reducido a {size}."
+msgstr "“{name}”已缩小到 {size}。"
+
+#: nucleo/src/ops.rs:2389
+msgid "Cambiando el nombre…"
+msgstr "正在重命名…"
+
+#: nucleo/src/ops.rs:2390
+msgid "No se ha podido cambiar el nombre del volumen"
+msgstr "无法更改卷的名称"
+
+#: nucleo/src/ops.rs:2406
+msgid "«{name}» no puede llevar nombre."
+msgstr "“{name}”不能命名。"
+
+#: nucleo/src/ops.rs:2413
+msgid "Cambiando el nombre de la partición…"
+msgstr "正在更改分区名称…"
+
+#: nucleo/src/ops.rs:2420
+msgid "Se ha quitado el nombre de «{name}»."
+msgstr "已移除“{name}”的名称。"
+
+#: nucleo/src/ops.rs:2422
+msgid "«{name}» ahora se llama «{label}»."
+msgstr "“{name}”现已命名为“{label}”。"
+
+#: nucleo/src/ops.rs:2452
+msgid "Cambiando la marca de arranque…"
+msgstr "正在更改启动标志…"
+
+#: nucleo/src/ops.rs:2453
+msgid "No se ha podido cambiar la marca de arranque"
+msgstr "无法更改启动标志"
+
+#: nucleo/src/ops.rs:2475
+msgid "«{name}» es ahora la partición de arranque."
+msgstr "“{name}”现在是启动分区。"
+
+#: nucleo/src/ops.rs:2477
+msgid "«{name}» ya no está marcada como partición de arranque."
+msgstr "“{name}”不再被设为启动分区。"
+
+#: nucleo/src/ops.rs:2502
+msgid "No se han podido corregir todos los errores. Copia los datos importantes a otro disco cuanto antes y formatea el volumen."
+msgstr "未能修复所有错误。请尽快将重要数据复制到其他磁盘，然后格式化该卷。"
+
+#: nucleo/src/ops.rs:2504
+msgid "No se ha podido completar la comprobación."
+msgstr "检查未能完成。"
+
+#: nucleo/src/ops.rs:2508
+msgid "Se ha revisado el volumen y ha quedado listo para usarse."
+msgstr "该卷已检查完毕，可以使用了。"
+
+#: nucleo/src/ops.rs:2521
+msgid "Reparando el sistema de archivos…"
+msgstr "正在修复文件系统…"
+
+#: nucleo/src/ops.rs:2553
+msgid "Comprobando el resultado…"
+msgstr "正在检查结果…"
+
+#: nucleo/src/ops.rs:2600
+#: nucleo/src/ops.rs:2627
+msgid "Reparando a fondo…"
+msgstr "正在深度修复…"
+
+#: nucleo/src/ops.rs:2608
+#: nucleo/src/ops.rs:2633
+msgid "No se ha podido reparar el sistema de archivos"
+msgstr "无法修复文件系统"
+
+#: nucleo/src/ops.rs:2619
+msgid "Este volumen no se puede comprobar."
+msgstr "此卷无法检查。"
+
+#: nucleo/src/ops.rs:2627
+msgid "Repasando la reparación…"
+msgstr "正在复查修复结果…"
+
+#: nucleo/src/ops.rs:2642
+msgid "Leyendo la tabla de particiones…"
+msgstr "正在读取分区表…"
+
+#: nucleo/src/ops.rs:2649
+msgid "La tabla de particiones de este disco no se puede copiar."
+msgstr "此磁盘的分区表无法备份。"
+
+#: nucleo/src/ops.rs:2650
+msgid "Guardando la copia…"
+msgstr "正在保存备份…"
+
+#: nucleo/src/ops.rs:2651
+msgid "No se ha podido guardar la copia en {file}: {reason}."
+msgstr "无法将备份保存到 {file}：{reason}。"
+
+#: nucleo/src/ops.rs:2661
+msgid "Restaurando la tabla de particiones…"
+msgstr "正在还原分区表…"
+
+#: nucleo/src/ops.rs:2663
+msgid "No se ha podido restaurar la tabla de particiones"
+msgstr "无法还原分区表"
+
+#: nucleo/src/ops.rs:2666
+msgid "Se ha restaurado una tabla {table} vacía."
+msgstr "已还原一个空的 {table} 分区表。"
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} partición."
+msgstr "已还原 {table} 分区表，其中有 {n} 个分区。"
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} particiones."
+msgstr "已还原 {table} 分区表，其中有 {n} 个分区。"
+
+#: nucleo/src/ops.rs:2713
+msgid ""
+"{error}\n"
+"Si el problema es el nombre, prueba con uno sin tildes, eñes ni otros caracteres especiales."
+msgstr ""
+"{error}\n"
+"如果问题出在名称上，请尝试只使用英文字母和数字、不含特殊字符的名称。"
+
+#: nucleo/src/ops.rs:2719
+msgid "«{name}» no se puede reducir tanto: con los datos que contiene necesita al menos {min}. No se ha cambiado nada."
+msgstr "“{name}”不能缩小这么多：按其中的数据量，至少需要 {min}。未做任何更改。"
+
+#: nucleo/src/ops.rs:2727
+msgid "La partición se ha ampliado, pero su sistema de archivos sigue con el tamaño anterior; los datos están intactos. {error}"
+msgstr "分区已扩大，但其文件系统仍是原来的大小；数据完好无损。{error}"
+
+#: nucleo/src/ops.rs:2732
+msgid "El sistema de archivos se ha reducido, pero la partición conserva su tamaño; los datos están intactos. Puedes volver a ampliarla para recuperar el espacio. {error}"
+msgstr "文件系统已缩小，但分区仍保持原有大小；数据完好无损。可以重新将其扩大以收回空间。{error}"
+
+#: nucleo/src/runner.rs:81
+msgid "No se pudo ejecutar {path}: {error}"
+msgstr "无法运行 {path}：{error}"
+
+#: nucleo/src/runner.rs:115
+msgid "No se pudo esperar a {path}: {error}"
+msgstr "无法等待 {path} 结束：{error}"
+
+#: nucleo/src/runner.rs:169
+msgid "No hay permiso para abrir {path}."
+msgstr "没有权限打开 {path}。"
+
+#: nucleo/src/runner.rs:170
+msgid "{path} está en uso. Desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "{path} 正在使用中。请卸载其中的卷后重试。"
+
+#: nucleo/src/runner.rs:171
+msgid "{path} ya no está conectado."
+msgstr "{path} 已不再连接。"
+
+#: nucleo/src/runner.rs:172
+msgid "{path} es de solo lectura."
+msgstr "{path} 为只读。"
+
+#: nucleo/src/runner.rs:173
+msgid "No hay ningún medio en {path}."
+msgstr "{path} 中没有介质。"
+
+#: nucleo/src/runner.rs:174
+msgid "No se pudo abrir {path}: {error}"
+msgstr "无法打开 {path}：{error}"
+
+#: nucleo/src/runner.rs:184
+msgid "El programa «{program}» no está instalado."
+msgstr "程序“{program}”未安装。"
+
+#: nucleo/src/sys.rs:75
+msgid "No se encuentra el programa «lsblk», necesario para leer los discos. Instala el paquete util-linux."
+msgstr "找不到读取磁盘所需的“lsblk”程序。请安装 util-linux 软件包。"
+
+#: nucleo/src/sys.rs:99
+msgid "No se ha podido leer la lista de discos: lsblk ha terminado con el código {code}."
+msgstr "无法读取磁盘列表：lsblk 以代码 {code} 结束。"
+
+#: nucleo/src/sys.rs:101
+msgid "No se ha podido leer la lista de discos: {detail}"
+msgstr "无法读取磁盘列表：{detail}"
+
+#: nucleo/src/sys.rs:250
+msgid "No se ha podido interpretar la lista de discos que da lsblk: {error}"
+msgstr "无法解析 lsblk 给出的磁盘列表：{error}"
+
+#: nucleo/src/sys.rs:254
+msgid "No se ha podido interpretar la lista de discos: la respuesta de lsblk no tiene el formato esperado."
+msgstr "无法解析磁盘列表：lsblk 的响应不符合预期格式。"
+
+#: nucleo/src/sys.rs:691
+msgid "Personal"
+msgstr "个人"
+
+#: nucleo/src/sys.rs:697
+msgid "Nova NV512 de demostración"
+msgstr "Nova NV512 演示盘"
+
+#: nucleo/src/sys.rs:714
+msgid "Multimedia"
+msgstr "多媒体"
+
+#: nucleo/src/sys.rs:715
+msgid "Copias"
+msgstr "备份"
+
+#: nucleo/src/sys.rs:719
+msgid "Nova HD2000 de demostración"
+msgstr "Nova HD2000 演示盘"
+
+#: nucleo/src/sys.rs:733
+msgid "FOTOS"
+msgstr "照片"
+
+#: nucleo/src/sys.rs:738
+msgid "Memoria USB de demostración"
+msgstr "演示 U 盘"
+
+#: nucleo/src/sys.rs:836
+msgid "Falta el programa «{program}». Instala el paquete {package}."
+msgstr "缺少“{program}”程序。请安装 {package} 软件包。"
+
+#: nucleo/src/sys.rs:837
+msgid "Falta el programa «{program}»."
+msgstr "缺少“{program}”程序。"
+
+#: nucleo/src/sys.rs:962
+msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
+msgstr "缺少系统磁盘服务（“udisksctl”程序）。请安装 udisks2 软件包。"
+
+#: nucleo/src/sys.rs:970
+msgid "«{device}» no es un dispositivo válido."
+msgstr "“{device}”不是有效的设备。"
+
+#: nucleo/src/sys.rs:973
+msgid "{device} ya no está conectado."
+msgstr "{device} 已不再连接。"
+
+#: nucleo/src/sys.rs:1197
+msgid "No se ha podido montar {device}: se ha cancelado la autorización."
+msgstr "无法挂载 {device}：授权已取消。"
+
+#: nucleo/src/sys.rs:1198
+msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
+msgstr "无法卸载 {device}：授权已取消。"
+
+#: nucleo/src/sys.rs:1199
+msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
+msgstr "无法关闭 {device} 的加密卷：授权已取消。"
+
+#: nucleo/src/sys.rs:1200
+msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
+msgstr "无法弹出 {device}：授权已取消。"
+
+#: nucleo/src/sys.rs:1201
+msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
+msgstr "无法连接映像 {device}：授权已取消。"
+
+#: nucleo/src/sys.rs:1202
+msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
+msgstr "无法断开映像 {device}：授权已取消。"
+
+#: nucleo/src/sys.rs:1205
+msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限挂载 {device}。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1206
+msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限卸载 {device}。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1207
+msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限关闭 {device} 的加密卷。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1208
+msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限弹出 {device}。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1209
+msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限连接映像 {device}。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1210
+msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "你没有权限断开映像 {device}。请在提示时输入管理员密码，或联系这台电脑的管理员。"
+
+#: nucleo/src/sys.rs:1213
+msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法挂载 {device}：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1214
+msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法卸载 {device}：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1215
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法关闭 {device} 的加密卷：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1216
+msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法弹出 {device}：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1217
+msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法连接映像 {device}：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1218
+msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "无法断开映像 {device}：系统不允许（权限被拒绝）。"
+
+#: nucleo/src/sys.rs:1220
+msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
+msgstr "{device} 正在使用中。请关闭打开了其中文件的程序和窗口，然后重试。"
+
+#: nucleo/src/sys.rs:1221
+msgid "{device} ya está montado."
+msgstr "{device} 已挂载。"
+
+#: nucleo/src/sys.rs:1222
+msgid "{device} no está montado."
+msgstr "{device} 未挂载。"
+
+#: nucleo/src/sys.rs:1223
+msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
+msgstr "{device} 已不再连接，或者其中没有介质。请刷新磁盘列表。"
+
+#: nucleo/src/sys.rs:1224
+msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
+msgstr "{device} 不包含可挂载的文件系统。如果已加密，请先解锁；如果是空的，请先格式化。"
+
+#: nucleo/src/sys.rs:1226
+msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
+msgstr "系统无法读取 {device} 的格式。可能需要安装相应的支持（例如 ntfs-3g 或 exfatprogs 软件包）。"
+
+#: nucleo/src/sys.rs:1229
+msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法挂载 {device}：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1230
+msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法卸载 {device}：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1231
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法关闭 {device} 的加密卷：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1232
+msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法弹出 {device}：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1233
+msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法连接映像 {device}：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1234
+msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "无法断开映像 {device}：文件系统似乎已损坏。请尝试检查并修复。"
+
+#: nucleo/src/sys.rs:1236
+msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
+msgstr "系统磁盘服务 (udisks2) 没有响应。请确认它已安装并正在运行。"
+
+#: nucleo/src/sys.rs:1238
+msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法挂载 {device}：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1239
+msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法卸载 {device}：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1240
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法关闭 {device} 的加密卷：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1241
+msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法弹出 {device}：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1242
+msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法连接映像 {device}：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1243
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "无法断开映像 {device}：设备响应超时。请重试。"
+
+#: nucleo/src/sys.rs:1246
+msgid "No se ha podido montar {device}: el dispositivo no lo admite."
+msgstr "无法挂载 {device}：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1247
+msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
+msgstr "无法卸载 {device}：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1248
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
+msgstr "无法关闭 {device} 的加密卷：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1249
+msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
+msgstr "无法弹出 {device}：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1250
+msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
+msgstr "无法连接映像 {device}：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1251
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
+msgstr "无法断开映像 {device}：设备不支持此操作。"
+
+#: nucleo/src/sys.rs:1257
+msgid "No se ha podido montar {device}."
+msgstr "无法挂载 {device}。"
+
+#: nucleo/src/sys.rs:1258
+msgid "No se ha podido desmontar {device}."
+msgstr "无法卸载 {device}。"
+
+#: nucleo/src/sys.rs:1259
+msgid "No se ha podido cerrar el volumen cifrado de {device}."
+msgstr "无法关闭 {device} 的加密卷。"
+
+#: nucleo/src/sys.rs:1260
+msgid "No se ha podido expulsar {device}."
+msgstr "无法弹出 {device}。"
+
+#: nucleo/src/sys.rs:1261
+msgid "No se ha podido conectar la imagen {device}."
+msgstr "无法连接映像 {device}。"
+
+#: nucleo/src/sys.rs:1262
+msgid "No se ha podido desconectar la imagen {device}."
+msgstr "无法断开映像 {device}。"
+
+#: nucleo/src/sys.rs:1266
+msgid "No se ha podido montar {device}: {detail}"
+msgstr "无法挂载 {device}：{detail}"
+
+#: nucleo/src/sys.rs:1267
+msgid "No se ha podido desmontar {device}: {detail}"
+msgstr "无法卸载 {device}：{detail}"
+
+#: nucleo/src/sys.rs:1268
+msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
+msgstr "无法关闭 {device} 的加密卷：{detail}"
+
+#: nucleo/src/sys.rs:1269
+msgid "No se ha podido expulsar {device}: {detail}"
+msgstr "无法弹出 {device}：{detail}"
+
+#: nucleo/src/sys.rs:1270
+msgid "No se ha podido conectar la imagen {device}: {detail}"
+msgstr "无法连接映像 {device}：{detail}"
+
+#: nucleo/src/sys.rs:1271
+msgid "No se ha podido desconectar la imagen {device}: {detail}"
+msgstr "无法断开映像 {device}：{detail}"
+
+#: nucleo/src/sys.rs:1319
+msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
+msgstr "{device} 是交换空间：不包含文件，无法挂载。"
+
+#: nucleo/src/sys.rs:1326
+msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
+msgstr "{device} 已挂载，但无法确定挂载到了哪个文件夹。请刷新磁盘列表。"
+
+#: nucleo/src/sys.rs:1355
+msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
+msgstr "已以只读方式挂载：该卷目前不能写入（上次未正常关闭，或者适配器拒绝写入）。可以查看和复制其中的内容。"
+
+#: nucleo/src/sys.rs:1367
+msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
+msgstr "{device} 正被用作交换空间，无法在此卸载。"
+
+#: nucleo/src/sys.rs:1369
+msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
+msgstr "{device} 挂载于“{mountpoint}”，系统运行需要它：无法卸载。"
+
+#: nucleo/src/sys.rs:1385
+msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
+msgstr "{device} 本身未挂载，但其中有已挂载的卷（{list}）。请逐个卸载。"
+
+#: nucleo/src/sys.rs:1419
+msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
+msgstr "{device} 仍挂载在多个文件夹中。请关闭它们后重试。"
+
+#: nucleo/src/sys.rs:1452
+msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
+msgstr "无法弹出 {disk}：其中有正在使用的交换空间。"
+
+#: nucleo/src/sys.rs:1453
+msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
+msgstr "无法断开 {disk}：其中有正在使用的交换空间。"
+
+#: nucleo/src/sys.rs:1455
+msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "无法弹出 {disk}：其中包含系统运行所需的“{mountpoint}”。"
+
+#: nucleo/src/sys.rs:1458
+msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "无法断开 {disk}：其中包含系统运行所需的“{mountpoint}”。"
+
+#: nucleo/src/sys.rs:1506
+msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
+msgstr "{disk} 是磁盘映像：请断开它，而不是弹出。"
+
+#: nucleo/src/sys.rs:1510
+msgid "{disk} es una partición. Para expulsar, indica el disco entero."
+msgstr "{disk} 是分区。要弹出，请指定整个磁盘。"
+
+#: nucleo/src/sys.rs:1517
+msgid "{disk} es un disco interno y no se puede expulsar."
+msgstr "{disk} 是内置磁盘，无法弹出。"
+
+#: nucleo/src/sys.rs:1560
+msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "映像已作为 {device} 以只读模式连接。请将其断开后重新连接。"
+
+#: nucleo/src/sys.rs:1562
+msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "映像已作为 {device} 以读写模式连接。请将其断开后重新连接。"
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1590
+msgid "No tienes permiso para leer «{file}»."
+msgstr "你没有权限读取“{file}”。"
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1591
+#: nucleo/src/sys.rs:1593
+msgid "No se puede abrir «{file}»: {error}"
+msgstr "无法打开“{file}”：{error}"
+
+#: nucleo/src/sys.rs:1575
+msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
+msgstr "你没有“{file}”的写入权限。请以只读模式连接。"
+
+#: nucleo/src/sys.rs:1577
+msgid "No se puede abrir «{file}» para escribir en él: {error}"
+msgstr "无法打开“{file}”进行写入：{error}"
+
+#: nucleo/src/sys.rs:1589
+msgid "No existe el archivo «{file}»."
+msgstr "文件“{file}”不存在。"
+
+#: nucleo/src/sys.rs:1595
+msgid "«{file}» es una carpeta, no una imagen de disco."
+msgstr "“{file}”是文件夹，不是磁盘映像。"
+
+#: nucleo/src/sys.rs:1598
+msgid "«{file}» no es un archivo de imagen de disco."
+msgstr "“{file}”不是磁盘映像文件。"
+
+#: nucleo/src/sys.rs:1601
+msgid "El archivo «{file}» está vacío: no es una imagen de disco."
+msgstr "文件“{file}”是空的：不是磁盘映像。"
+
+#: nucleo/src/sys.rs:1613
+msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
+msgstr "“{file}”的名称中有无法使用的字符。请将其重命名后重试。"
+
+#: nucleo/src/sys.rs:1623
+msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
+msgstr "映像已连接，但无法确定对应的设备。请刷新磁盘列表。"
+
+#: nucleo/src/sys.rs:1635
+msgid "{device} no es una imagen de disco conectada."
+msgstr "{device} 不是已连接的磁盘映像。"
+
+#: nucleo/src/sys.rs:1653
+msgid "La carpeta «{path}» no existe o ya no está montada."
+msgstr "文件夹“{path}”不存在或已不再挂载。"
+
+#: nucleo/src/sys.rs:1655
+msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
+msgstr "无法打开文件夹：缺少“xdg-open”程序。请安装 xdg-utils 软件包。"
+
+#: nucleo/src/sys.rs:1663
+msgid "No se ha podido abrir la carpeta «{path}»: {error}"
+msgstr "无法打开文件夹“{path}”：{error}"
+
+#: nucleo/src/sys.rs:1672
+msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
+msgstr "没有安装可打开“{path}”的文件管理器。"
+
+#: nucleo/src/sys.rs:1673
+msgid "La carpeta «{path}» ya no existe."
+msgstr "文件夹“{path}”已不存在。"
+
+#: nucleo/src/sys.rs:1674
+msgid "No se ha podido abrir la carpeta «{path}»."
+msgstr "无法打开文件夹“{path}”。"
+
+#: nucleo/src/tools.rs:186
+msgid "Error de lectura: el dispositivo no responde o tiene sectores dañados."
+msgstr "读取错误：设备没有响应或有损坏的扇区。"
+
+#: nucleo/src/tools.rs:187
+msgid "El dispositivo se ha desconectado."
+msgstr "设备已断开连接。"
+
+#: nucleo/src/tools.rs:188
+msgid "No hay ningún medio en la unidad."
+msgstr "驱动器中没有介质。"
+
+#: nucleo/src/tools.rs:189
+msgid "No hay permiso para leer el dispositivo."
+msgstr "没有权限读取设备。"
+
+#: nucleo/src/tools.rs:190
+msgid "El dispositivo ha tardado demasiado en responder."
+msgstr "设备响应超时。"
+
+#: nucleo/src/tools.rs:191
+msgid "No hay memoria suficiente para leer el dispositivo."
+msgstr "内存不足，无法读取设备。"
+
+#: nucleo/src/tools.rs:192
+msgid "No se pudo leer el dispositivo: {error}"
+msgstr "无法读取设备：{error}"
+
+#: nucleo/src/tools.rs:198
+msgid "El dispositivo ha dejado de responder (puede haberse desconectado). Se conserva lo analizado hasta ese punto."
+msgstr "设备已停止响应（可能已断开连接）。此前已分析的结果会保留。"
+
+#: nucleo/src/tools.rs:431
+msgid "Lectura secuencial (bloques de 1 MB)"
+msgstr "顺序读取（1 MB 块）"
+
+#: nucleo/src/tools.rs:433
+msgid "El dispositivo es demasiado pequeño para medir su velocidad."
+msgstr "设备太小，无法测量速度。"
+
+#: nucleo/src/tools.rs:439
+msgid "Prueba detenida"
+msgstr "测试已停止"
+
+#: nucleo/src/tools.rs:458
+msgid "No se ha podido leer nada del dispositivo."
+msgstr "未能从设备读取任何内容。"
+
+#: nucleo/src/tools.rs:484
+msgid "Lectura aleatoria (bloques de 4 KB)"
+msgstr "随机读取（4 KB 块）"
+
+#: nucleo/src/tools.rs:503
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la prueba."
+msgstr "设备比预期的小；请刷新磁盘列表后重新测试。"
+
+#: nucleo/src/tools.rs:520
+msgid "Prueba completada"
+msgstr "测试已完成"
+
+#: nucleo/src/tools.rs:529
+msgid "Excelente"
+msgstr "优秀"
+
+#: nucleo/src/tools.rs:529
+msgid "Bueno"
+msgstr "良好"
+
+#: nucleo/src/tools.rs:529
+msgid "Normal"
+msgstr "正常"
+
+#: nucleo/src/tools.rs:529
+msgid "Lento"
+msgstr "缓慢"
+
+#: nucleo/src/tools.rs:529
+msgid "Muy lento"
+msgstr "很慢"
+
+#: nucleo/src/tools.rs:529
+msgid "Ilegible"
+msgstr "无法读取"
+
+#: nucleo/src/tools.rs:612
+msgid "El dispositivo está vacío: no hay nada que explorar."
+msgstr "设备是空的：没有可扫描的内容。"
+
+#: nucleo/src/tools.rs:650
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la exploración."
+msgstr "设备比预期的小；请刷新磁盘列表后重新扫描。"
+
+#: nucleo/src/tools.rs:886
+msgid "Fotos JPEG"
+msgstr "JPEG 照片"
+
+#: nucleo/src/tools.rs:887
+msgid "Imágenes PNG"
+msgstr "PNG 图像"
+
+#: nucleo/src/tools.rs:888
+msgid "Imágenes GIF"
+msgstr "GIF 图像"
+
+#: nucleo/src/tools.rs:889
+msgid "Imágenes BMP"
+msgstr "BMP 图像"
+
+#: nucleo/src/tools.rs:890
+msgid "Imágenes WebP"
+msgstr "WebP 图像"
+
+#: nucleo/src/tools.rs:891
+msgid "Documentos PDF"
+msgstr "PDF 文档"
+
+#: nucleo/src/tools.rs:892
+msgid "Archivos ZIP y documentos de ofimática (DOCX, XLSX, PPTX, ODT…)"
+msgstr "ZIP 压缩包和办公文档（DOCX、XLSX、PPTX、ODT 等）"
+
+#: nucleo/src/tools.rs:893
+msgid "Archivos 7z"
+msgstr "7z 压缩包"
+
+#: nucleo/src/tools.rs:894
+msgid "Archivos RAR"
+msgstr "RAR 压缩包"
+
+#: nucleo/src/tools.rs:895
+msgid "Vídeos y audio MP4/MOV, fotos HEIC"
+msgstr "MP4/MOV 视频和音频、HEIC 照片"
+
+#: nucleo/src/tools.rs:896
+#: nucleo/src/tools.rs:931
+msgid "Música MP3"
+msgstr "MP3 音乐"
+
+#: nucleo/src/tools.rs:897
+#: nucleo/src/tools.rs:932
+msgid "Audio WAV"
+msgstr "WAV 音频"
+
+#: nucleo/src/tools.rs:898
+msgid "Vídeos AVI"
+msgstr "AVI 视频"
+
+#: nucleo/src/tools.rs:899
+msgid "Bases de datos SQLite"
+msgstr "SQLite 数据库"
+
+#: nucleo/src/tools.rs:905
+msgid "Foto JPEG"
+msgstr "JPEG 照片"
+
+#: nucleo/src/tools.rs:906
+msgid "Imagen PNG"
+msgstr "PNG 图像"
+
+#: nucleo/src/tools.rs:907
+msgid "Imagen GIF"
+msgstr "GIF 图像"
+
+#: nucleo/src/tools.rs:908
+msgid "Imagen BMP"
+msgstr "BMP 图像"
+
+#: nucleo/src/tools.rs:909
+msgid "Imagen WebP"
+msgstr "WebP 图像"
+
+#: nucleo/src/tools.rs:910
+msgid "Documento PDF"
+msgstr "PDF 文档"
+
+#: nucleo/src/tools.rs:911
+msgid "Archivo ZIP"
+msgstr "ZIP 压缩包"
+
+#: nucleo/src/tools.rs:912
+msgid "Documento de texto (DOCX)"
+msgstr "文本文档 (DOCX)"
+
+#: nucleo/src/tools.rs:913
+msgid "Hoja de cálculo (XLSX)"
+msgstr "电子表格 (XLSX)"
+
+#: nucleo/src/tools.rs:914
+msgid "Presentación (PPTX)"
+msgstr "演示文稿 (PPTX)"
+
+#: nucleo/src/tools.rs:915
+msgid "Documento de texto (ODT)"
+msgstr "文本文档 (ODT)"
+
+#: nucleo/src/tools.rs:916
+msgid "Hoja de cálculo (ODS)"
+msgstr "电子表格 (ODS)"
+
+#: nucleo/src/tools.rs:917
+msgid "Presentación (ODP)"
+msgstr "演示文稿 (ODP)"
+
+#: nucleo/src/tools.rs:918
+msgid "Dibujo (ODG)"
+msgstr "绘图 (ODG)"
+
+#: nucleo/src/tools.rs:919
+msgid "Libro electrónico (EPUB)"
+msgstr "电子书 (EPUB)"
+
+#: nucleo/src/tools.rs:920
+msgid "Archivo Java (JAR)"
+msgstr "Java 归档 (JAR)"
+
+#: nucleo/src/tools.rs:921
+msgid "Aplicación de Android (APK)"
+msgstr "Android 应用 (APK)"
+
+#: nucleo/src/tools.rs:922
+msgid "Archivo 7z"
+msgstr "7z 压缩包"
+
+#: nucleo/src/tools.rs:923
+msgid "Archivo RAR"
+msgstr "RAR 压缩包"
+
+#: nucleo/src/tools.rs:924
+msgid "Vídeo MP4"
+msgstr "MP4 视频"
+
+#: nucleo/src/tools.rs:925
+msgid "Vídeo M4V"
+msgstr "M4V 视频"
+
+#: nucleo/src/tools.rs:926
+msgid "Vídeo MOV"
+msgstr "MOV 视频"
+
+#: nucleo/src/tools.rs:927
+msgid "Vídeo 3GP"
+msgstr "3GP 视频"
+
+#: nucleo/src/tools.rs:928
+msgid "Audio M4A"
+msgstr "M4A 音频"
+
+#: nucleo/src/tools.rs:929
+msgid "Foto HEIC"
+msgstr "HEIC 照片"
+
+#: nucleo/src/tools.rs:930
+msgid "Imagen AVIF"
+msgstr "AVIF 图像"
+
+#: nucleo/src/tools.rs:933
+msgid "Vídeo AVI"
+msgstr "AVI 视频"
+
+#: nucleo/src/tools.rs:934
+msgid "Base de datos SQLite"
+msgstr "SQLite 数据库"
+
+#: nucleo/src/tools.rs:969
+msgid "Buscando archivos…"
+msgstr "正在搜索文件…"
+
+#: nucleo/src/tools.rs:1168
+msgid "no se ha encontrado ningún archivo"
+msgstr "未找到任何文件"
+
+#: nucleo/src/tools.rs:1169
+msgid "se ha encontrado {n} archivo"
+msgstr "找到 {n} 个文件"
+
+#: nucleo/src/tools.rs:1169
+msgid "se han encontrado {n} archivos"
+msgstr "找到 {n} 个文件"
+
+#: nucleo/src/tools.rs:1173
+msgid "Búsqueda interrumpida tras analizar {done} de {all}: {files}."
+msgstr "搜索在分析了 {done}（共 {all}）后中断：{files}。"
+
+#: nucleo/src/tools.rs:1175
+msgid "Búsqueda interrumpida: se ha alcanzado el máximo de {max} archivos tras analizar {done} de {all}. Recupera estos archivos y repite la búsqueda por tipos para ver el resto."
+msgstr "搜索已中断：在分析了 {done}（共 {all}）后，文件数已达到 {max} 个的上限。请先恢复这些文件，再按类型重新搜索以查看其余文件。"
+
+#: nucleo/src/tools.rs:1177
+msgid "Búsqueda detenida tras analizar {done} de {all}: {files}."
+msgstr "搜索在分析了 {done}（共 {all}）后停止：{files}。"
+
+#: nucleo/src/tools.rs:1179
+msgid "El dispositivo es más pequeño de lo esperado: solo se han podido analizar {done} de {all}; {files}. Actualiza la lista de discos y repite la búsqueda."
+msgstr "设备比预期的小：只分析了 {done}（共 {all}）；{files}。请刷新磁盘列表后重新搜索。"
+
+#: nucleo/src/tools.rs:1181
+msgid "Búsqueda completada: {files}."
+msgstr "搜索已完成：{files}。"
+
+#: nucleo/src/tools.rs:1186
+msgid "Se ha ignorado {n} cabecera sin un archivo completo detrás (archivo incompleto o fragmentado)."
+msgstr "已忽略 {n} 个后面没有完整文件的文件头（文件不完整或有碎片）。"
+
+#: nucleo/src/tools.rs:1186
+msgid "Se han ignorado {n} cabeceras sin un archivo completo detrás (archivos incompletos o fragmentados)."
+msgstr "已忽略 {n} 个后面没有完整文件的文件头（文件不完整或有碎片）。"
+
+#: nucleo/src/tools.rs:1190
+msgid "No se ha podido leer {n} bloque del disco."
+msgstr "磁盘上有 {n} 个块无法读取。"
+
+#: nucleo/src/tools.rs:1190
+msgid "No se han podido leer {n} bloques del disco."
+msgstr "磁盘上有 {n} 个块无法读取。"
+
+#: nucleo/src/tools.rs:1308
+msgid "Comprobando un posible archivo grande ({size} leídos)…"
+msgstr "正在检查一个可能的大文件（已读取 {size}）…"
+
+#: nucleo/src/tools.rs:2445
+msgid "No se ha guardado ningún archivo."
+msgstr "没有保存任何文件。"
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se ha guardado {n} archivo."
+msgstr "此前已保存 {n} 个文件。"
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se han guardado {n} archivos."
+msgstr "此前已保存 {n} 个文件。"
+
+#: nucleo/src/tools.rs:2469
+msgid "No tienes permiso para escribir en «{dest}». Elige otra carpeta."
+msgstr "你没有权限写入“{dest}”。请选择其他文件夹。"
+
+#: nucleo/src/tools.rs:2470
+msgid "«{dest}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "“{dest}”位于只读卷上。请选择其他文件夹。"
+
+#: nucleo/src/tools.rs:2471
+msgid "No se pudo crear la carpeta «{dest}»: {error}"
+msgstr "无法创建文件夹“{dest}”：{error}"
+
+#: nucleo/src/tools.rs:2485
+#: nucleo/src/tools.rs:2521
+msgid "No queda espacio en «{dest}»."
+msgstr "“{dest}”中没有空间了。"
+
+#: nucleo/src/tools.rs:2487
+#: nucleo/src/tools.rs:2522
+msgid "«{dest}» está en un volumen de solo lectura."
+msgstr "“{dest}”位于只读卷上。"
+
+#: nucleo/src/tools.rs:2488
+msgid "No se pudo crear un archivo en «{dest}»: {error}."
+msgstr "无法在“{dest}”中创建文件：{error}。"
+
+#: nucleo/src/tools.rs:2523
+msgid "No se pudo escribir «{name}»: {error}."
+msgstr "无法写入“{name}”：{error}。"
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloque ilegible, rellenado con ceros."
+msgstr "{name}：包含 {n} 个无法读取的块，已用零填充。"
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloques ilegibles, rellenados con ceros."
+msgstr "{name}：包含 {n} 个无法读取的块，已用零填充。"
+
+#: nucleo/src/tools.rs:2542
+msgid "Archivo {index} ({kind}): no se ha guardado porque queda fuera del dispositivo."
+msgstr "文件 {index}（{kind}）：因超出设备范围而未保存。"
+
+#: nucleo/src/tools.rs:2641
+msgid "La carpeta de destino está en «{disk}», el mismo disco que se está analizando. Elige una carpeta de otro disco: si guardas aquí, podrías sobrescribir los archivos que quieres recuperar."
+msgstr "目标文件夹位于“{disk}”，也就是正在分析的磁盘。请选择其他磁盘上的文件夹：保存在这里可能会覆盖要恢复的文件。"
+
+#: nucleo/src/tools.rs:2717
+msgid "{hours} h ({days} días)"
+msgstr "{hours} h（{days} 天）"
+
+#: nucleo/src/tools.rs:2726
+msgid "Errores de lectura"
+msgstr "读取错误"
+
+#: nucleo/src/tools.rs:2727
+msgid "Rendimiento de transferencia"
+msgstr "传输性能"
+
+#: nucleo/src/tools.rs:2728
+msgid "Tiempo de arranque del motor"
+msgstr "主轴起转时间"
+
+#: nucleo/src/tools.rs:2729
+msgid "Arranques y paradas del motor"
+msgstr "主轴启停次数"
+
+#: nucleo/src/tools.rs:2731
+msgid "Errores de posicionamiento"
+msgstr "寻道错误"
+
+#: nucleo/src/tools.rs:2732
+msgid "Rendimiento de posicionamiento"
+msgstr "寻道性能"
+
+#: nucleo/src/tools.rs:2733
+#: nucleo/src/tools.rs:2878
+#: nucleo/src/tools.rs:2967
+msgid "Tiempo encendido"
+msgstr "通电时间"
+
+#: nucleo/src/tools.rs:2734
+msgid "Reintentos de arranque del motor"
+msgstr "主轴起转重试次数"
+
+#: nucleo/src/tools.rs:2735
+msgid "Reintentos de calibración"
+msgstr "校准重试次数"
+
+#: nucleo/src/tools.rs:2736
+#: nucleo/src/tools.rs:2879
+#: nucleo/src/tools.rs:2968
+msgid "Ciclos de encendido"
+msgstr "通电次数"
+
+#: nucleo/src/tools.rs:2737
+msgid "Reserva de bloques disponible"
+msgstr "可用备用块"
+
+#: nucleo/src/tools.rs:2738
+msgid "Fallos de programación"
+msgstr "编程失败次数"
+
+#: nucleo/src/tools.rs:2739
+msgid "Fallos de borrado"
+msgstr "擦除失败次数"
+
+#: nucleo/src/tools.rs:2740
+msgid "Nivelación de desgaste"
+msgstr "磨损均衡"
+
+#: nucleo/src/tools.rs:2741
+#: nucleo/src/tools.rs:2880
+msgid "Apagados inesperados"
+msgstr "意外断电次数"
+
+#: nucleo/src/tools.rs:2742
+msgid "Fallos de protección ante cortes de luz"
+msgstr "断电保护失败次数"
+
+#: nucleo/src/tools.rs:2743
+msgid "Bloques de reserva usados"
+msgstr "已用备用块"
+
+#: nucleo/src/tools.rs:2744
+msgid "Errores de conexión SATA"
+msgstr "SATA 连接错误"
+
+#: nucleo/src/tools.rs:2745
+msgid "Errores de extremo a extremo"
+msgstr "端到端错误"
+
+#: nucleo/src/tools.rs:2746
+msgid "Errores no corregibles notificados"
+msgstr "已报告的不可纠正错误"
+
+#: nucleo/src/tools.rs:2747
+msgid "Órdenes sin respuesta a tiempo"
+msgstr "命令超时次数"
+
+#: nucleo/src/tools.rs:2748
+msgid "Escrituras a altura incorrecta"
+msgstr "磁头高飞写入次数"
+
+#: nucleo/src/tools.rs:2750
+msgid "Errores por golpes o vibración"
+msgstr "冲击或振动导致的错误"
+
+#: nucleo/src/tools.rs:2751
+msgid "Ciclos de aparcado de cabezales"
+msgstr "磁头停放次数"
+
+#: nucleo/src/tools.rs:2752
+msgid "Errores corregidos por hardware"
+msgstr "硬件已纠正的错误"
+
+#: nucleo/src/tools.rs:2753
+msgid "Operaciones de reasignación"
+msgstr "重新分配操作次数"
+
+#: nucleo/src/tools.rs:2754
+msgid "Sectores pendientes de reasignar"
+msgstr "等待重新分配的扇区"
+
+#: nucleo/src/tools.rs:2755
+msgid "Sectores no corregibles"
+msgstr "不可纠正的扇区"
+
+#: nucleo/src/tools.rs:2756
+msgid "Errores de comunicación con el cable"
+msgstr "数据线通信错误"
+
+#: nucleo/src/tools.rs:2757
+msgid "Errores de escritura"
+msgstr "写入错误"
+
+#: nucleo/src/tools.rs:2758
+msgid "Vida útil restante"
+msgstr "剩余寿命"
+
+#: nucleo/src/tools.rs:2759
+msgid "Bloques válidos y defectuosos"
+msgstr "有效块和坏块"
+
+#: nucleo/src/tools.rs:2760
+msgid "Tiempo de cabezales en movimiento"
+msgstr "磁头飞行时间"
+
+#: nucleo/src/tools.rs:2761
+msgid "Total escrito"
+msgstr "总写入量"
+
+#: nucleo/src/tools.rs:2762
+msgid "Total leído"
+msgstr "总读取量"
+
+#: nucleo/src/tools.rs:2768
+msgid "Atributo {id}"
+msgstr "属性 {id}"
+
+#: nucleo/src/tools.rs:2798
+msgid "Hace falta autorización de administrador para consultar el estado del disco."
+msgstr "查询磁盘状态需要管理员授权。"
+
+#: nucleo/src/tools.rs:2800
+msgid "El adaptador USB de este disco no permite consultar su estado SMART."
+msgstr "此磁盘的 USB 适配器不支持查询其 SMART 状态。"
+
+#: nucleo/src/tools.rs:2802
+msgid "El disco ya no está conectado."
+msgstr "磁盘已不再连接。"
+
+#: nucleo/src/tools.rs:2804
+msgid "El disco está en reposo. Accede a él y vuelve a intentarlo."
+msgstr "磁盘处于待机状态。请先访问它，然后重试。"
+
+#: nucleo/src/tools.rs:2806
+msgid "Este disco no ofrece información SMART."
+msgstr "此磁盘不提供 SMART 信息。"
+
+#: nucleo/src/tools.rs:2808
+msgid "SMART está desactivado en este disco."
+msgstr "此磁盘已停用 SMART。"
+
+#: nucleo/src/tools.rs:2811
+msgid "No se ha podido leer el estado SMART de este disco ({detail})."
+msgstr "无法读取此磁盘的 SMART 状态（{detail}）。"
+
+#: nucleo/src/tools.rs:2812
+msgid "No se ha podido leer el estado SMART de este disco."
+msgstr "无法读取此磁盘的 SMART 状态。"
+
+#: nucleo/src/tools.rs:2822
+msgid "No se ha recibido información SMART. Comprueba que el paquete «smartmontools» está instalado."
+msgstr "未收到 SMART 信息。请确认已安装“smartmontools”软件包。"
+
+#: nucleo/src/tools.rs:2828
+msgid "No se ha podido interpretar la información SMART del disco."
+msgstr "无法解析磁盘的 SMART 信息。"
+
+#: nucleo/src/tools.rs:2874
+msgid "Reserva disponible"
+msgstr "可用备用空间"
+
+#: nucleo/src/tools.rs:2875
+msgid "Umbral mínimo de reserva"
+msgstr "备用空间最低阈值"
+
+#: nucleo/src/tools.rs:2876
+msgid "Datos escritos"
+msgstr "已写入数据"
+
+#: nucleo/src/tools.rs:2877
+msgid "Datos leídos"
+msgstr "已读取数据"
+
+#: nucleo/src/tools.rs:2881
+msgid "Errores de integridad de datos"
+msgstr "数据完整性错误"
+
+#: nucleo/src/tools.rs:2882
+msgid "Entradas en el registro de errores"
+msgstr "错误日志条目数"
+
+#: nucleo/src/tools.rs:2883
+msgid "Tiempo por encima de la temperatura de aviso"
+msgstr "超过警告温度的时间"
+
+#: nucleo/src/tools.rs:2884
+msgid "Tiempo a temperatura crítica"
+msgstr "处于临界温度的时间"
+
+#: nucleo/src/tools.rs:2887
+msgid "queda poca reserva de bloques"
+msgstr "备用块所剩不多"
+
+#: nucleo/src/tools.rs:2888
+msgid "temperatura fuera de los límites"
+msgstr "温度超出限制范围"
+
+#: nucleo/src/tools.rs:2889
+msgid "la fiabilidad se ha degradado"
+msgstr "可靠性已下降"
+
+#: nucleo/src/tools.rs:2890
+msgid "el disco ha pasado a solo lectura"
+msgstr "磁盘已转为只读"
+
+#: nucleo/src/tools.rs:2891
+msgid "ha fallado la protección de la memoria volátil"
+msgstr "易失性内存保护已失效"
+
+#: nucleo/src/tools.rs:2892
+msgid "la memoria persistente no es fiable"
+msgstr "持久内存不可靠"
+
+#: nucleo/src/tools.rs:2898
+msgid "Avisos críticos"
+msgstr "严重警告"
+
+#: nucleo/src/tools.rs:2898
+msgid "código {code}"
+msgstr "代码 {code}"
+
+#: nucleo/src/tools.rs:2950
+msgid "{value} — por debajo del umbral de fallo"
+msgstr "{value} — 低于故障阈值"
+
+#: nucleo/src/tools.rs:2951
+msgid "{value} — estuvo por debajo del umbral de fallo"
+msgstr "{value} — 曾低于故障阈值"
+
+#: nucleo/src/tools.rs:2969
+msgid "Sectores defectuosos reasignados"
+msgstr "已重新分配的坏扇区"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sector reasignado"
+msgstr "{count} 个扇区已重新分配"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sectores reasignados"
+msgstr "{count} 个扇区已重新分配"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sector pendiente de reasignar"
+msgstr "{count} 个扇区等待重新分配"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sectores pendientes de reasignar"
+msgstr "{count} 个扇区等待重新分配"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} error de integridad de datos"
+msgstr "{count} 个数据完整性错误"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} errores de integridad de datos"
+msgstr "{count} 个数据完整性错误"
+
+#: nucleo/src/tools.rs:2983
+msgid "desgaste del {percent} %"
+msgstr "磨损 {percent}%"
+
+#: nucleo/src/tools.rs:2986
+msgid "temperatura alta ({degrees} °C)"
+msgstr "温度偏高（{degrees} °C）"
+
+#: nucleo/src/tools.rs:2989
+msgid "El disco avisa de un fallo. Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "磁盘报告故障。请尽快备份数据并更换磁盘。"
+
+#: nucleo/src/tools.rs:2990
+msgid "El disco avisa de un fallo ({concerns}). Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "磁盘报告故障（{concerns}）。请尽快备份数据并更换磁盘。"
+
+#: nucleo/src/tools.rs:2991
+msgid "El disco funciona correctamente."
+msgstr "磁盘工作正常。"
+
+#: nucleo/src/tools.rs:2992
+msgid "El disco no indica su estado general, pero no se aprecian problemas."
+msgstr "磁盘未报告总体状态，但未发现问题。"
+
+#: nucleo/src/tools.rs:2993
+msgid "El disco funciona, pero conviene vigilarlo: {concerns}. Mantén una copia de seguridad al día."
+msgstr "磁盘可以使用，但需要留意：{concerns}。请保持备份及时更新。"
+
+#: nucleo/src/usage.rs:542
+msgid "El análisis se ha interrumpido por un error interno. Vuelve a intentarlo."
+msgstr "分析因内部错误而中断。请重试。"
+
+#: nucleo/src/usage.rs:561
+msgid "No se pudo iniciar el análisis porque el sistema no admite más tareas en este momento. Cierra algún programa y vuelve a intentarlo."
+msgstr "系统目前无法运行更多任务，分析未能启动。请关闭一些程序后重试。"
+
+#: nucleo/src/usage.rs:569
+msgid "La carpeta «{path}» no existe. Puede que se haya movido, borrado o que el disco ya no esté conectado."
+msgstr "文件夹“{path}”不存在。它可能已被移动或删除，或者磁盘已不再连接。"
+
+#: nucleo/src/usage.rs:570
+msgid "No tienes permiso para leer «{path}». Elige otra carpeta."
+msgstr "你没有权限读取“{path}”。请选择其他文件夹。"
+
+#: nucleo/src/usage.rs:571
+msgid "«{path}» no es una carpeta."
+msgstr "“{path}”不是文件夹。"
+
+#: nucleo/src/usage.rs:572
+msgid "No se pudo abrir «{path}»: hay un bucle de enlaces simbólicos que se apuntan entre sí. Elige la carpeta real."
+msgstr "无法打开“{path}”：存在相互指向的符号链接循环。请选择实际的文件夹。"
+
+#: nucleo/src/usage.rs:573
+msgid "No se pudo abrir «{path}»: la ruta o alguno de sus nombres es demasiado largo. Elige otra carpeta."
+msgstr "无法打开“{path}”：路径或其中某个名称太长。请选择其他文件夹。"
+
+#: nucleo/src/usage.rs:574
+msgid "La ruta «{path}» no es válida. Elige otra carpeta."
+msgstr "路径“{path}”无效。请选择其他文件夹。"
+
+#: nucleo/src/usage.rs:575
+msgid "Error de lectura del disco al abrir «{path}». El disco puede estar dañado: copia cuanto antes lo que necesites."
+msgstr "打开“{path}”时磁盘读取出错。磁盘可能已损坏：请尽快复制需要的内容。"
+
+#: nucleo/src/usage.rs:577
+msgid "«{path}» ya no responde. Si es una carpeta de red o un disco externo, comprueba la conexión y vuelve a intentarlo."
+msgstr "“{path}”已无响应。如果是网络文件夹或外置磁盘，请检查连接后重试。"
+
+#: nucleo/src/usage.rs:579
+msgid "El sistema no tiene recursos libres para leer «{path}» ahora mismo. Cierra algún programa y vuelve a intentarlo."
+msgstr "系统目前没有足够的资源读取“{path}”。请关闭一些程序后重试。"
+
+#: nucleo/src/usage.rs:580
+msgid "No se pudo leer «{path}» (código de error {code}). Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "无法读取“{path}”（错误代码 {code}）。请确认磁盘仍处于连接状态，然后重试。"
+
+#: nucleo/src/usage.rs:581
+msgid "No se pudo leer «{path}». Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "无法读取“{path}”。请确认磁盘仍处于连接状态，然后重试。"

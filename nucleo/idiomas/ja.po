@@ -1,0 +1,5690 @@
+# Traducción de DiskNova: 日本語 (ja).
+msgid ""
+msgstr ""
+"Project-Id-Version: DiskNova\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs:137
+msgid "Más"
+msgstr "その他"
+
+#: src/app.rs:143
+#: src/app.rs:927
+msgid "Resumen"
+msgstr "概要"
+
+#: src/app.rs:143
+msgid "Espacio"
+msgstr "使用量"
+
+#: src/app.rs:143
+#: src/app.rs:929
+msgid "Sectores"
+msgstr "セクター"
+
+#: src/app.rs:143
+#: src/app.rs:930
+msgid "Archivos"
+msgstr "ファイル"
+
+#: src/app.rs:204
+#: nucleo/src/model.rs:219
+#: nucleo/src/model.rs:459
+msgid "Extendida"
+msgstr "拡張"
+
+#: src/app.rs:406
+msgid "Selecciona primero un disco."
+msgstr "先にディスクを選択してください。"
+
+#: src/app.rs:408
+#: src/files_view.rs:512
+msgid "Hay una operación en curso."
+msgstr "実行中の操作があります。"
+
+#: src/app.rs:413
+msgid "Es un disco de demostración: no se puede modificar."
+msgstr "デモ用ディスクのため、変更できません。"
+
+#: src/app.rs:416
+msgid "El disco es de solo lectura."
+msgstr "このディスクは読み取り専用です。"
+
+#: src/app.rs:420
+#: src/app.rs:516
+#: src/sectors.rs:107
+msgid "No disponible en un disco de demostración."
+msgstr "デモ用ディスクでは利用できません。"
+
+#: src/app.rs:430
+msgid "Este disco contiene el sistema en uso: no se puede borrar desde aquí."
+msgstr "このディスクには使用中のシステムがあるため、ここからは消去できません。"
+
+#: src/app.rs:431
+msgid "Este disco contiene el sistema en uso: no se puede sobrescribir con una imagen."
+msgstr "このディスクには使用中のシステムがあるため、イメージで上書きできません。"
+
+#: src/app.rs:432
+msgid "Este disco contiene el sistema en uso: no se puede cambiar su tabla de particiones."
+msgstr "このディスクには使用中のシステムがあるため、パーティションテーブルを変更できません。"
+
+#: src/app.rs:439
+msgid "Hace falta otro disco como destino."
+msgstr "コピー先として別のディスクが必要です。"
+
+#: src/app.rs:445
+msgid "El disco no tiene tabla de particiones."
+msgstr "このディスクにはパーティションテーブルがありません。"
+
+#: src/app.rs:452
+msgid "El disco está en uso por el sistema."
+msgstr "このディスクはシステムが使用中です。"
+
+#: src/app.rs:456
+msgid "Solo se pueden expulsar discos externos e imágenes."
+msgstr "取り出せるのは外部ディスクとイメージだけです。"
+
+#: src/app.rs:461
+#: src/overview.rs:123
+msgid "El disco no tiene tabla de particiones. Usa «Borrar disco» para prepararlo."
+msgstr "このディスクにはパーティションテーブルがありません。「ディスクを消去」で準備してください。"
+
+#: src/app.rs:464
+msgid "No queda espacio libre en el disco."
+msgstr "ディスクに空き領域がありません。"
+
+#: src/app.rs:467
+msgid "Un disco MBR admite como máximo 4 particiones primarias."
+msgstr "MBR ディスクに作成できる基本パーティションは 4 つまでです。"
+
+#: src/app.rs:475
+msgid "Selecciona una partición, no un hueco libre."
+msgstr "空き領域ではなく、パーティションを選択してください。"
+
+#: src/app.rs:475
+msgid "Selecciona una partición."
+msgstr "パーティションを選択してください。"
+
+#: src/app.rs:479
+msgid "La partición extendida solo contiene a las lógicas."
+msgstr "拡張パーティションは論理パーティションの入れ物です。"
+
+#: src/app.rs:482
+msgid "La partición es de solo lectura."
+msgstr "このパーティションは読み取り専用です。"
+
+#: src/app.rs:488
+msgid "El disco no tiene particiones: usa «Borrar disco»."
+msgstr "このディスクにはパーティションがありません。「ディスクを消去」を使ってください。"
+
+#: src/app.rs:491
+#: src/app.rs:535
+msgid "Está en uso por el sistema."
+msgstr "システムが使用中です。"
+
+#: src/app.rs:494
+msgid "Contiene un volumen cifrado o LVM abierto. Ciérralo antes: desmóntalo o bloquéalo desde el explorador de archivos."
+msgstr "開いている暗号化ボリュームまたは LVM が含まれています。先にファイルマネージャーでマウント解除するかロックして、閉じてください。"
+
+#: src/app.rs:499
+msgid "Solo se redimensionan particiones."
+msgstr "サイズを変更できるのはパーティションだけです。"
+
+#: src/app.rs:503
+msgid "Este tipo de volumen no admite nombre."
+msgstr "この種類のボリュームには名前を付けられません。"
+
+#: src/app.rs:505
+msgid "No tiene formato: formatéalo antes de ponerle nombre."
+msgstr "フォーマットされていません。名前を付ける前にフォーマットしてください。"
+
+#: src/app.rs:513
+msgid "Ya está montado."
+msgstr "すでにマウントされています。"
+
+#: src/app.rs:520
+msgid "Está cifrado. Desbloquéalo desde el explorador de archivos: esta aplicación no abre volúmenes cifrados."
+msgstr "暗号化されています。ファイルマネージャーでロックを解除してください。このアプリケーションでは暗号化ボリュームを開けません。"
+
+#: src/app.rs:522
+msgid "Está cifrado y ya desbloqueado: su contenido se monta desde el explorador de archivos."
+msgstr "暗号化されていますが、ロックは解除済みです。内容はファイルマネージャーでマウントしてください。"
+
+#: src/app.rs:526
+msgid "No contiene un sistema de archivos que se pueda montar."
+msgstr "マウントできるファイルシステムが含まれていません。"
+
+#: src/app.rs:532
+msgid "No está montado."
+msgstr "マウントされていません。"
+
+#: src/app.rs:541
+msgid "Móntalo primero."
+msgstr "先にマウントしてください。"
+
+#: src/app.rs:547
+msgid "La marca de arranque solo existe en discos MBR."
+msgstr "ブートフラグは MBR ディスクにしかありません。"
+
+#: src/app.rs:623
+msgid "Montando…"
+msgstr "マウント中…"
+
+#: src/app.rs:624
+msgid "{note} Carpeta: {path}"
+msgstr "{note}フォルダー：{path}"
+
+#: src/app.rs:625
+#: src/app.rs:1125
+#: src/overview.rs:133
+msgid "Montado en {path}"
+msgstr "{path} にマウントしました"
+
+#: src/app.rs:629
+msgid "Desmontando…"
+msgstr "マウント解除中…"
+
+#: src/app.rs:629
+msgid "Desmontado"
+msgstr "マウントを解除しました"
+
+#: src/app.rs:641
+msgid "Desconectando la imagen…"
+msgstr "イメージを取り外し中…"
+
+#: src/app.rs:641
+msgid "Expulsando…"
+msgstr "取り出し中…"
+
+#: src/app.rs:650
+msgid "Imagen «{name}» desconectada"
+msgstr "イメージ「{name}」を取り外しました"
+
+#: src/app.rs:653
+msgid "Ya puedes desconectar «{name}»"
+msgstr "「{name}」を安全に取り外せます"
+
+#: src/app.rs:674
+msgid "Esa imagen ya está abierta."
+msgstr "そのイメージはすでに開いています。"
+
+#: src/app.rs:679
+msgid "Abriendo la imagen…"
+msgstr "イメージを開いています…"
+
+#: src/app.rs:682
+msgid "Imagen abierta"
+msgstr "イメージを開きました"
+
+#: src/app.rs:837
+msgid "Crear imagen de la partición"
+msgstr "パーティションのイメージを作成"
+
+#: src/app.rs:839
+msgid "Crear imagen del disco"
+msgstr "ディスクのイメージを作成"
+
+#: src/app.rs:846
+msgid "Crear imagen de la partición…"
+msgstr "パーティションのイメージを作成…"
+
+#: src/app.rs:848
+msgid "Crear imagen del disco…"
+msgstr "ディスクのイメージを作成…"
+
+#: src/app.rs:855
+#: src/app.rs:1157
+msgid "Borrar disco…"
+msgstr "ディスクを消去…"
+
+#: src/app.rs:858
+msgid "Restaurar imagen en el disco…"
+msgstr "イメージをディスクに復元…"
+
+#: src/app.rs:859
+msgid "Clonar en otro disco…"
+msgstr "別のディスクにクローン…"
+
+#: src/app.rs:861
+msgid "Guardar tabla de particiones…"
+msgstr "パーティションテーブルを保存…"
+
+#: src/app.rs:862
+msgid "Restaurar tabla de particiones…"
+msgstr "パーティションテーブルを復元…"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Desconectar imagen"
+msgstr "イメージを取り外す"
+
+#: src/app.rs:864
+#: src/app.rs:1079
+#: src/app.rs:1164
+msgid "Expulsar"
+msgstr "取り出す"
+
+#: src/app.rs:871
+#: src/app.rs:1153
+#: src/overview.rs:416
+msgid "Nueva partición…"
+msgstr "新規パーティション…"
+
+#: src/app.rs:873
+#: src/app.rs:1155
+msgid "Formatear…"
+msgstr "フォーマット…"
+
+#: src/app.rs:874
+#: src/app.rs:1159
+msgid "Redimensionar…"
+msgstr "サイズ変更…"
+
+#: src/app.rs:875
+#: src/files_view.rs:1055
+msgid "Cambiar nombre…"
+msgstr "名前を変更…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+msgid "Eliminar…"
+msgstr "削除…"
+
+#: src/app.rs:876
+#: src/app.rs:1160
+#: src/files_view.rs:1056
+#: src/sheets.rs:749
+msgid "Supr"
+msgstr "Delete"
+
+#: src/app.rs:879
+#: src/app.rs:1162
+#: src/app.rs:1162
+msgid "Desmontar"
+msgstr "マウント解除"
+
+#: src/app.rs:881
+#: src/app.rs:1162
+#: src/app.rs:1162
+#: src/overview.rs:351
+#: src/usage_view.rs:143
+msgid "Montar"
+msgstr "マウント"
+
+#: src/app.rs:883
+#: src/tool_sheets.rs:449
+msgid "Abrir carpeta"
+msgstr "フォルダーを開く"
+
+#: src/app.rs:885
+#: src/app.rs:1167
+msgid "Primeros auxilios…"
+msgstr "First Aid…"
+
+#: src/app.rs:887
+msgid "Quitar marca de arranque"
+msgstr "ブートフラグを解除"
+
+#: src/app.rs:887
+msgid "Marcar como arranque"
+msgstr "ブートフラグを設定"
+
+#: src/app.rs:901
+#: nucleo/src/tools.rs:935
+msgid "Archivo"
+msgstr "ファイル"
+
+#: src/app.rs:903
+msgid "Abrir imagen de disco…"
+msgstr "ディスクイメージを開く…"
+
+#: src/app.rs:905
+#: src/files_view.rs:1058
+msgid "Actualizar"
+msgstr "再読み込み"
+
+#: src/app.rs:907
+#: src/sheets.rs:760
+msgid "Salir"
+msgstr "終了"
+
+#: src/app.rs:909
+msgid "Disco"
+msgstr "ディスク"
+
+#: src/app.rs:913
+msgid "Partición"
+msgstr "パーティション"
+
+#: src/app.rs:917
+msgid "Herramientas"
+msgstr "ツール"
+
+#: src/app.rs:919
+msgid "Estado de salud (SMART)"
+msgstr "健康状態（SMART）"
+
+#: src/app.rs:920
+msgid "Prueba de velocidad"
+msgstr "速度テスト"
+
+#: src/app.rs:921
+msgid "Explorar la superficie"
+msgstr "表面スキャン"
+
+#: src/app.rs:923
+msgid "Recuperar archivos borrados…"
+msgstr "削除したファイルを復旧…"
+
+#: src/app.rs:925
+msgid "Ver"
+msgstr "表示"
+
+#: src/app.rs:928
+msgid "Uso del espacio"
+msgstr "ディスク使用量"
+
+#: src/app.rs:933
+msgid "Tema claro"
+msgstr "ライトテーマ"
+
+#: src/app.rs:935
+msgid "Tema oscuro"
+msgstr "ダークテーマ"
+
+#: src/app.rs:938
+msgid "Color de acento"
+msgstr "アクセントカラー"
+
+#: src/app.rs:958
+msgid "Idioma"
+msgstr "言語"
+
+#: src/app.rs:960
+msgid "Automático"
+msgstr "自動"
+
+#: src/app.rs:974
+msgid "Ayuda"
+msgstr "ヘルプ"
+
+#: src/app.rs:976
+#: src/sheets.rs:737
+msgid "Atajos de teclado"
+msgstr "キーボードショートカット"
+
+#: src/app.rs:978
+msgid "Acerca de {name}"
+msgstr "{name} について"
+
+#: src/app.rs:1014
+#: src/files_view.rs:1027
+msgid "Actualizar (F5)"
+msgstr "再読み込み（F5）"
+
+#: src/app.rs:1026
+msgid "Modo demostración"
+msgstr "デモモード"
+
+#: src/app.rs:1028
+msgid "Acceso a los discos autorizado"
+msgstr "ディスクへのアクセスは認証済み"
+
+#: src/app.rs:1030
+msgid "Leer o cambiar pide contraseña"
+msgstr "読み取りや変更にはパスワードが必要"
+
+#: src/app.rs:1043
+msgid "Leyendo los discos…"
+msgstr "ディスクを読み込み中…"
+
+#: src/app.rs:1048
+msgid "Internos"
+msgstr "内蔵"
+
+#: src/app.rs:1049
+msgid "Externos"
+msgstr "外部"
+
+#: src/app.rs:1050
+#: src/image_sheet.rs:252
+#: src/sheets.rs:123
+msgid "Imágenes de disco"
+msgstr "ディスクイメージ"
+
+#: src/app.rs:1067
+msgid "No se ha encontrado ningún disco"
+msgstr "ディスクが見つかりません"
+
+#: src/app.rs:1153
+#: src/sheets.rs:540
+msgid "Nueva partición"
+msgstr "新規パーティション"
+
+#: src/app.rs:1155
+#: src/sheets.rs:580
+#: src/sheets.rs:746
+msgid "Formatear"
+msgstr "フォーマット"
+
+#: src/app.rs:1157
+msgid "Borrar disco"
+msgstr "ディスクを消去"
+
+#: src/app.rs:1159
+#: src/sheets.rs:625
+#: src/sheets.rs:747
+msgid "Redimensionar"
+msgstr "サイズ変更"
+
+#: src/app.rs:1160
+#: src/files_view.rs:827
+#: src/files_view.rs:997
+#: src/sheets.rs:664
+msgid "Eliminar"
+msgstr "削除"
+
+#: src/app.rs:1167
+#: src/sheets.rs:751
+msgid "Primeros auxilios"
+msgstr "First Aid"
+
+#: src/app.rs:1168
+#: src/image_sheet.rs:320
+msgid "Crear imagen"
+msgstr "イメージを作成"
+
+#: src/app.rs:1180
+msgid "Más acciones"
+msgstr "その他の操作"
+
+#: src/app.rs:1230
+msgid "No se han podido leer los discos"
+msgstr "ディスクを読み込めませんでした"
+
+#: src/app.rs:1233
+msgid "Reintentar"
+msgstr "再試行"
+
+#: src/app.rs:1251
+msgid "No hay ningún disco seleccionado"
+msgstr "ディスクが選択されていません"
+
+#: src/app.rs:1252
+msgid "Conecta un disco o abre una imagen con Archivo → Abrir imagen de disco."
+msgstr "ディスクを接続するか、「ファイル」→「ディスクイメージを開く」でイメージを開いてください。"
+
+#: src/app.rs:1368
+msgid "Hay una operación en curso: espera a que termine, o detenla, antes de cerrar."
+msgstr "実行中の操作があります。閉じる前に、終わるまで待つか停止してください。"
+
+#: src/files_view.rs:35
+#: nucleo/src/model.rs:206
+msgid "Carpeta personal"
+msgstr "ホーム"
+
+#: src/files_view.rs:37
+msgid "Equipo"
+msgstr "コンピューター"
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres copiar."
+msgstr "コピーするものを選択してください。"
+
+#: src/files_view.rs:519
+msgid "Selecciona lo que quieres mover."
+msgstr "移動するものを選択してください。"
+
+#: src/files_view.rs:522
+msgid "La carpeta del otro panel no se puede abrir."
+msgstr "もう一方のパネルのフォルダーを開けません。"
+
+#: src/files_view.rs:525
+msgid "Los dos paneles muestran la misma carpeta."
+msgstr "両方のパネルに同じフォルダーが表示されています。"
+
+#: src/files_view.rs:531
+msgid "Esta carpeta no se puede abrir."
+msgstr "このフォルダーは開けません。"
+
+#: src/files_view.rs:537
+msgid "Selecciona el elemento al que quieres cambiar el nombre."
+msgstr "名前を変更する項目を選択してください。"
+
+#: src/files_view.rs:538
+msgid "Selecciona un solo elemento."
+msgstr "項目を 1 つだけ選択してください。"
+
+#: src/files_view.rs:542
+msgid "Selecciona lo que quieres eliminar."
+msgstr "削除するものを選択してください。"
+
+#: src/files_view.rs:564
+msgid "Carpeta nueva"
+msgstr "新しいフォルダー"
+
+#: src/files_view.rs:597
+msgid "No se puede mover"
+msgstr "移動できません"
+
+#: src/files_view.rs:597
+msgid "No se puede copiar"
+msgstr "コピーできません"
+
+#: src/files_view.rs:619
+#: nucleo/src/files.rs:61
+msgid "Operación cancelada."
+msgstr "操作をキャンセルしました。"
+
+#: src/files_view.rs:623
+#: src/image_sheet.rs:378
+msgid "Copia detenida"
+msgstr "コピーを停止しました"
+
+#: src/files_view.rs:624
+msgid "Traslado detenido"
+msgstr "移動を停止しました"
+
+#: src/files_view.rs:625
+msgid "Eliminación detenida"
+msgstr "削除を停止しました"
+
+#: src/files_view.rs:629
+#: src/files_view.rs:630
+#: src/image_sheet.rs:380
+#: src/sheets.rs:167
+msgid "No se ha podido completar"
+msgstr "完了できませんでした"
+
+#: src/files_view.rs:631
+msgid "Terminado con incidencias"
+msgstr "完了しましたが、問題がありました"
+
+#: src/files_view.rs:657
+msgid "Preparando el traslado…"
+msgstr "移動の準備中…"
+
+#: src/files_view.rs:657
+msgid "Preparando la copia…"
+msgstr "コピーの準備中…"
+
+#: src/files_view.rs:658
+msgid "Contando los archivos y comprobando el destino."
+msgstr "ファイルを数え、コピー先を確認しています。"
+
+#: src/files_view.rs:662
+#: src/files_view.rs:862
+#: src/sheets.rs:384
+#: src/sheets.rs:694
+#: src/tool_sheets.rs:232
+msgid "Cancelar"
+msgstr "キャンセル"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elemento a «{dest}»"
+msgstr "{n} 項目を「{dest}」にコピー中"
+
+#: src/files_view.rs:669
+msgid "Copiando {n} elementos a «{dest}»"
+msgstr "{n} 項目を「{dest}」にコピー中"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elemento a «{dest}»"
+msgstr "{n} 項目を「{dest}」に移動中"
+
+#: src/files_view.rs:670
+msgid "Moviendo {n} elementos a «{dest}»"
+msgstr "{n} 項目を「{dest}」に移動中"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elemento"
+msgstr "{n} 項目を削除中"
+
+#: src/files_view.rs:671
+msgid "Eliminando {n} elementos"
+msgstr "{n} 項目を削除中"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elemento"
+msgstr "{done} / {n} 項目"
+
+#: src/files_view.rs:689
+msgid "{done} de {n} elementos"
+msgstr "{done} / {n} 項目"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivo"
+msgstr "{bytes} / {total} · {done} / {n} ファイル"
+
+#: src/files_view.rs:691
+msgid "{bytes} de {total} · {done} de {n} archivos"
+msgstr "{bytes} / {total} · {done} / {n} ファイル"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+msgid "Deteniendo…"
+msgstr "停止中…"
+
+#: src/files_view.rs:702
+#: src/image_sheet.rs:367
+#: src/tool_sheets.rs:194
+#: src/usage_view.rs:173
+msgid "Detener"
+msgstr "停止"
+
+#: src/files_view.rs:734
+#: src/files_view.rs:734
+msgid "{names} y {n} más"
+msgstr "{names} ほか {n} 項目"
+
+#: src/files_view.rs:744
+#: src/files_view.rs:1241
+#: src/overview.rs:331
+#: src/overview.rs:362
+#: src/sheets.rs:442
+msgid "Nombre"
+msgstr "名前"
+
+#: src/files_view.rs:771
+#: src/files_view.rs:995
+msgid "Nueva carpeta"
+msgstr "新規フォルダー"
+
+#: src/files_view.rs:771
+msgid "Se creará en «{folder}»."
+msgstr "「{folder}」に作成されます。"
+
+#: src/files_view.rs:774
+#: src/sheets.rs:553
+msgid "Crear"
+msgstr "作成"
+
+#: src/files_view.rs:792
+#: src/files_view.rs:996
+#: src/sheets.rs:642
+#: src/sheets.rs:748
+msgid "Cambiar nombre"
+msgstr "名前を変更"
+
+#: src/files_view.rs:792
+msgid "Nombre nuevo para «{name}»."
+msgstr "「{name}」の新しい名前。"
+
+#: src/files_view.rs:795
+#: src/sheets.rs:649
+msgid "Guardar"
+msgstr "保存"
+
+#: src/files_view.rs:815
+#: src/sheets.rs:659
+msgid "¿Eliminar «{name}»?"
+msgstr "「{name}」を削除しますか？"
+
+#: src/files_view.rs:816
+msgid "La carpeta se eliminará para siempre, con todo lo que contiene. No hay papelera: no se puede deshacer."
+msgstr "フォルダーは中身ごと完全に削除されます。ゴミ箱はないため、取り消せません。"
+
+#: src/files_view.rs:816
+msgid "Se eliminará para siempre. No hay papelera: no se puede deshacer."
+msgstr "完全に削除されます。ゴミ箱はないため、取り消せません。"
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elemento?"
+msgstr "{n} 項目を削除しますか？"
+
+#: src/files_view.rs:819
+msgid "¿Eliminar {n} elementos?"
+msgstr "{n} 項目を削除しますか？"
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre, con todo lo que contienen las carpetas. No hay papelera: no se puede deshacer."
+msgstr "フォルダーの中身も含めて完全に削除されます。ゴミ箱はないため、取り消せません。"
+
+#: src/files_view.rs:820
+msgid "Se eliminarán para siempre. No hay papelera: no se puede deshacer."
+msgstr "完全に削除されます。ゴミ箱はないため、取り消せません。"
+
+#: src/files_view.rs:840
+msgid "«{name}» ya existe en el destino"
+msgstr "「{name}」はコピー先にすでにあります"
+
+#: src/files_view.rs:841
+msgid "{n} elemento ya existe en el destino"
+msgstr "{n} 項目がコピー先にすでにあります"
+
+#: src/files_view.rs:841
+msgid "{n} elementos ya existen en el destino"
+msgstr "{n} 項目がコピー先にすでにあります"
+
+#: src/files_view.rs:843
+msgid "En «{dest}» ya hay elementos con el mismo nombre. Reemplazar los sustituye (las carpetas se fusionan), Conservar ambos trae los nuevos con otro nombre y Omitir los deja como están."
+msgstr "「{dest}」には同じ名前の項目がすでにあります。「置き換える」は上書きし（フォルダーは統合されます）、「両方残す」は新しい項目を別の名前で追加し、「スキップ」はそのままにします。"
+
+#: src/files_view.rs:853
+msgid "Conservar ambos"
+msgstr "両方残す"
+
+#: src/files_view.rs:856
+msgid "Reemplazar"
+msgstr "置き換える"
+
+#: src/files_view.rs:859
+msgid "Omitir"
+msgstr "スキップ"
+
+#: src/files_view.rs:993
+#: src/files_view.rs:1052
+msgid "Copiar"
+msgstr "コピー"
+
+#: src/files_view.rs:993
+msgid "Copia lo seleccionado a la carpeta del otro panel"
+msgstr "選択したものをもう一方のパネルのフォルダーにコピーします"
+
+#: src/files_view.rs:994
+#: src/files_view.rs:1053
+msgid "Mover"
+msgstr "移動"
+
+#: src/files_view.rs:994
+msgid "Mueve lo seleccionado a la carpeta del otro panel"
+msgstr "選択したものをもう一方のパネルのフォルダーに移動します"
+
+#: src/files_view.rs:995
+msgid "Crea una carpeta en el panel activo (Ctrl+N)"
+msgstr "アクティブなパネルにフォルダーを作成します（Ctrl+N）"
+
+#: src/files_view.rs:996
+msgid "Cambia el nombre del elemento seleccionado (F2)"
+msgstr "選択した項目の名前を変更します（F2）"
+
+#: src/files_view.rs:997
+msgid "Elimina lo seleccionado para siempre (Supr)"
+msgstr "選択したものを完全に削除します（Delete）"
+
+#: src/files_view.rs:1038
+msgid "Mostrar ocultos (activado)"
+msgstr "隠しファイルを表示（オン）"
+
+#: src/files_view.rs:1038
+#: src/files_view.rs:1057
+msgid "Mostrar ocultos"
+msgstr "隠しファイルを表示"
+
+#: src/files_view.rs:1054
+msgid "Nueva carpeta…"
+msgstr "新規フォルダー…"
+
+#: src/files_view.rs:1101
+msgid "{n} elemento"
+msgstr "{n} 項目"
+
+#: src/files_view.rs:1101
+msgid "{n} elementos"
+msgstr "{n} 項目"
+
+#: src/files_view.rs:1102
+msgid "{n} elemento · {free} libres"
+msgstr "{n} 項目 · 空き {free}"
+
+#: src/files_view.rs:1102
+msgid "{n} elementos · {free} libres"
+msgstr "{n} 項目 · 空き {free}"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionado de {total}"
+msgstr "{total} 項目中 {n} 項目を選択"
+
+#: src/files_view.rs:1103
+msgid "{n} seleccionados de {total}"
+msgstr "{total} 項目中 {n} 項目を選択"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionado de {total} · {free} libres"
+msgstr "{total} 項目中 {n} 項目を選択 · 空き {free}"
+
+#: src/files_view.rs:1104
+msgid "{n} seleccionados de {total} · {free} libres"
+msgstr "{total} 項目中 {n} 項目を選択 · 空き {free}"
+
+#: src/files_view.rs:1170
+#: src/sheets.rs:606
+msgid "{size} libres"
+msgstr "空き {size}"
+
+#: src/files_view.rs:1178
+msgid "Sin montar"
+msgstr "未マウント"
+
+#: src/files_view.rs:1180
+msgid "Montar «{name}»"
+msgstr "「{name}」をマウント"
+
+#: src/files_view.rs:1218
+msgid "Subir un nivel (Retroceso)"
+msgstr "上の階層へ（Backspace）"
+
+#: src/files_view.rs:1242
+#: src/image_sheet.rs:263
+#: src/overview.rs:364
+#: src/overview.rs:432
+#: src/sheets.rs:547
+msgid "Tamaño"
+msgstr "サイズ"
+
+#: src/files_view.rs:1244
+msgid "Modificado"
+msgstr "更新日時"
+
+#: src/files_view.rs:1275
+#: src/usage_view.rs:330
+#: src/usage_view.rs:426
+msgid "Carpeta vacía"
+msgstr "空のフォルダー"
+
+#: src/files_view.rs:1355
+msgid "Enlace simbólico"
+msgstr "シンボリックリンク"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para abrir esta carpeta"
+msgstr "このフォルダーを開く権限がありません"
+
+#: src/files_view.rs:1358
+msgid "No tienes permiso para leer este archivo"
+msgstr "このファイルを読み取る権限がありません"
+
+#: src/image_sheet.rs:55
+msgid "«{name}» contiene un volumen cifrado o un grupo LVM abierto. Ciérralo o desactívalo antes de sobrescribir el disco."
+msgstr "「{name}」には、開いている暗号化ボリュームまたは LVM グループが含まれています。ディスクを上書きする前に、閉じるか無効にしてください。"
+
+#: src/image_sheet.rs:73
+msgid ""
+"{error}\n"
+"Los volúmenes de este disco que estaban montados se han quedado desmontados."
+msgstr ""
+"{error}\n"
+"このディスクでマウントされていたボリュームは、マウント解除されたままになっています。"
+
+#: src/image_sheet.rs:127
+#: src/jobs.rs:134
+#: src/sectors.rs:105
+#: src/tool_sheets.rs:89
+#: src/tool_sheets.rs:581
+msgid "Esperando autorización…"
+msgstr "認証を待っています…"
+
+#: src/image_sheet.rs:182
+#: src/image_sheet.rs:301
+msgid "El disco de destino ha cambiado o se ha desconectado. Vuelve a elegirlo."
+msgstr "コピー先のディスクが変更されたか、取り外されました。選び直してください。"
+
+#: src/image_sheet.rs:229
+msgid "Guarda en un archivo una copia exacta de esta partición ({size}). Contiene solo la partición, no el disco entero ni su tabla de particiones."
+msgstr "このパーティション（{size}）の正確なコピーをファイルに保存します。含まれるのはパーティションだけで、ディスク全体やパーティションテーブルは含まれません。"
+
+#: src/image_sheet.rs:231
+msgid "Guarda en un archivo una copia exacta del disco entero ({size}). Sirve como copia de seguridad o para restaurarla después en otro disco."
+msgstr "ディスク全体（{size}）の正確なコピーをファイルに保存します。バックアップとして、またはあとで別のディスクに復元するために使えます。"
+
+#: src/image_sheet.rs:233
+msgid "Crear una imagen de «{name}»"
+msgstr "「{name}」のイメージを作成"
+
+#: src/image_sheet.rs:234
+msgid "Guardar en"
+msgstr "保存先"
+
+#: src/image_sheet.rs:235
+#: src/image_sheet.rs:250
+msgid "Ningún archivo elegido"
+msgstr "ファイルが選択されていません"
+
+#: src/image_sheet.rs:236
+#: src/image_sheet.rs:251
+msgid "Elegir…"
+msgstr "選択…"
+
+#: src/image_sheet.rs:238
+msgid "Guardar la imagen de disco"
+msgstr "ディスクイメージを保存"
+
+#: src/image_sheet.rs:248
+msgid "Restaurar una imagen en «{name}»"
+msgstr "「{name}」にイメージを復元"
+
+#: src/image_sheet.rs:248
+msgid "El contenido actual del disco ({size}) se sustituirá por el de la imagen. Esta acción no se puede deshacer."
+msgstr "ディスクの現在の内容（{size}）は、イメージの内容に置き換えられます。この操作は取り消せません。"
+
+#: src/image_sheet.rs:249
+msgid "Imagen"
+msgstr "イメージ"
+
+#: src/image_sheet.rs:252
+msgid "Imagen que restaurar"
+msgstr "復元するイメージ"
+
+#: src/image_sheet.rs:252
+#: src/sheets.rs:112
+#: src/sheets.rs:124
+msgid "Todos los archivos"
+msgstr "すべてのファイル"
+
+#: src/image_sheet.rs:264
+msgid "{size} (el disco tiene {disk_size})"
+msgstr "{size}（ディスクは {disk_size}）"
+
+#: src/image_sheet.rs:272
+#: src/image_sheet.rs:306
+msgid "Verificar la copia al terminar"
+msgstr "完了後にコピーを検証する"
+
+#: src/image_sheet.rs:276
+msgid "Clonar «{name}»"
+msgstr "「{name}」をクローン"
+
+#: src/image_sheet.rs:276
+msgid "Copia el disco entero, sector a sector, en otro disco. Todo lo que haya en el disco de destino se perderá."
+msgstr "ディスク全体をセクター単位で別のディスクにコピーします。コピー先のディスクの内容はすべて失われます。"
+
+#: src/image_sheet.rs:278
+msgid "Destino"
+msgstr "コピー先"
+
+#: src/image_sheet.rs:279
+msgid "Elige un disco"
+msgstr "ディスクを選択"
+
+#: src/image_sheet.rs:321
+#: src/sheets.rs:708
+msgid "Restaurar"
+msgstr "復元"
+
+#: src/image_sheet.rs:322
+msgid "Clonar"
+msgstr "クローン"
+
+#: src/image_sheet.rs:337
+msgid "Creando la imagen"
+msgstr "イメージを作成中"
+
+#: src/image_sheet.rs:338
+msgid "Restaurando la imagen"
+msgstr "イメージを復元中"
+
+#: src/image_sheet.rs:339
+msgid "Clonando el disco"
+msgstr "ディスクをクローン中"
+
+#: src/image_sheet.rs:348
+msgid "Verificando · {done} de {total}"
+msgstr "検証中 · {done} / {total}"
+
+#: src/image_sheet.rs:350
+#: src/tool_sheets.rs:424
+msgid "{done} de {total}"
+msgstr "{done} / {total}"
+
+#: src/image_sheet.rs:356
+msgid "{speed} MB/s · quedan {time}"
+msgstr "{speed} MB/s · 残り {time}"
+
+#: src/image_sheet.rs:376
+msgid "La imagen incompleta se ha borrado."
+msgstr "不完全なイメージは削除しました。"
+
+#: src/image_sheet.rs:376
+msgid "El disco de destino ha quedado a medias: su contenido no es válido."
+msgstr "コピー先のディスクは書き込みが途中のままで、内容は無効です。"
+
+#: src/image_sheet.rs:381
+#: nucleo/src/imaging.rs:317
+msgid "Terminado"
+msgstr "完了"
+
+#: src/image_sheet.rs:381
+msgid "La copia se ha completado."
+msgstr "コピーが完了しました。"
+
+#: src/image_sheet.rs:385
+#: src/sheets.rs:726
+msgid "Aceptar"
+msgstr "OK"
+
+#: src/jobs.rs:40
+msgid "No se pudo localizar el programa: {error}"
+msgstr "プログラムが見つかりませんでした：{error}"
+
+#: src/jobs.rs:55
+msgid "No se pudo iniciar el proceso auxiliar."
+msgstr "ヘルパープロセスを起動できませんでした。"
+
+#: src/jobs.rs:140
+#: nucleo/src/imaging.rs:302
+msgid "Preparando…"
+msgstr "準備中…"
+
+#: src/main.rs:44
+msgid ""
+"{name} {version} — utilidad de discos\n"
+"\n"
+"Uso: disknova [opciones] [imagen]\n"
+"\n"
+"  imagen       Archivo de imagen de disco que se abre al arrancar\n"
+"  --demo       Muestra discos de demostración (no toca ningún disco real)\n"
+"  --version    Muestra la versión\n"
+"  --help       Muestra esta ayuda"
+msgstr ""
+"{name} {version} — ディスクユーティリティ\n"
+"\n"
+"使い方: disknova [オプション] [イメージ]\n"
+"\n"
+"  イメージ     起動時に開くディスクイメージファイル\n"
+"  --demo       デモ用ディスクを表示します（実際のディスクには触れません）\n"
+"  --version    バージョンを表示します\n"
+"  --help       このヘルプを表示します"
+
+#: src/overview.rs:13
+msgid "Sí"
+msgstr "はい"
+
+#: src/overview.rs:13
+msgid "No"
+msgstr "いいえ"
+
+#: src/overview.rs:27
+msgid "{size} ({count} bytes)"
+msgstr "{size}（{count} バイト）"
+
+#: src/overview.rs:41
+msgid "Disco de demostración. Sirve para probar la aplicación: ninguna operación lo modifica."
+msgstr "デモ用ディスクです。アプリケーションを試すためのもので、どの操作でも変更されません。"
+
+#: src/overview.rs:59
+#: src/overview.rs:152
+msgid "Espacio libre"
+msgstr "空き領域"
+
+#: src/overview.rs:59
+msgid "{size} sin asignar en {disk}"
+msgstr "{disk} の未割り当て領域 {size}"
+
+#: src/overview.rs:76
+msgid "En uso por el sistema"
+msgstr "システムが使用中"
+
+#: src/overview.rs:76
+msgid "Contiene el sistema que está en marcha: no se puede borrar ni desmontar desde aquí."
+msgstr "稼働中のシステムが含まれているため、ここからは消去もマウント解除もできません。"
+
+#: src/overview.rs:80
+msgid "Montado"
+msgstr "マウント済み"
+
+#: src/overview.rs:84
+#: src/overview.rs:336
+msgid "Solo lectura"
+msgstr "読み取り専用"
+
+#: src/overview.rs:87
+#: src/overview.rs:335
+msgid "Externo"
+msgstr "外部"
+
+#: src/overview.rs:112
+#: nucleo/src/model.rs:26
+msgid "Sin tabla de particiones"
+msgstr "パーティションテーブルなし"
+
+#: src/overview.rs:147
+#: src/overview.rs:264
+msgid "Libre"
+msgstr "空き"
+
+#: src/overview.rs:152
+msgid "Espacio libre (zona lógica)"
+msgstr "空き領域（論理領域）"
+
+#: src/overview.rs:255
+#: src/overview.rs:323
+msgid "Capacidad"
+msgstr "容量"
+
+#: src/overview.rs:257
+msgid "{percent} % usado"
+msgstr "{percent}% 使用済み"
+
+#: src/overview.rs:264
+msgid "Usado"
+msgstr "使用済み"
+
+#: src/overview.rs:264
+msgid "Total"
+msgstr "合計"
+
+#: src/overview.rs:317
+#: src/overview.rs:360
+#: src/overview.rs:392
+msgid "Dispositivo"
+msgstr "デバイス"
+
+#: src/overview.rs:318
+msgid "Modelo"
+msgstr "モデル"
+
+#: src/overview.rs:319
+msgid "Número de serie"
+msgstr "シリアル番号"
+
+#: src/overview.rs:320
+msgid "Firmware"
+msgstr "ファームウェア"
+
+#: src/overview.rs:321
+msgid "Conexión"
+msgstr "接続"
+
+#: src/overview.rs:322
+msgid "Tipo"
+msgstr "種類"
+
+#: src/overview.rs:322
+#: nucleo/src/model.rs:49
+#: nucleo/src/model.rs:312
+msgid "Imagen de disco"
+msgstr "ディスクイメージ"
+
+#: src/overview.rs:322
+msgid "Disco duro (HDD)"
+msgstr "ハードディスク（HDD）"
+
+#: src/overview.rs:322
+msgid "Estado sólido (SSD)"
+msgstr "ソリッドステートドライブ（SSD）"
+
+#: src/overview.rs:324
+#: src/sheets.rs:112
+msgid "Tabla de particiones"
+msgstr "パーティションテーブル"
+
+#: src/overview.rs:327
+msgid "Particiones"
+msgstr "パーティション"
+
+#: src/overview.rs:328
+msgid "Sin asignar"
+msgstr "未割り当て"
+
+#: src/overview.rs:330
+#: src/overview.rs:361
+msgid "Sistema de archivos"
+msgstr "ファイルシステム"
+
+#: src/overview.rs:332
+#: src/overview.rs:363
+msgid "Montado en"
+msgstr "マウント先"
+
+#: src/overview.rs:334
+msgid "Tamaño de sector"
+msgstr "セクターサイズ"
+
+#: src/overview.rs:334
+msgid "{size} bytes"
+msgstr "{size} バイト"
+
+#: src/overview.rs:334
+msgid "{size} bytes (físico {physical})"
+msgstr "{size} バイト（物理 {physical}）"
+
+#: src/overview.rs:338
+msgid "Archivo de imagen"
+msgstr "イメージファイル"
+
+#: src/overview.rs:340
+msgid "Información del disco"
+msgstr "ディスク情報"
+
+#: src/overview.rs:349
+msgid "Monta el volumen para ver cuánto espacio tiene ocupado."
+msgstr "使用済みの容量を確認するには、ボリュームをマウントしてください。"
+
+#: src/overview.rs:363
+msgid "Intercambio activo"
+msgstr "スワップ有効"
+
+#: src/overview.rs:365
+msgid "Tipo de partición"
+msgstr "パーティションの種類"
+
+#: src/overview.rs:366
+msgid "Nombre de la partición"
+msgstr "パーティション名"
+
+#: src/overview.rs:367
+msgid "Número"
+msgstr "番号"
+
+#: src/overview.rs:368
+msgid "{number} (lógica)"
+msgstr "{number}（論理）"
+
+#: src/overview.rs:369
+msgid "{number} (extendida)"
+msgstr "{number}（拡張）"
+
+#: src/overview.rs:370
+msgid "{number} (primaria)"
+msgstr "{number}（基本）"
+
+#: src/overview.rs:373
+#: src/overview.rs:433
+msgid "Inicio"
+msgstr "開始"
+
+#: src/overview.rs:373
+#: src/overview.rs:374
+#: src/overview.rs:433
+#: src/overview.rs:434
+msgid "{size} (sector {sector})"
+msgstr "{size}（セクター {sector}）"
+
+#: src/overview.rs:374
+#: src/overview.rs:434
+msgid "Fin"
+msgstr "終了"
+
+#: src/overview.rs:376
+msgid "UUID de la partición"
+msgstr "パーティションの UUID"
+
+#: src/overview.rs:379
+#: nucleo/src/model.rs:205
+msgid "Arranque"
+msgstr "ブート"
+
+#: src/overview.rs:381
+msgid "Información del volumen"
+msgstr "ボリューム情報"
+
+#: src/overview.rs:385
+msgid "Contiene"
+msgstr "内容"
+
+#: src/overview.rs:389
+msgid "Volumen cifrado abierto"
+msgstr "開いている暗号化ボリューム"
+
+#: src/overview.rs:390
+msgid "Volumen lógico LVM"
+msgstr "LVM 論理ボリューム"
+
+#: src/overview.rs:396
+msgid "{size} · {fs} · montado en {path}"
+msgstr "{size} · {fs} · {path} にマウント"
+
+#: src/overview.rs:411
+msgid "Espacio sin asignar"
+msgstr "未割り当て領域"
+
+#: src/overview.rs:412
+msgid "Puedes crear aquí una partición nueva o ampliar la partición anterior."
+msgstr "ここに新しいパーティションを作成したり、手前のパーティションを拡大したりできます。"
+
+#: src/overview.rs:435
+msgid "Zona"
+msgstr "領域"
+
+#: src/overview.rs:435
+msgid "Dentro de la partición extendida"
+msgstr "拡張パーティション内"
+
+#: src/overview.rs:435
+msgid "Primaria"
+msgstr "基本"
+
+#: src/overview.rs:437
+msgid "Información del hueco"
+msgstr "空き領域の情報"
+
+#: src/sectors.rs:97
+msgid "Visor de sectores"
+msgstr "セクタービューアー"
+
+#: src/sectors.rs:98
+msgid "Muestra el contenido en bruto de «{name}», byte a byte. Solo lectura."
+msgstr "「{name}」の生の内容をバイト単位で表示します。読み取り専用です。"
+
+#: src/sectors.rs:108
+msgid "Leer sectores"
+msgstr "セクターを読み取る"
+
+#: src/sectors.rs:170
+msgid "Primer sector"
+msgstr "最初のセクター"
+
+#: src/sectors.rs:173
+msgid "Sector anterior (Re Pág)"
+msgstr "前のセクター（Page Up）"
+
+#: src/sectors.rs:176
+msgid "Sector siguiente (Av Pág)"
+msgstr "次のセクター（Page Down）"
+
+#: src/sectors.rs:179
+msgid "Último sector"
+msgstr "最後のセクター"
+
+#: src/sectors.rs:183
+msgid "Sector {number}"
+msgstr "セクター {number}"
+
+#: src/sectors.rs:184
+msgid "de {total} · {size} bytes · desplazamiento {offset}"
+msgstr "/ {total} · {size} バイト · オフセット {offset}"
+
+#: src/sectors.rs:187
+msgid "Ir"
+msgstr "移動"
+
+#: src/sectors.rs:188
+msgid "Nº de sector"
+msgstr "セクター番号"
+
+#: src/sectors.rs:195
+msgid "El último sector es el {number}."
+msgstr "最後のセクターは {number} です。"
+
+#: src/sectors.rs:196
+msgid "Escribe un número de sector (decimal, o hexadecimal con 0x)."
+msgstr "セクター番号を入力してください（10 進数、または 0x で始まる 16 進数）。"
+
+#: src/sectors.rs:226
+msgid "Leyendo…"
+msgstr "読み取り中…"
+
+#: src/sheets.rs:112
+msgid "Copia de la tabla de particiones"
+msgstr "パーティションテーブルのバックアップ"
+
+#: src/sheets.rs:122
+msgid "Abrir imagen de disco"
+msgstr "ディスクイメージを開く"
+
+#: src/sheets.rs:133
+msgid "Guardar la tabla de particiones"
+msgstr "パーティションテーブルを保存"
+
+#: src/sheets.rs:137
+msgid "Guardando la tabla de particiones…"
+msgstr "パーティションテーブルを保存中…"
+
+#: src/sheets.rs:161
+msgid "Hecho"
+msgstr "完了"
+
+#: src/sheets.rs:163
+msgid "Operación terminada"
+msgstr "操作が完了しました"
+
+#: src/sheets.rs:205
+msgid "El disco ha cambiado o se ha desconectado: la acción se ha cancelado."
+msgstr "ディスクが変更されたか取り外されたため、操作をキャンセルしました。"
+
+#: src/sheets.rs:264
+msgid "No se puede hacer"
+msgstr "実行できません"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Ocultar detalles"
+msgstr "詳細を隠す"
+
+#: src/sheets.rs:306
+#: src/sheets.rs:729
+msgid "Mostrar detalles"
+msgstr "詳細を表示"
+
+#: src/sheets.rs:314
+msgid "No desconectes el disco ni cierres la aplicación."
+msgstr "ディスクを取り外したり、アプリケーションを閉じたりしないでください。"
+
+#: src/sheets.rs:426
+msgid "El formato habitual de Linux. No se lee desde Windows ni macOS."
+msgstr "Linux 標準のフォーマットです。Windows や macOS からは読めません。"
+
+#: src/sheets.rs:427
+msgid "Compatible con casi todo. Los archivos no pueden pasar de 4 GB."
+msgstr "ほぼすべての機器で使えます。4 GB を超えるファイルは保存できません。"
+
+#: src/sheets.rs:428
+msgid "Para memorias y discos externos: funciona en Linux, Windows y macOS."
+msgstr "USB メモリや外部ディスク向け。Linux、Windows、macOS で使えます。"
+
+#: src/sheets.rs:429
+msgid "El formato de Windows. Linux lo lee y escribe."
+msgstr "Windows のフォーマットです。Linux でも読み書きできます。"
+
+#: src/sheets.rs:430
+msgid "Formato moderno de Linux con instantáneas y compresión."
+msgstr "スナップショットと圧縮に対応した、Linux の新しいフォーマットです。"
+
+#: src/sheets.rs:431
+msgid "Formato de Linux pensado para archivos muy grandes."
+msgstr "非常に大きなファイル向けの Linux のフォーマットです。"
+
+#: src/sheets.rs:432
+msgid "Memoria de intercambio para Linux."
+msgstr "Linux 用のスワップ領域です。"
+
+#: src/sheets.rs:433
+msgid "Se crea la partición vacía, sin formato."
+msgstr "フォーマットなしの空のパーティションを作成します。"
+
+#: src/sheets.rs:444
+msgid "Sin nombre"
+msgstr "名前なし"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} carácter"
+msgstr "最大 {n} 文字"
+
+#: src/sheets.rs:457
+msgid "Máximo {n} caracteres"
+msgstr "最大 {n} 文字"
+
+#: src/sheets.rs:491
+msgid "Mínimo {size}"
+msgstr "最小 {size}"
+
+#: src/sheets.rs:492
+msgid "Máximo {size}"
+msgstr "最大 {size}"
+
+#: src/sheets.rs:506
+msgid "¿Borrar «{name}»?"
+msgstr "「{name}」を消去しますか？"
+
+#: src/sheets.rs:506
+msgid "Se eliminarán todas las particiones y todos los datos del disco ({size}). Esta acción no se puede deshacer."
+msgstr "ディスク（{size}）のすべてのパーティションとデータが削除されます。この操作は取り消せません。"
+
+#: src/sheets.rs:508
+#: src/sheets.rs:542
+#: src/sheets.rs:565
+msgid "Formato"
+msgstr "フォーマット"
+
+#: src/sheets.rs:511
+msgid "El disco queda vacío: solo con la tabla de particiones, sin ninguna partición."
+msgstr "ディスクは空になります。パーティションテーブルだけが作成され、パーティションはありません。"
+
+#: src/sheets.rs:514
+msgid "Esquema"
+msgstr "方式"
+
+#: src/sheets.rs:521
+msgid "GPT es el esquema actual: recomendado salvo para equipos muy antiguos."
+msgstr "GPT は現在の標準方式です。非常に古いコンピューターを除き、こちらをおすすめします。"
+
+#: src/sheets.rs:521
+msgid "MBR solo hace falta para equipos antiguos; admite hasta 2 TB."
+msgstr "MBR が必要なのは古いコンピューターだけです。2 TB まで対応します。"
+
+#: src/sheets.rs:528
+msgid "Borrar"
+msgstr "消去"
+
+#: src/sheets.rs:540
+msgid "Se creará en el espacio libre de «{name}» ({size} disponibles)."
+msgstr "「{name}」の空き領域（{size} 利用可能）に作成されます。"
+
+#: src/sheets.rs:563
+msgid "¿Formatear «{name}»?"
+msgstr "「{name}」をフォーマットしますか？"
+
+#: src/sheets.rs:563
+msgid "Se borrará todo su contenido. Las demás particiones del disco no se tocan. Esta acción no se puede deshacer."
+msgstr "内容はすべて消去されます。ディスクのほかのパーティションには影響しません。この操作は取り消せません。"
+
+#: src/sheets.rs:573
+msgid "No hay ningún formato disponible: faltan los programas que los crean. Pasa el ratón por cada formato de la lista para ver cuál instalar."
+msgstr "利用できるフォーマットがありません。作成に必要なプログラムが不足しています。一覧の各フォーマットにマウスポインターを合わせると、インストールすべきものが表示されます。"
+
+#: src/sheets.rs:592
+msgid "Redimensionar «{name}»"
+msgstr "「{name}」のサイズ変更"
+
+#: src/sheets.rs:592
+msgid "Cambia el tamaño conservando los datos. Conviene tener una copia de seguridad antes de reducir una partición."
+msgstr "データを保持したままサイズを変更します。パーティションを縮小する前に、バックアップを取っておくことをおすすめします。"
+
+#: src/sheets.rs:608
+msgid "Tamaño nuevo"
+msgstr "新しいサイズ"
+
+#: src/sheets.rs:609
+msgid "Tamaño actual"
+msgstr "現在のサイズ"
+
+#: src/sheets.rs:612
+msgid "{size} · {used} ocupados"
+msgstr "{size} · {used} 使用済み"
+
+#: src/sheets.rs:623
+msgid "Reducir mueve datos y puede tardar. No interrumpas la operación."
+msgstr "縮小ではデータの移動が必要なため、時間がかかることがあります。操作を中断しないでください。"
+
+#: src/sheets.rs:638
+msgid "Esta partición no tiene formato: el nombre se guarda en la tabla de particiones del disco."
+msgstr "このパーティションはフォーマットされていないため、名前はディスクのパーティションテーブルに保存されます。"
+
+#: src/sheets.rs:640
+msgid "El nombre es la etiqueta con la que aparece el volumen en el explorador de archivos."
+msgstr "名前は、ファイルマネージャーでボリュームに表示されるラベルです。"
+
+#: src/sheets.rs:675
+msgid "Primeros auxilios para «{name}»"
+msgstr "「{name}」の First Aid"
+
+#: src/sheets.rs:675
+msgid "Comprueba si el sistema de archivos tiene errores. La comprobación no modifica nada; la reparación corrige los errores que encuentre."
+msgstr "ファイルシステムにエラーがないか検査します。検査では何も変更されません。修復では、見つかったエラーを修正します。"
+
+#: src/sheets.rs:682
+msgid "Para reparar hay que desmontar el volumen; se hará automáticamente."
+msgstr "修復するにはボリュームのマウント解除が必要です。自動的に行われます。"
+
+#: src/sheets.rs:688
+msgid "Comprobar"
+msgstr "検査"
+
+#: src/sheets.rs:691
+msgid "Reparar"
+msgstr "修復"
+
+#: src/sheets.rs:703
+msgid "¿Restaurar la tabla de particiones?"
+msgstr "パーティションテーブルを復元しますか？"
+
+#: src/sheets.rs:703
+msgid "Se sustituirá la tabla de «{name}» por la guardada en {file}. Los datos no se mueven: si las particiones ya no están donde dice la copia, dejarán de ser accesibles."
+msgstr "「{name}」のパーティションテーブルを、{file} に保存されているものに置き換えます。データは移動しません。パーティションの位置がバックアップの記録と違っている場合、そのパーティションにはアクセスできなくなります。"
+
+#: src/sheets.rs:737
+msgid "En la pestaña Archivos, los atajos de discos y particiones no actúan."
+msgstr "「ファイル」タブでは、ディスクとパーティションのショートカットは使えません。"
+
+#: src/sheets.rs:741
+msgid "Actualizar la lista de discos"
+msgstr "ディスクの一覧を再読み込み"
+
+#: src/sheets.rs:742
+msgid "Abrir una imagen de disco"
+msgstr "ディスクイメージを開く"
+
+#: src/sheets.rs:743
+msgid "Crear imagen del disco o de la partición seleccionada"
+msgstr "選択したディスクまたはパーティションのイメージを作成"
+
+#: src/sheets.rs:744
+msgid "Expulsar el disco o desconectar la imagen"
+msgstr "ディスクを取り出す、またはイメージを取り外す"
+
+#: src/sheets.rs:745
+msgid "Nueva partición (en Archivos, nueva carpeta)"
+msgstr "新規パーティション（「ファイル」では新規フォルダー）"
+
+#: src/sheets.rs:749
+msgid "Eliminar la partición (en Archivos, lo seleccionado)"
+msgstr "パーティションを削除（「ファイル」では選択したもの）"
+
+#: src/sheets.rs:750
+msgid "Montar o desmontar"
+msgstr "マウントまたはマウント解除"
+
+#: src/sheets.rs:752
+msgid "Resumen, Uso del espacio, Sectores y Archivos"
+msgstr "概要、ディスク使用量、セクター、ファイル"
+
+#: src/sheets.rs:753
+msgid "Arriba · Abajo"
+msgstr "↑ · ↓"
+
+#: src/sheets.rs:753
+msgid "Recorrer discos y particiones (en Archivos, la lista)"
+msgstr "ディスクとパーティションを移動（「ファイル」では一覧）"
+
+#: src/sheets.rs:754
+msgid "En Archivos, pasar al otro panel"
+msgstr "「ファイル」でもう一方のパネルに切り替え"
+
+#: src/sheets.rs:755
+msgid "Intro · Retroceso"
+msgstr "Enter · Backspace"
+
+#: src/sheets.rs:755
+msgid "En Archivos, entrar en la carpeta o subir un nivel"
+msgstr "「ファイル」でフォルダーに入る、または上の階層へ"
+
+#: src/sheets.rs:756
+msgid "En Archivos, seleccionar todo"
+msgstr "「ファイル」ですべて選択"
+
+#: src/sheets.rs:757
+msgid "Re Pág · Av Pág"
+msgstr "Page Up · Page Down"
+
+#: src/sheets.rs:757
+msgid "Sector anterior o siguiente"
+msgstr "前または次のセクター"
+
+#: src/sheets.rs:758
+msgid "Cerrar la hoja abierta"
+msgstr "開いているシートを閉じる"
+
+#: src/sheets.rs:759
+msgid "Ver esta lista de atajos"
+msgstr "このショートカット一覧を表示"
+
+#: src/sheets.rs:779
+#: src/sheets.rs:807
+#: src/tool_sheets.rs:197
+#: src/tool_sheets.rs:445
+#: src/tool_sheets.rs:569
+msgid "Cerrar"
+msgstr "閉じる"
+
+#: src/sheets.rs:799
+msgid "Versión {version}"
+msgstr "バージョン {version}"
+
+#: src/sheets.rs:801
+msgid "Utilidad de discos para Linux: particiones, formato, imágenes de disco, diagnóstico y recuperación de archivos."
+msgstr "Linux 用のディスクユーティリティ：パーティション、フォーマット、ディスクイメージ、診断、ファイルの復旧。"
+
+#: src/sheets.rs:803
+msgid "Creado por Rafael Salas"
+msgstr "作者：Rafael Salas"
+
+#: src/sheets.rs:804
+msgid "Software libre bajo licencia MIT"
+msgstr "MIT ライセンスのフリーソフトウェア"
+
+#: src/sheets.rs:805
+msgid "No se conecta a Internet ni envía ningún dato."
+msgstr "インターネットには接続せず、データも一切送信しません。"
+
+#: src/theme.rs:12
+msgid "Violeta"
+msgstr "バイオレット"
+
+#: src/theme.rs:13
+msgid "Azul"
+msgstr "ブルー"
+
+#: src/theme.rs:14
+msgid "Turquesa"
+msgstr "ターコイズ"
+
+#: src/theme.rs:15
+msgid "Verde"
+msgstr "グリーン"
+
+#: src/theme.rs:16
+msgid "Naranja"
+msgstr "オレンジ"
+
+#: src/theme.rs:17
+msgid "Rosa"
+msgstr "ピンク"
+
+#: src/tool_sheets.rs:78
+msgid "Para leer el estado de salud hace falta el programa «smartctl». {hint}"
+msgstr "健康状態を読み取るには「smartctl」プログラムが必要です。{hint}"
+
+#: src/tool_sheets.rs:226
+msgid "Estado de salud de «{name}»"
+msgstr "「{name}」の健康状態"
+
+#: src/tool_sheets.rs:226
+msgid "Leyendo el autodiagnóstico del disco…"
+msgstr "ディスクの自己診断情報を読み取り中…"
+
+#: src/tool_sheets.rs:239
+msgid "No se ha podido leer el estado de salud"
+msgstr "健康状態を読み取れませんでした"
+
+#: src/tool_sheets.rs:243
+msgid "«{name}» no informa de su estado"
+msgstr "「{name}」は状態を報告していません"
+
+#: src/tool_sheets.rs:248
+msgid "Buen estado: «{name}»"
+msgstr "良好：「{name}」"
+
+#: src/tool_sheets.rs:249
+msgid "El disco avisa de un fallo: «{name}»"
+msgstr "ディスクが故障を警告しています：「{name}」"
+
+#: src/tool_sheets.rs:250
+msgid "Estado de salud: «{name}»"
+msgstr "健康状態：「{name}」"
+
+#: src/tool_sheets.rs:256
+#: nucleo/src/tools.rs:2749
+#: nucleo/src/tools.rs:2872
+#: nucleo/src/tools.rs:2966
+msgid "Temperatura"
+msgstr "温度"
+
+#: src/tool_sheets.rs:259
+msgid "Encendido"
+msgstr "通電時間"
+
+#: src/tool_sheets.rs:259
+msgid "{n} día"
+msgstr "{n} 日"
+
+#: src/tool_sheets.rs:259
+msgid "{n} días"
+msgstr "{n} 日"
+
+#: src/tool_sheets.rs:262
+msgid "Arranques"
+msgstr "電源投入回数"
+
+#: src/tool_sheets.rs:265
+#: nucleo/src/tools.rs:2873
+msgid "Desgaste"
+msgstr "消耗度"
+
+#: src/tool_sheets.rs:268
+msgid "Escrito"
+msgstr "書き込み量"
+
+#: src/tool_sheets.rs:271
+msgid "Leído"
+msgstr "読み取り量"
+
+#: src/tool_sheets.rs:274
+#: nucleo/src/tools.rs:2730
+msgid "Sectores reasignados"
+msgstr "代替処理済みセクター"
+
+#: src/tool_sheets.rs:277
+msgid "Sectores pendientes"
+msgstr "代替処理保留中のセクター"
+
+#: src/tool_sheets.rs:281
+msgid "Todos los atributos"
+msgstr "すべての属性"
+
+#: src/tool_sheets.rs:301
+msgid "No se ha podido medir la velocidad"
+msgstr "速度を測定できませんでした"
+
+#: src/tool_sheets.rs:304
+msgid "Velocidad de lectura de «{name}»"
+msgstr "「{name}」の読み取り速度"
+
+#: src/tool_sheets.rs:304
+msgid "Prueba terminada. Solo se ha leído: no se ha escrito nada en el disco."
+msgstr "テストが完了しました。読み取りのみで、ディスクには何も書き込んでいません。"
+
+#: src/tool_sheets.rs:311
+msgid "Secuencial (1 MB)"
+msgstr "シーケンシャル（1 MB）"
+
+#: src/tool_sheets.rs:312
+msgid "Aleatoria (4 KB)"
+msgstr "ランダム（4 KB）"
+
+#: src/tool_sheets.rs:313
+msgid "Operaciones"
+msgstr "操作数"
+
+#: src/tool_sheets.rs:316
+msgid "No se ha podido evitar la caché del sistema: las cifras pueden salir más altas que las reales."
+msgstr "システムのキャッシュを回避できなかったため、実際より高い数値になっている可能性があります。"
+
+#: src/tool_sheets.rs:339
+msgid "No se ha podido explorar la superficie"
+msgstr "表面をスキャンできませんでした"
+
+#: src/tool_sheets.rs:344
+msgid "Leyendo todo el disco para localizar zonas lentas o ilegibles. {done} de {total} · {speed} MB/s"
+msgstr "ディスク全体を読み取り、遅い領域や読み取り不能な領域を探しています。{done} / {total} · {speed} MB/s"
+
+#: src/tool_sheets.rs:348
+msgid "Se ha encontrado {n} sector ilegible. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "読み取り不能なセクターが {n} 個見つかりました。できるだけ早くデータを別のディスクにコピーしてください。"
+
+#: src/tool_sheets.rs:349
+msgid "Se han encontrado {n} sectores ilegibles. Conviene copiar los datos a otro disco cuanto antes."
+msgstr "読み取り不能なセクターが {n} 個見つかりました。できるだけ早くデータを別のディスクにコピーしてください。"
+
+#: src/tool_sheets.rs:352
+msgid "Exploración detenida al {percent} %. En la parte leída no hay sectores ilegibles."
+msgstr "スキャンを {percent}% で停止しました。読み取った範囲に読み取り不能なセクターはありません。"
+
+#: src/tool_sheets.rs:354
+msgid "No se ha encontrado ningún sector ilegible."
+msgstr "読み取り不能なセクターは見つかりませんでした。"
+
+#: src/tool_sheets.rs:363
+msgid "Superficie de «{name}»"
+msgstr "「{name}」の表面"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloque lento"
+msgstr "· 遅いブロック {n} 個"
+
+#: src/tool_sheets.rs:396
+msgid "· {n} bloques lentos"
+msgstr "· 遅いブロック {n} 個"
+
+#: src/tool_sheets.rs:403
+msgid "Sectores ilegibles (de {size} bytes): {list} y {extra} más"
+msgstr "読み取り不能なセクター（1 セクター {size} バイト）：{list} ほか {extra} 個"
+
+#: src/tool_sheets.rs:405
+msgid "Sectores ilegibles (de {size} bytes): {list}"
+msgstr "読み取り不能なセクター（1 セクター {size} バイト）：{list}"
+
+#: src/tool_sheets.rs:424
+msgid "Guardando los archivos recuperados"
+msgstr "復旧したファイルを保存中"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivo guardado"
+msgstr "{n} 個のファイルを保存しました"
+
+#: src/tool_sheets.rs:431
+msgid "{n} archivos guardados"
+msgstr "{n} 個のファイルを保存しました"
+
+#: src/tool_sheets.rs:431
+msgid "Están en {path}."
+msgstr "保存先は {path} です。"
+
+#: src/tool_sheets.rs:438
+msgid "No se han podido guardar los archivos"
+msgstr "ファイルを保存できませんでした"
+
+#: src/tool_sheets.rs:453
+msgid "Volver a la lista"
+msgstr "一覧に戻る"
+
+#: src/tool_sheets.rs:464
+msgid "Recuperar archivos de «{name}»"
+msgstr "「{name}」からファイルを復旧"
+
+#: src/tool_sheets.rs:464
+msgid "Busca en todo el volumen archivos borrados reconociéndolos por su contenido. No se recuperan los nombres ni las carpetas originales, y un archivo que estuviera fragmentado puede salir incompleto."
+msgstr "削除されたファイルを、内容から種類を判別しながらボリューム全体で検索します。元の名前やフォルダーは復旧できず、断片化していたファイルは不完全になることがあります。"
+
+#: src/tool_sheets.rs:465
+msgid "Tipos que buscar"
+msgstr "検索する種類"
+
+#: src/tool_sheets.rs:481
+msgid "Buscar"
+msgstr "検索"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivo encontrado"
+msgstr "{done} / {total} · {n} 個のファイルを検出"
+
+#: src/tool_sheets.rs:497
+msgid "{done} de {total} · {n} archivos encontrados"
+msgstr "{done} / {total} · {n} 個のファイルを検出"
+
+#: src/tool_sheets.rs:498
+msgid "Buscando en «{name}»"
+msgstr "「{name}」を検索中"
+
+#: src/tool_sheets.rs:506
+msgid "No se ha podido buscar"
+msgstr "検索できませんでした"
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivo encontrado."
+msgstr "{n} 個のファイルが見つかりました。"
+
+#: src/tool_sheets.rs:513
+msgid "{n} archivos encontrados."
+msgstr "{n} 個のファイルが見つかりました。"
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloque no se ha podido leer."
+msgstr "{text}{n} 個のブロックを読み取れませんでした。"
+
+#: src/tool_sheets.rs:515
+msgid "{text} {n} bloques no se han podido leer."
+msgstr "{text}{n} 個のブロックを読み取れませんでした。"
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivo recuperable"
+msgstr "復旧可能なファイル {n} 個"
+
+#: src/tool_sheets.rs:519
+msgid "{n} archivos recuperables"
+msgstr "復旧可能なファイル {n} 個"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivo · {size}"
+msgstr "{n} ファイル · {size}"
+
+#: src/tool_sheets.rs:549
+msgid "{n} archivos · {size}"
+msgstr "{n} ファイル · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivo · {size}"
+msgstr "選択中：{n} ファイル · {size}"
+
+#: src/tool_sheets.rs:560
+msgid "Seleccionados: {n} archivos · {size}"
+msgstr "選択中：{n} ファイル · {size}"
+
+#: src/tool_sheets.rs:566
+msgid "Guardar en…"
+msgstr "保存先を選択…"
+
+#: src/tool_sheets.rs:606
+msgid "Carpeta donde guardar los archivos recuperados"
+msgstr "復旧したファイルの保存先フォルダー"
+
+#: src/tool_sheets.rs:612
+msgid "El disco ya no está abierto. Repite la búsqueda."
+msgstr "ディスクはもう開かれていません。検索をやり直してください。"
+
+#: src/usage_view.rs:131
+msgid "¿Qué ocupa el espacio?"
+msgstr "何が容量を使っていますか？"
+
+#: src/usage_view.rs:132
+msgid "Analiza {path} para ver el tamaño de cada carpeta."
+msgstr "{path} を分析して、各フォルダーのサイズを表示します。"
+
+#: src/usage_view.rs:134
+msgid "Analizar"
+msgstr "分析"
+
+#: src/usage_view.rs:140
+msgid "Selecciona un volumen montado"
+msgstr "マウント済みのボリュームを選択してください"
+
+#: src/usage_view.rs:141
+msgid "El análisis recorre las carpetas del volumen, así que tiene que estar montado."
+msgstr "分析ではボリューム内のフォルダーをたどるため、マウントされている必要があります。"
+
+#: src/usage_view.rs:148
+msgid "Elegir una carpeta…"
+msgstr "フォルダーを選択…"
+
+#: src/usage_view.rs:149
+msgid "Carpeta que analizar"
+msgstr "分析するフォルダー"
+
+#: src/usage_view.rs:164
+msgid "Analizando…"
+msgstr "分析中…"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivo"
+msgstr "{n} ファイル"
+
+#: src/usage_view.rs:168
+#: src/usage_view.rs:223
+#: src/usage_view.rs:404
+#: src/usage_view.rs:446
+msgid "{n} archivos"
+msgstr "{n} ファイル"
+
+#: src/usage_view.rs:168
+msgid "{n} carpeta"
+msgstr "{n} フォルダー"
+
+#: src/usage_view.rs:168
+msgid "{n} carpetas"
+msgstr "{n} フォルダー"
+
+#: src/usage_view.rs:225
+msgid "{size} · {files} · análisis parcial"
+msgstr "{size} · {files} · 部分的な分析"
+
+#: src/usage_view.rs:227
+msgid "{size} · {files} · {errors} sin permiso"
+msgstr "{size} · {files} · {errors} 件は権限なし"
+
+#: src/usage_view.rs:280
+msgid "Analizar de nuevo"
+msgstr "再分析"
+
+#: src/usage_view.rs:286
+msgid "Abrir esta carpeta en el explorador de archivos"
+msgstr "このフォルダーをファイルマネージャーで開く"
+
+#: src/usage_view.rs:289
+msgid "Subir un nivel"
+msgstr "上の階層へ"
+
+#: src/usage_view.rs:292
+msgid "Cerrar el análisis"
+msgstr "分析を閉じる"
+
+#: src/usage_view.rs:340
+msgid "Archivos de esta carpeta"
+msgstr "このフォルダーのファイル"
+
+#: src/usage_view.rs:341
+msgid "Otras carpetas"
+msgstr "その他のフォルダー"
+
+#: src/usage_view.rs:391
+msgid "Carpetas"
+msgstr "フォルダー"
+
+#: src/usage_view.rs:391
+msgid "Grandes"
+msgstr "大きいファイル"
+
+#: src/usage_view.rs:391
+msgid "Tipos"
+msgstr "種類"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivo más pequeño"
+msgstr "… ほかに小さいファイル {n} 個"
+
+#: src/usage_view.rs:416
+msgid "… y {n} archivos más pequeños"
+msgstr "… ほかに小さいファイル {n} 個"
+
+#: src/usage_view.rs:434
+msgid "Pulsa para abrir su carpeta"
+msgstr "クリックでフォルダーを開く"
+
+#: src/usage_view.rs:439
+msgid "No hay archivos"
+msgstr "ファイルがありません"
+
+#: src/usage_view.rs:445
+msgid "Sin extensión"
+msgstr "拡張子なし"
+
+#: nucleo/src/files.rs:63
+#: nucleo/src/tools.rs:329
+msgid "Se ha producido un error interno y la tarea no ha podido terminar."
+msgstr "内部エラーが発生し、タスクを完了できませんでした。"
+
+#: nucleo/src/files.rs:94
+#: nucleo/src/imaging.rs:1061
+msgid "La carpeta «{dir}» no existe."
+msgstr "フォルダー「{dir}」は存在しません。"
+
+#: nucleo/src/files.rs:95
+msgid "No tienes permiso para ver la carpeta «{dir}»."
+msgstr "フォルダー「{dir}」を表示する権限がありません。"
+
+#: nucleo/src/files.rs:96
+#: nucleo/src/imaging.rs:1060
+msgid "«{dir}» no es una carpeta."
+msgstr "「{dir}」はフォルダーではありません。"
+
+#: nucleo/src/files.rs:97
+msgid "No se puede abrir la carpeta «{dir}»: {reason}."
+msgstr "フォルダー「{dir}」を開けません：{reason}。"
+
+#: nucleo/src/files.rs:269
+msgid "Escribe un nombre."
+msgstr "名前を入力してください。"
+
+#: nucleo/src/files.rs:272
+msgid "«.» y «..» no se pueden usar como nombre."
+msgstr "「.」と「..」は名前として使えません。"
+
+#: nucleo/src/files.rs:275
+msgid "El nombre no puede contener una barra («/»)."
+msgstr "名前にスラッシュ（「/」）は使えません。"
+
+#: nucleo/src/files.rs:278
+msgid "El nombre contiene un carácter que no está permitido."
+msgstr "名前に使用できない文字が含まれています。"
+
+#: nucleo/src/files.rs:281
+msgid "El nombre es demasiado largo."
+msgstr "名前が長すぎます。"
+
+#: nucleo/src/files.rs:292
+#: nucleo/src/files.rs:309
+msgid "Ya existe un elemento llamado «{name}» en esta carpeta."
+msgstr "このフォルダーには「{name}」という項目がすでにあります。"
+
+#: nucleo/src/files.rs:293
+msgid "No se ha podido crear la carpeta «{name}»: {reason}."
+msgstr "フォルダー「{name}」を作成できませんでした：{reason}。"
+
+#: nucleo/src/files.rs:302
+msgid "«{path}» no se puede renombrar."
+msgstr "「{path}」は名前を変更できません。"
+
+#: nucleo/src/files.rs:308
+msgid "No se ha podido cambiar el nombre de «{name}»: {reason}."
+msgstr "「{name}」の名前を変更できませんでした：{reason}。"
+
+#: nucleo/src/files.rs:408
+#: nucleo/src/ops.rs:1310
+msgid "no tienes permiso"
+msgstr "権限がありません"
+
+#: nucleo/src/files.rs:409
+msgid "ya no existe"
+msgstr "もう存在しません"
+
+#: nucleo/src/files.rs:410
+msgid "no queda espacio libre"
+msgstr "空き領域がありません"
+
+#: nucleo/src/files.rs:411
+msgid "has agotado tu cuota de espacio"
+msgstr "ディスククォータを使い切りました"
+
+#: nucleo/src/files.rs:412
+msgid "el sistema de archivos es de solo lectura"
+msgstr "ファイルシステムが読み取り専用です"
+
+#: nucleo/src/files.rs:413
+msgid "el nombre o la ruta son demasiado largos"
+msgstr "名前またはパスが長すぎます"
+
+#: nucleo/src/files.rs:414
+msgid "la carpeta no está vacía"
+msgstr "フォルダーが空ではありません"
+
+#: nucleo/src/files.rs:415
+msgid "ya existe un elemento con ese nombre"
+msgstr "同じ名前の項目がすでにあります"
+
+#: nucleo/src/files.rs:416
+msgid "está en uso"
+msgstr "使用中です"
+
+#: nucleo/src/files.rs:417
+msgid "el disco ha dado un error de lectura o de escritura"
+msgstr "ディスクで読み取りまたは書き込みエラーが発生しました"
+
+#: nucleo/src/files.rs:418
+msgid "es demasiado grande para el sistema de archivos de destino"
+msgstr "コピー先のファイルシステムには大きすぎます"
+
+#: nucleo/src/files.rs:419
+msgid "hay demasiados enlaces simbólicos encadenados"
+msgstr "シンボリックリンクの連鎖が多すぎます"
+
+#: nucleo/src/files.rs:420
+msgid "el sistema de archivos no admite ese nombre o esa operación"
+msgstr "ファイルシステムがその名前または操作に対応していません"
+
+#: nucleo/src/files.rs:421
+msgid "una parte de la ruta no es una carpeta"
+msgstr "パスの一部がフォルダーではありません"
+
+#: nucleo/src/files.rs:422
+#: nucleo/src/ops.rs:1314
+msgid "es una carpeta"
+msgstr "フォルダーです"
+
+#: nucleo/src/files.rs:423
+msgid "hay demasiados archivos abiertos"
+msgstr "開いているファイルが多すぎます"
+
+#: nucleo/src/files.rs:424
+msgid "no queda memoria"
+msgstr "メモリが不足しています"
+
+#: nucleo/src/files.rs:425
+msgid "está en otro sistema de archivos"
+msgstr "別のファイルシステムにあります"
+
+#: nucleo/src/files.rs:426
+msgid "es un programa que se está ejecutando"
+msgstr "実行中のプログラムです"
+
+#: nucleo/src/files.rs:427
+msgid "error {code} del sistema"
+msgstr "システムエラー {code}"
+
+#: nucleo/src/files.rs:428
+msgid "error inesperado del sistema"
+msgstr "予期しないシステムエラー"
+
+#: nucleo/src/files.rs:474
+msgid "No hay ningún elemento seleccionado."
+msgstr "項目が選択されていません。"
+
+#: nucleo/src/files.rs:477
+msgid "La carpeta de destino «{dest}» no existe."
+msgstr "コピー先のフォルダー「{dest}」は存在しません。"
+
+#: nucleo/src/files.rs:478
+#: nucleo/src/files.rs:483
+msgid "No se puede usar «{dest}» como destino: {reason}."
+msgstr "「{dest}」をコピー先として使えません：{reason}。"
+
+#: nucleo/src/files.rs:481
+msgid "El destino «{dest}» no es una carpeta."
+msgstr "コピー先「{dest}」はフォルダーではありません。"
+
+#: nucleo/src/files.rs:486
+msgid "El destino «{dest}» es de solo lectura: no se puede escribir en él."
+msgstr "コピー先「{dest}」は読み取り専用のため、書き込めません。"
+
+#: nucleo/src/files.rs:489
+#: nucleo/src/tools.rs:2486
+msgid "No tienes permiso para escribir en «{dest}»."
+msgstr "「{dest}」に書き込む権限がありません。"
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede mover."
+msgstr "「{item}」は移動できません。"
+
+#: nucleo/src/files.rs:498
+msgid "«{item}» no se puede copiar."
+msgstr "「{item}」はコピーできません。"
+
+#: nucleo/src/files.rs:501
+msgid "«{item}» ya no existe."
+msgstr "「{item}」はもう存在しません。"
+
+#: nucleo/src/files.rs:502
+msgid "No se puede leer «{item}»: {reason}."
+msgstr "「{item}」を読み取れません：{reason}。"
+
+#: nucleo/src/files.rs:505
+msgid "No se puede mover la carpeta «{name}» dentro de sí misma."
+msgstr "フォルダー「{name}」をそれ自身の中に移動することはできません。"
+
+#: nucleo/src/files.rs:505
+msgid "No se puede copiar la carpeta «{name}» dentro de sí misma."
+msgstr "フォルダー「{name}」をそれ自身の中にコピーすることはできません。"
+
+#: nucleo/src/files.rs:509
+msgid "«{name}» ya está en la carpeta de destino."
+msgstr "「{name}」はすでにコピー先のフォルダーにあります。"
+
+#: nucleo/src/files.rs:533
+msgid "No hay espacio suficiente en el destino: hacen falta {needed} y quedan {free} libres."
+msgstr "コピー先の空き領域が足りません。{needed} 必要ですが、空きは {free} です。"
+
+#: nucleo/src/files.rs:764
+msgid "No se ha podido iniciar la tarea: el sistema no permite crear más hilos."
+msgstr "タスクを開始できませんでした。システムがこれ以上スレッドを作成できません。"
+
+#: nucleo/src/files.rs:823
+msgid "«{path}»: {reason}"
+msgstr "「{path}」：{reason}"
+
+#: nucleo/src/files.rs:858
+msgid "No se ha copiado nada."
+msgstr "何もコピーされませんでした。"
+
+#: nucleo/src/files.rs:859
+msgid "Se ha copiado {n} elemento."
+msgstr "{n} 項目をコピーしました。"
+
+#: nucleo/src/files.rs:859
+msgid "Se han copiado {n} elementos."
+msgstr "{n} 項目をコピーしました。"
+
+#: nucleo/src/files.rs:860
+msgid "No se ha movido nada."
+msgstr "何も移動されませんでした。"
+
+#: nucleo/src/files.rs:861
+msgid "Se ha movido {n} elemento."
+msgstr "{n} 項目を移動しました。"
+
+#: nucleo/src/files.rs:861
+msgid "Se han movido {n} elementos."
+msgstr "{n} 項目を移動しました。"
+
+#: nucleo/src/files.rs:862
+msgid "No se ha eliminado nada."
+msgstr "何も削除されませんでした。"
+
+#: nucleo/src/files.rs:863
+msgid "Se ha eliminado {n} elemento."
+msgstr "{n} 項目を削除しました。"
+
+#: nucleo/src/files.rs:863
+msgid "Se han eliminado {n} elementos."
+msgstr "{n} 項目を削除しました。"
+
+#: nucleo/src/files.rs:870
+msgid "La operación se ha detenido antes de terminar."
+msgstr "操作は完了前に停止されました。"
+
+#: nucleo/src/files.rs:874
+msgid "{n} se ha dejado como estaba porque ya existía en el destino."
+msgstr "{n} 項目は、コピー先にすでにあったためそのままにしました。"
+
+#: nucleo/src/files.rs:874
+msgid "{n} se han dejado como estaban porque ya existían en el destino."
+msgstr "{n} 項目は、コピー先にすでにあったためそのままにしました。"
+
+#: nucleo/src/files.rs:877
+msgid "{n} elemento no se ha podido tratar."
+msgstr "{n} 項目を処理できませんでした。"
+
+#: nucleo/src/files.rs:877
+msgid "{n} elementos no se han podido tratar."
+msgstr "{n} 項目を処理できませんでした。"
+
+#: nucleo/src/files.rs:904
+#: nucleo/src/files.rs:1068
+msgid "La carpeta de destino «{dest}» ya no está disponible."
+msgstr "コピー先のフォルダー「{dest}」は利用できなくなりました。"
+
+#: nucleo/src/files.rs:929
+msgid "no es un elemento que se pueda copiar o mover"
+msgstr "コピーや移動ができる項目ではありません"
+
+#: nucleo/src/files.rs:935
+#: nucleo/src/files.rs:997
+#: nucleo/src/files.rs:1033
+#: nucleo/src/files.rs:1245
+msgid "no se ha podido leer ({reason})"
+msgstr "読み取れませんでした（{reason}）"
+
+#: nucleo/src/files.rs:940
+msgid "una carpeta no se puede copiar ni mover dentro de sí misma"
+msgstr "フォルダーをそれ自身の中にコピーまたは移動することはできません"
+
+#: nucleo/src/files.rs:944
+msgid "hay demasiados elementos con ese nombre en el destino"
+msgstr "コピー先に同じ名前の項目が多すぎます"
+
+#: nucleo/src/files.rs:947
+msgid "ya está en la carpeta de destino"
+msgstr "すでにコピー先のフォルダーにあります"
+
+#: nucleo/src/files.rs:1018
+msgid "es una tubería y no se copia"
+msgstr "パイプのためコピーしません"
+
+#: nucleo/src/files.rs:1020
+msgid "es un socket y no se copia"
+msgstr "ソケットのためコピーしません"
+
+#: nucleo/src/files.rs:1022
+msgid "es un archivo de dispositivo y no se copia"
+msgstr "デバイスファイルのためコピーしません"
+
+#: nucleo/src/files.rs:1040
+msgid "no se ha podido escribir en el destino ({reason})"
+msgstr "コピー先に書き込めませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1054
+msgid "el origen y el destino son el mismo elemento y se deja como está"
+msgstr "コピー元とコピー先が同じ項目のため、そのままにしました"
+
+#: nucleo/src/files.rs:1057
+msgid "su destino es la propia carpeta de origen y se deja como está"
+msgstr "コピー先が元のフォルダー自身のため、そのままにしました"
+
+#: nucleo/src/files.rs:1087
+msgid "no se ha podido crear la carpeta en el destino ({reason})"
+msgstr "コピー先にフォルダーを作成できませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1101
+#: nucleo/src/files.rs:1300
+msgid "no se ha podido leer entera ({reason})"
+msgstr "最後まで読み取れませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1108
+#: nucleo/src/files.rs:1290
+msgid "no se ha podido abrir ({reason})"
+msgstr "開けませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1158
+msgid "ha cambiado mientras se copiaba y ya no es un archivo normal"
+msgstr "コピー中に変更され、通常のファイルではなくなりました"
+
+#: nucleo/src/files.rs:1269
+msgid "no se ha quitado del origen porque no se pudo copiar entero"
+msgstr "完全にコピーできなかったため、コピー元から削除していません"
+
+#: nucleo/src/files.rs:1278
+msgid "no se ha podido mover ({reason})"
+msgstr "移動できませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1310
+msgid "su contenido se ha movido, pero la carpeta no se ha podido quitar ({reason})"
+msgstr "中身は移動しましたが、フォルダーを削除できませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1324
+msgid "se ha copiado, pero no se ha podido quitar del origen ({reason})"
+msgstr "コピーしましたが、コピー元から削除できませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1332
+msgid "se ha copiado, pero no se ha podido quitar del origen"
+msgstr "コピーしましたが、コピー元から削除できませんでした"
+
+#: nucleo/src/files.rs:1375
+#: nucleo/src/files.rs:1395
+#: nucleo/src/files.rs:1492
+msgid "no se ha podido eliminar ({reason})"
+msgstr "削除できませんでした（{reason}）"
+
+#: nucleo/src/files.rs:1406
+msgid "es otro sistema de archivos montado aquí y no se toca"
+msgstr "ここにマウントされた別のファイルシステムのため、変更しません"
+
+#: nucleo/src/files.rs:1420
+msgid "ha cambiado mientras se eliminaba y se deja como está"
+msgstr "削除中に変更されたため、そのままにしました"
+
+#: nucleo/src/files.rs:1457
+msgid "en el destino ya hay un archivo con ese nombre y no se sustituye por una carpeta"
+msgstr "コピー先に同じ名前のファイルがすでにあり、フォルダーでは置き換えません"
+
+#: nucleo/src/files.rs:1459
+msgid "en el destino ya hay una carpeta con ese nombre y no se sustituye por un archivo"
+msgstr "コピー先に同じ名前のフォルダーがすでにあり、ファイルでは置き換えません"
+
+#: nucleo/src/files.rs:1466
+msgid "El destino se ha quedado sin espacio libre."
+msgstr "コピー先の空き領域がなくなりました。"
+
+#: nucleo/src/files.rs:1467
+msgid "Has agotado tu cuota de espacio en el destino."
+msgstr "コピー先のディスククォータを使い切りました。"
+
+#: nucleo/src/files.rs:1468
+msgid "El destino es de solo lectura: no se puede escribir en él."
+msgstr "コピー先は読み取り専用のため、書き込めません。"
+
+#: nucleo/src/files.rs:1489
+msgid "no es un elemento que se pueda eliminar"
+msgstr "削除できる項目ではありません"
+
+#: nucleo/src/files.rs:1491
+msgid "su nombre no es válido"
+msgstr "名前が無効です"
+
+#: nucleo/src/files.rs:1499
+msgid "la raíz del sistema no se puede eliminar"
+msgstr "システムのルートは削除できません"
+
+#: nucleo/src/files.rs:1503
+msgid "es tu carpeta personal y no se puede eliminar entera"
+msgstr "ホームフォルダーのため、丸ごと削除することはできません"
+
+#: nucleo/src/files.rs:1506
+msgid "contiene tu carpeta personal y no se puede eliminar"
+msgstr "ホームフォルダーを含んでいるため、削除できません"
+
+#: nucleo/src/files.rs:1510
+msgid "es un punto de montaje: desmonta el volumen en lugar de eliminarlo"
+msgstr "マウントポイントです。削除ではなく、ボリュームをマウント解除してください"
+
+#: nucleo/src/helper.rs:85
+msgid "Se ha perdido la conexión con el proceso auxiliar. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "ヘルパープロセスとの接続が切れました。もう一度お試しください。認証が再度求められます。"
+
+#: nucleo/src/helper.rs:99
+#: nucleo/src/helper.rs:109
+msgid "búfer de control insuficiente"
+msgstr "制御バッファーが不足しています"
+
+#: nucleo/src/helper.rs:178
+#: nucleo/src/helper.rs:216
+msgid "mensaje incompleto"
+msgstr "メッセージが不完全です"
+
+#: nucleo/src/helper.rs:189
+#: nucleo/src/helper.rs:212
+msgid "mensaje demasiado grande"
+msgstr "メッセージが大きすぎます"
+
+#: nucleo/src/helper.rs:252
+msgid "No se pudieron generar datos aleatorios (/dev/urandom): {error}"
+msgstr "乱数データを生成できませんでした（/dev/urandom）：{error}"
+
+#: nucleo/src/helper.rs:275
+msgid "[…salida anterior omitida…]"
+msgstr "[…これより前の出力は省略…]"
+
+#: nucleo/src/helper.rs:306
+msgid "Argumentos del proceso auxiliar no válidos."
+msgstr "ヘルパープロセスの引数が無効です。"
+
+#: nucleo/src/helper.rs:331
+msgid "La variable PKEXEC_UID no contiene un usuario válido."
+msgstr "変数 PKEXEC_UID に有効なユーザーが含まれていません。"
+
+#: nucleo/src/helper.rs:341
+msgid "El otro extremo del canal no es el usuario que ha pedido la autorización."
+msgstr "チャネルの相手側が、認証を要求したユーザーではありません。"
+
+#: nucleo/src/helper.rs:348
+msgid "La entrada del proceso auxiliar no es el canal de la aplicación. Este modo solo lo usa la propia aplicación."
+msgstr "ヘルパープロセスの入力がアプリケーションのチャネルではありません。このモードはアプリケーション自身だけが使用します。"
+
+#: nucleo/src/helper.rs:355
+msgid "No se pudo comprobar quién está al otro lado del canal: {error}"
+msgstr "チャネルの相手側を確認できませんでした：{error}"
+
+#: nucleo/src/helper.rs:357
+msgid "No se pudo abrir /dev/null: {error}"
+msgstr "/dev/null を開けませんでした：{error}"
+
+#: nucleo/src/helper.rs:361
+msgid "No se pudo cerrar la entrada estándar: {error}"
+msgstr "標準入力を閉じられませんでした：{error}"
+
+#: nucleo/src/helper.rs:390
+msgid "No se pudo preparar una carpeta de trabajo vacía para el proceso auxiliar: {error}"
+msgstr "ヘルパープロセス用の空の作業フォルダーを準備できませんでした：{error}"
+
+#: nucleo/src/helper.rs:396
+msgid "No se pudo saludar a la aplicación: {error}"
+msgstr "アプリケーションとのハンドシェイクを開始できませんでした：{error}"
+
+#: nucleo/src/helper.rs:400
+msgid "respuesta inesperada"
+msgstr "予期しない応答"
+
+#: nucleo/src/helper.rs:401
+msgid "La aplicación ha rechazado la conexión: {reason}"
+msgstr "アプリケーションが接続を拒否しました：{reason}"
+
+#: nucleo/src/helper.rs:403
+#: nucleo/src/helper.rs:914
+msgid "La aplicación ha cerrado la conexión."
+msgstr "アプリケーションが接続を閉じました。"
+
+#: nucleo/src/helper.rs:404
+msgid "La aplicación no ha respondido al saludo: {error}"
+msgstr "アプリケーションがハンドシェイクに応答しませんでした：{error}"
+
+#: nucleo/src/helper.rs:417
+msgid "Petición ilegible."
+msgstr "要求を読み取れません。"
+
+#: nucleo/src/helper.rs:434
+msgid "Idioma desconocido."
+msgstr "不明な言語です。"
+
+#: nucleo/src/helper.rs:437
+msgid "Petición desconocida."
+msgstr "不明な要求です。"
+
+#: nucleo/src/helper.rs:449
+#: nucleo/src/helper.rs:713
+#: nucleo/src/helper.rs:862
+msgid "El programa «{name}» no está permitido."
+msgstr "プログラム「{name}」は許可されていません。"
+
+#: nucleo/src/helper.rs:451
+msgid "El programa «{name}» no está instalado."
+msgstr "プログラム「{name}」はインストールされていません。"
+
+#: nucleo/src/helper.rs:453
+msgid "«{name}» no es un programa binario, así que no se puede ejecutar con privilegios."
+msgstr "「{name}」はバイナリプログラムではないため、特権付きでは実行できません。"
+
+#: nucleo/src/helper.rs:681
+msgid "Esa forma de usar «{program}» no está permitida."
+msgstr "「{program}」のその使い方は許可されていません。"
+
+#: nucleo/src/helper.rs:696
+msgid "«{path}» no es un disco de /dev, así que no se puede usar con «{program}»."
+msgstr "「{path}」は /dev のディスクではないため、「{program}」では使えません。"
+
+#: nucleo/src/helper.rs:699
+#: nucleo/src/helper.rs:958
+msgid "La ruta «{path}» no es válida."
+msgstr "パス「{path}」は無効です。"
+
+#: nucleo/src/helper.rs:716
+msgid "El argumento «{arg}» no es válido: no se admiten rutas con «..»."
+msgstr "引数「{arg}」は無効です。「..」を含むパスは使えません。"
+
+#: nucleo/src/helper.rs:804
+#: nucleo/src/helper.rs:1133
+msgid "No se pudo ejecutar {program}: {error}"
+msgstr "{program} を実行できませんでした：{error}"
+
+#: nucleo/src/helper.rs:851
+msgid "No se pudo esperar a {program}: {error}"
+msgstr "{program} の終了を待てませんでした：{error}"
+
+#: nucleo/src/helper.rs:859
+msgid "Falta el nombre del programa."
+msgstr "プログラム名がありません。"
+
+#: nucleo/src/helper.rs:871
+#: nucleo/src/helper.rs:875
+msgid "Los argumentos del programa no son válidos."
+msgstr "プログラムの引数が無効です。"
+
+#: nucleo/src/helper.rs:880
+msgid "La entrada del programa no es válida."
+msgstr "プログラムの入力が無効です。"
+
+#: nucleo/src/helper.rs:942
+#: nucleo/src/helper.rs:962
+msgid "Solo se pueden abrir con privilegios los discos de /dev, y «{path}» no lo es."
+msgstr "特権付きで開けるのは /dev のディスクだけですが、「{path}」は該当しません。"
+
+#: nucleo/src/helper.rs:970
+msgid "Falta la ruta del dispositivo."
+msgstr "デバイスのパスがありません。"
+
+#: nucleo/src/helper.rs:998
+msgid "Has cancelado la autorización. Sin ella no se pueden hacer cambios en los discos."
+msgstr "認証をキャンセルしました。認証なしではディスクを変更できません。"
+
+#: nucleo/src/helper.rs:999
+msgid "No hay ningún agente de autenticación en esta sesión, así que no se puede pedir la contraseña de administrador. Inicia sesión en un escritorio gráfico o instala un agente de polkit y vuelve a intentarlo."
+msgstr "このセッションには認証エージェントがないため、管理者パスワードを要求できません。グラフィカルデスクトップにログインするか、polkit エージェントをインストールして、もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1000
+msgid "No se ha concedido la autorización: la contraseña no es correcta o tu usuario no tiene permisos de administrador."
+msgstr "認証されませんでした。パスワードが正しくないか、お使いのユーザーに管理者権限がありません。"
+
+#: nucleo/src/helper.rs:1001
+msgid "No se ha concedido la autorización de administrador. Detalle: {detail}"
+msgstr "管理者の認証が得られませんでした。詳細：{detail}"
+
+#: nucleo/src/helper.rs:1004
+msgid "El proceso auxiliar no se ha podido iniciar (código {code})."
+msgstr "ヘルパープロセスを起動できませんでした（コード {code}）。"
+
+#: nucleo/src/helper.rs:1005
+msgid "El proceso auxiliar no se ha podido iniciar (código {code}). Detalle: {detail}"
+msgstr "ヘルパープロセスを起動できませんでした（コード {code}）。詳細：{detail}"
+
+#: nucleo/src/helper.rs:1006
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal)."
+msgstr "ヘルパープロセスを起動できませんでした（シグナルにより中断）。"
+
+#: nucleo/src/helper.rs:1007
+msgid "El proceso auxiliar no se ha podido iniciar (interrumpido por una señal). Detalle: {detail}"
+msgstr "ヘルパープロセスを起動できませんでした（シグナルにより中断）。詳細：{detail}"
+
+#: nucleo/src/helper.rs:1096
+msgid "No se encuentra el ejecutable de la aplicación ({path}): {error}"
+msgstr "アプリケーションの実行ファイル（{path}）が見つかりません：{error}"
+
+#: nucleo/src/helper.rs:1101
+msgid "No se puede pedir la autorización de administrador porque falta el programa «pkexec». Instala el paquete «pkexec» (o «policykit-1») y vuelve a intentarlo."
+msgstr "「pkexec」プログラムがないため、管理者の認証を要求できません。「pkexec」（または「policykit-1」）パッケージをインストールして、もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1116
+msgid "No se pudo preparar la comunicación con el proceso auxiliar: {error}"
+msgstr "ヘルパープロセスとの通信を準備できませんでした：{error}"
+
+#: nucleo/src/helper.rs:1169
+msgid "El proceso auxiliar ha cerrado la comunicación sin identificarse. Vuelve a intentarlo."
+msgstr "ヘルパープロセスが識別情報を送らずに通信を閉じました。もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1183
+msgid "No se pudo comprobar el estado del proceso auxiliar: {error}"
+msgstr "ヘルパープロセスの状態を確認できませんでした：{error}"
+
+#: nucleo/src/helper.rs:1188
+msgid "No se ha recibido la autorización a tiempo. Vuelve a intentarlo."
+msgstr "認証が時間内に得られませんでした。もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1277
+msgid "El proceso auxiliar ha dado una respuesta inesperada. Vuelve a intentarlo; se pedirá de nuevo la autorización."
+msgstr "ヘルパープロセスから予期しない応答がありました。もう一度お試しください。認証が再度求められます。"
+
+#: nucleo/src/helper.rs:1298
+msgid "El proceso auxiliar no ha respondido. Vuelve a intentarlo."
+msgstr "ヘルパープロセスが応答しませんでした。もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1299
+msgid "El proceso auxiliar ha respondido algo que no se entiende, así que se ha descartado. Vuelve a intentarlo."
+msgstr "ヘルパープロセスの応答を解釈できなかったため、破棄しました。もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1300
+msgid "No se pudo establecer la comunicación con el proceso auxiliar: {error}"
+msgstr "ヘルパープロセスとの通信を確立できませんでした：{error}"
+
+#: nucleo/src/helper.rs:1311
+msgid "El proceso auxiliar no se ha identificado correctamente, así que se ha descartado por seguridad. Vuelve a intentarlo."
+msgstr "ヘルパープロセスが正しく識別されなかったため、安全のため破棄しました。もう一度お試しください。"
+
+#: nucleo/src/helper.rs:1312
+msgid "identificación incorrecta"
+msgstr "識別情報が正しくありません"
+
+#: nucleo/src/i18n.rs:552
+msgid "ene"
+msgstr "1月"
+
+#: nucleo/src/i18n.rs:552
+msgid "feb"
+msgstr "2月"
+
+#: nucleo/src/i18n.rs:552
+msgid "mar"
+msgstr "3月"
+
+#: nucleo/src/i18n.rs:552
+msgid "abr"
+msgstr "4月"
+
+#: nucleo/src/i18n.rs:552
+msgid "may"
+msgstr "5月"
+
+#: nucleo/src/i18n.rs:552
+msgid "jun"
+msgstr "6月"
+
+#: nucleo/src/i18n.rs:552
+msgid "jul"
+msgstr "7月"
+
+#: nucleo/src/i18n.rs:552
+msgid "ago"
+msgstr "8月"
+
+#: nucleo/src/i18n.rs:552
+msgid "sep"
+msgstr "9月"
+
+#: nucleo/src/i18n.rs:552
+msgid "oct"
+msgstr "10月"
+
+#: nucleo/src/i18n.rs:552
+msgid "nov"
+msgstr "11月"
+
+#: nucleo/src/i18n.rs:552
+msgid "dic"
+msgstr "12月"
+
+#: nucleo/src/i18n.rs:564
+msgid "{day} {month} {year} {time}"
+msgstr "{year}年{month}{day}日 {time}"
+
+#: nucleo/src/imaging.rs:64
+msgid "No se ha guardado ninguna imagen."
+msgstr "イメージは保存されませんでした。"
+
+#: nucleo/src/imaging.rs:65
+msgid "La imagen que ya existía con ese nombre no se ha tocado."
+msgstr "同じ名前の既存のイメージは変更されていません。"
+
+#: nucleo/src/imaging.rs:66
+msgid "No se ha escrito nada en el disco de destino."
+msgstr "コピー先のディスクには何も書き込まれていません。"
+
+#: nucleo/src/imaging.rs:68
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a restaurarlo o lo borres."
+msgstr "コピー先のディスクは書き込みが途中のままです。復元し直すか消去するまで、内容は無効です。"
+
+#: nucleo/src/imaging.rs:70
+msgid "El disco de destino ha quedado a medias: su contenido no es válido hasta que vuelvas a clonarlo o lo borres."
+msgstr "コピー先のディスクは書き込みが途中のままです。クローンし直すか消去するまで、内容は無効です。"
+
+#: nucleo/src/imaging.rs:71
+msgid "Verificación cancelada. La copia se ha escrito completa en el disco de destino, pero no se ha comprobado."
+msgstr "検証をキャンセルしました。コピーはコピー先のディスクにすべて書き込まれましたが、確認はされていません。"
+
+#: nucleo/src/imaging.rs:89
+msgid "Copiando"
+msgstr "コピー中"
+
+#: nucleo/src/imaging.rs:90
+msgid "Sincronizando"
+msgstr "同期中"
+
+#: nucleo/src/imaging.rs:91
+msgid "Verificando"
+msgstr "検証中"
+
+#: nucleo/src/imaging.rs:307
+msgid "Ha ocurrido un error interno y la operación se ha interrumpido. Vuelve a intentarlo."
+msgstr "内部エラーが発生し、操作が中断されました。もう一度お試しください。"
+
+#: nucleo/src/imaging.rs:322
+msgid "Cancelado"
+msgstr "キャンセルしました"
+
+#: nucleo/src/imaging.rs:326
+msgid "Error"
+msgstr "エラー"
+
+#: nucleo/src/imaging.rs:335
+#: nucleo/src/imaging.rs:1050
+msgid "El origen está vacío: no hay nada que guardar."
+msgstr "コピー元が空です。保存するものがありません。"
+
+#: nucleo/src/imaging.rs:345
+#: nucleo/src/imaging.rs:1069
+msgid "«{}» no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "「{}」は通常のファイルではありません。イメージに別の名前を付けてください。"
+
+#: nucleo/src/imaging.rs:348
+msgid "El archivo de destino es el mismo que el origen. Elige otro nombre para la imagen."
+msgstr "保存先のファイルがコピー元と同じです。イメージに別の名前を付けてください。"
+
+#: nucleo/src/imaging.rs:359
+msgid "Creando la imagen…"
+msgstr "イメージを作成中…"
+
+#: nucleo/src/imaging.rs:362
+msgid "Guardando los últimos datos de la imagen…"
+msgstr "イメージの最後のデータを保存中…"
+
+#: nucleo/src/imaging.rs:372
+msgid "Imagen creada: {size} guardados en «{path}»."
+msgstr "イメージを作成しました：{size} を「{path}」に保存しました。"
+
+#: nucleo/src/imaging.rs:412
+msgid "Ya hay otra copia en marcha que está guardando «{}». Espera a que termine o elige otro nombre."
+msgstr "「{}」を保存している別のコピーがすでに実行中です。終わるまで待つか、別の名前を付けてください。"
+
+#: nucleo/src/imaging.rs:415
+msgid "No se puede usar «{}» como archivo provisional porque no es un archivo normal. Elige otro nombre para la imagen."
+msgstr "「{}」は通常のファイルではないため、一時ファイルとして使えません。イメージに別の名前を付けてください。"
+
+#: nucleo/src/imaging.rs:441
+msgid "«{}» es una carpeta, no un archivo de imagen."
+msgstr "「{}」はフォルダーで、イメージファイルではありません。"
+
+#: nucleo/src/imaging.rs:443
+msgid "«{}» no es un archivo de imagen."
+msgstr "「{}」はイメージファイルではありません。"
+
+#: nucleo/src/imaging.rs:465
+msgid "La imagen «{}» está vacía."
+msgstr "イメージ「{}」は空です。"
+
+#: nucleo/src/imaging.rs:479
+msgid "«{path}» está comprimida ({kind}). Descomprímela primero y elige el archivo de imagen resultante."
+msgstr "「{path}」は圧縮されています（{kind}）。先に展開して、できたイメージファイルを選択してください。"
+
+#: nucleo/src/imaging.rs:484
+msgid "«{path}» es un disco de máquina virtual ({kind}), no una copia directa de un disco. Conviértelo antes a una imagen sin formato (.img) y elige el archivo resultante."
+msgstr "「{path}」は仮想マシンのディスク（{kind}）で、ディスクをそのままコピーしたものではありません。先に RAW イメージ（.img）に変換して、できたファイルを選択してください。"
+
+#: nucleo/src/imaging.rs:502
+msgid "Escribiendo la imagen en el disco…"
+msgstr "イメージをディスクに書き込み中…"
+
+#: nucleo/src/imaging.rs:505
+#: nucleo/src/imaging.rs:551
+msgid "Sincronizando: terminando de escribir en el disco…"
+msgstr "同期中：ディスクへの書き込みを完了しています…"
+
+#: nucleo/src/imaging.rs:511
+msgid "Verificando lo escrito…"
+msgstr "書き込んだ内容を検証中…"
+
+#: nucleo/src/imaging.rs:513
+msgid "Imagen restaurada y verificada: {} escritos en el disco."
+msgstr "イメージを復元して検証しました：{} をディスクに書き込みました。"
+
+#: nucleo/src/imaging.rs:515
+msgid "Imagen restaurada: {} escritos en el disco."
+msgstr "イメージを復元しました：{} をディスクに書き込みました。"
+
+#: nucleo/src/imaging.rs:524
+#: nucleo/src/imaging.rs:1167
+msgid "El disco de origen está vacío: no hay nada que copiar."
+msgstr "コピー元のディスクが空です。コピーするものがありません。"
+
+#: nucleo/src/imaging.rs:530
+msgid "El disco de origen ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "コピー元のディスクが変更されました。現在のサイズは {actual} ですが、{expected} のはずでした。ディスクの一覧を再読み込みして、もう一度お試しください。"
+
+#: nucleo/src/imaging.rs:538
+#: nucleo/src/imaging.rs:1200
+msgid "Los dos discos usan sectores de distinto tamaño ({source} y {target} bytes), así que una copia exacta no funcionaría en el destino. Crea las particiones en el disco nuevo y copia los archivos."
+msgstr "2 つのディスクはセクターサイズが異なるため（{source} バイトと {target} バイト）、正確なコピーはコピー先で機能しません。新しいディスクにパーティションを作成して、ファイルをコピーしてください。"
+
+#: nucleo/src/imaging.rs:548
+msgid "Copiando el disco…"
+msgstr "ディスクをコピー中…"
+
+#: nucleo/src/imaging.rs:555
+msgid "Verificando la copia…"
+msgstr "コピーを検証中…"
+
+#: nucleo/src/imaging.rs:557
+msgid "Disco clonado y verificado: {} copiados."
+msgstr "ディスクをクローンして検証しました：{} をコピーしました。"
+
+#: nucleo/src/imaging.rs:559
+msgid "Disco clonado: {} copiados."
+msgstr "ディスクをクローンしました：{} をコピーしました。"
+
+#: nucleo/src/imaging.rs:569
+msgid "El disco de destino informa de un tamaño de sector no admitido ({sector} bytes)."
+msgstr "コピー先のディスクが、対応していないセクターサイズ（{sector} バイト）を報告しています。"
+
+#: nucleo/src/imaging.rs:579
+msgid "El origen y el destino son el mismo. Elige un disco de destino distinto."
+msgstr "コピー元とコピー先が同じです。別のコピー先ディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:586
+msgid "El origen y el destino usan el mismo archivo de imagen. Elige un disco de destino distinto."
+msgstr "コピー元とコピー先が同じイメージファイルを使っています。別のコピー先ディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:592
+msgid "El disco de destino ha cambiado: ahora mide {actual} y se esperaban {expected}. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "コピー先のディスクが変更されました。現在のサイズは {actual} ですが、{expected} のはずでした。ディスクの一覧を再読み込みして、もう一度お試しください。"
+
+#: nucleo/src/imaging.rs:598
+msgid "El disco de destino ha cambiado (su tamaño de sector es {actual} bytes y se esperaban {expected}). Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "コピー先のディスクが変更されました（セクターサイズは {actual} バイトですが、{expected} のはずでした）。ディスクの一覧を再読み込みして、もう一度お試しください。"
+
+#: nucleo/src/imaging.rs:604
+msgid "La imagen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "イメージのサイズは {size} ですが、コピー先には {room} しか入りません。もっと大きなコピー先ディスクが必要です。"
+
+#: nucleo/src/imaging.rs:606
+msgid "El disco de origen ocupa {size} y en el destino solo caben {room}. Hace falta un disco de destino más grande."
+msgstr "コピー元のディスクのサイズは {size} ですが、コピー先には {room} しか入りません。もっと大きなコピー先ディスクが必要です。"
+
+#: nucleo/src/imaging.rs:612
+msgid "La imagen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "最後のセクターを埋めると、イメージがコピー先に収まりません。もっと大きなコピー先ディスクが必要です。"
+
+#: nucleo/src/imaging.rs:614
+msgid "El disco de origen no cabe en el destino al completar el último sector. Hace falta un disco de destino más grande."
+msgstr "最後のセクターを埋めると、コピー元のディスクがコピー先に収まりません。もっと大きなコピー先ディスクが必要です。"
+
+#: nucleo/src/imaging.rs:704
+msgid "La verificación ha fallado: lo escrito no coincide con el origen a partir del byte {byte} (sector {sector}). El disco de destino puede estar dañado o ser defectuoso; si el origen estaba en uso durante la copia, desmóntalo y repite la operación."
+msgstr "検証に失敗しました。書き込んだ内容が、バイト {byte}（セクター {sector}）以降でコピー元と一致しません。コピー先のディスクが損傷しているか、不良の可能性があります。コピー中にコピー元が使用されていた場合は、マウント解除してからやり直してください。"
+
+#: nucleo/src/imaging.rs:737
+msgid "El disco de origen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "コピー元のディスクが途中で終わりました。{total} のうち {read} しか読み取れませんでした。取り外されたか、サイズが変わった可能性があります。"
+
+#: nucleo/src/imaging.rs:738
+msgid "El archivo de imagen se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "イメージファイルが途中で終わりました。{total} のうち {read} しか読み取れませんでした。取り外されたか、サイズが変わった可能性があります。"
+
+#: nucleo/src/imaging.rs:739
+msgid "El disco de destino se ha acabado antes de tiempo: solo se han podido leer {read} de {total}. Puede que se haya desconectado o que haya cambiado de tamaño."
+msgstr "コピー先のディスクが途中で終わりました。{total} のうち {read} しか読み取れませんでした。取り外されたか、サイズが変わった可能性があります。"
+
+#: nucleo/src/imaging.rs:770
+msgid "Error de escritura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "コピー元のディスクで、位置 {position} 付近に書き込みエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:771
+msgid "Error de escritura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "イメージファイルで、位置 {position} 付近に書き込みエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:772
+msgid "Error de escritura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "コピー先のディスクで、位置 {position} 付近に書き込みエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:776
+msgid "Error de lectura en el disco de origen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "コピー元のディスクで、位置 {position} 付近に読み取りエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:777
+msgid "Error de lectura en el archivo de imagen, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "イメージファイルで、位置 {position} 付近に読み取りエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:778
+msgid "Error de lectura en el disco de destino, hacia la posición {position}. El disco puede estar dañado o haberse desconectado."
+msgstr "コピー先のディスクで、位置 {position} 付近に読み取りエラーが発生しました。ディスクが損傷しているか、取り外された可能性があります。"
+
+#: nucleo/src/imaging.rs:783
+msgid "No queda espacio libre en el disco de origen. Libera espacio o elige otro destino."
+msgstr "コピー元のディスクに空き領域がありません。空き領域を増やすか、別の保存先を選択してください。"
+
+#: nucleo/src/imaging.rs:784
+msgid "No queda espacio libre en el archivo de imagen. Libera espacio o elige otro destino."
+msgstr "イメージファイルの保存先に空き領域がありません。空き領域を増やすか、別の保存先を選択してください。"
+
+#: nucleo/src/imaging.rs:785
+msgid "No queda espacio libre en el disco de destino. Libera espacio o elige otro destino."
+msgstr "コピー先のディスクに空き領域がありません。空き領域を増やすか、別の保存先を選択してください。"
+
+#: nucleo/src/imaging.rs:788
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de origen."
+msgstr "コピー元のディスクへの書き込み中に、ディスククォータの上限に達しました。"
+
+#: nucleo/src/imaging.rs:789
+msgid "Se ha alcanzado la cuota de disco al escribir en el archivo de imagen."
+msgstr "イメージファイルへの書き込み中に、ディスククォータの上限に達しました。"
+
+#: nucleo/src/imaging.rs:790
+msgid "Se ha alcanzado la cuota de disco al escribir en el disco de destino."
+msgstr "コピー先のディスクへの書き込み中に、ディスククォータの上限に達しました。"
+
+#: nucleo/src/imaging.rs:792
+msgid "El archivo supera el tamaño máximo que admite el sistema de archivos de destino (en FAT32, 4 GB). Elige un destino con exFAT, NTFS o ext4."
+msgstr "ファイルが、保存先のファイルシステムで扱える最大サイズ（FAT32 では 4 GB）を超えています。exFAT、NTFS、ext4 のいずれかの保存先を選択してください。"
+
+#: nucleo/src/imaging.rs:794
+msgid "El disco de origen se ha desconectado durante la operación."
+msgstr "操作中にコピー元のディスクが取り外されました。"
+
+#: nucleo/src/imaging.rs:795
+msgid "El archivo de imagen se ha desconectado durante la operación."
+msgstr "操作中にイメージファイルにアクセスできなくなりました。"
+
+#: nucleo/src/imaging.rs:796
+msgid "El disco de destino se ha desconectado durante la operación."
+msgstr "操作中にコピー先のディスクが取り外されました。"
+
+#: nucleo/src/imaging.rs:801
+msgid "No hay permiso para escribir en el disco de origen."
+msgstr "コピー元のディスクに書き込む権限がありません。"
+
+#: nucleo/src/imaging.rs:802
+msgid "No hay permiso para escribir en el archivo de imagen."
+msgstr "イメージファイルに書き込む権限がありません。"
+
+#: nucleo/src/imaging.rs:803
+msgid "No hay permiso para escribir en el disco de destino."
+msgstr "コピー先のディスクに書き込む権限がありません。"
+
+#: nucleo/src/imaging.rs:807
+msgid "No hay permiso para leer del disco de origen."
+msgstr "コピー元のディスクを読み取る権限がありません。"
+
+#: nucleo/src/imaging.rs:808
+msgid "No hay permiso para leer del archivo de imagen."
+msgstr "イメージファイルを読み取る権限がありません。"
+
+#: nucleo/src/imaging.rs:809
+msgid "No hay permiso para leer del disco de destino."
+msgstr "コピー先のディスクを読み取る権限がありません。"
+
+#: nucleo/src/imaging.rs:814
+msgid "El disco de origen es de solo lectura."
+msgstr "コピー元のディスクは読み取り専用です。"
+
+#: nucleo/src/imaging.rs:815
+msgid "El archivo de imagen es de solo lectura."
+msgstr "イメージファイルは読み取り専用です。"
+
+#: nucleo/src/imaging.rs:816
+msgid "El disco de destino es de solo lectura."
+msgstr "コピー先のディスクは読み取り専用です。"
+
+#: nucleo/src/imaging.rs:821
+msgid "Error de escritura en el disco de origen: {error}"
+msgstr "コピー元のディスクの書き込みエラー：{error}"
+
+#: nucleo/src/imaging.rs:822
+msgid "Error de escritura en el archivo de imagen: {error}"
+msgstr "イメージファイルの書き込みエラー：{error}"
+
+#: nucleo/src/imaging.rs:823
+msgid "Error de escritura en el disco de destino: {error}"
+msgstr "コピー先のディスクの書き込みエラー：{error}"
+
+#: nucleo/src/imaging.rs:827
+msgid "Error de lectura en el disco de origen: {error}"
+msgstr "コピー元のディスクの読み取りエラー：{error}"
+
+#: nucleo/src/imaging.rs:828
+msgid "Error de lectura en el archivo de imagen: {error}"
+msgstr "イメージファイルの読み取りエラー：{error}"
+
+#: nucleo/src/imaging.rs:829
+msgid "Error de lectura en el disco de destino: {error}"
+msgstr "コピー先のディスクの読み取りエラー：{error}"
+
+#: nucleo/src/imaging.rs:839
+msgid "No tienes permiso para guardar «{path}». Elige otra carpeta."
+msgstr "「{path}」を保存する権限がありません。別のフォルダーを選択してください。"
+
+#: nucleo/src/imaging.rs:840
+msgid "La carpeta de «{path}» no existe."
+msgstr "「{path}」のフォルダーが存在しません。"
+
+#: nucleo/src/imaging.rs:841
+msgid "No se puede guardar «{path}»: el destino es de solo lectura."
+msgstr "「{path}」を保存できません：保存先は読み取り専用です。"
+
+#: nucleo/src/imaging.rs:842
+msgid "No queda espacio libre en el destino."
+msgstr "保存先に空き領域がありません。"
+
+#: nucleo/src/imaging.rs:843
+msgid "«{path}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "「{path}」はフォルダーです。イメージのファイル名を入力してください。"
+
+#: nucleo/src/imaging.rs:844
+msgid "No se pudo crear «{path}»: {error}"
+msgstr "「{path}」を作成できませんでした：{error}"
+
+#: nucleo/src/imaging.rs:851
+msgid "No se encuentra la imagen «{path}»."
+msgstr "イメージ「{path}」が見つかりません。"
+
+#: nucleo/src/imaging.rs:852
+msgid "No tienes permiso para leer la imagen «{path}»."
+msgstr "イメージ「{path}」を読み取る権限がありません。"
+
+#: nucleo/src/imaging.rs:853
+msgid "No se pudo abrir la imagen «{path}»: {error}"
+msgstr "イメージ「{path}」を開けませんでした：{error}"
+
+#: nucleo/src/imaging.rs:941
+msgid "el destino no admite más datos"
+msgstr "保存先にこれ以上データを書き込めません"
+
+#: nucleo/src/imaging.rs:1047
+msgid "Es un disco de demostración: no se puede crear una imagen de él."
+msgstr "デモ用ディスクのため、イメージを作成できません。"
+
+#: nucleo/src/imaging.rs:1053
+msgid "Escribe un nombre de archivo para la imagen."
+msgstr "イメージのファイル名を入力してください。"
+
+#: nucleo/src/imaging.rs:1066
+msgid "«{}» es una carpeta. Escribe un nombre de archivo para la imagen."
+msgstr "「{}」はフォルダーです。イメージのファイル名を入力してください。"
+
+#: nucleo/src/imaging.rs:1072
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro nombre."
+msgstr "そのファイルは、このディスクとして接続されているイメージです。別の名前を付けてください。"
+
+#: nucleo/src/imaging.rs:1083
+msgid "La carpeta «{}» está dentro de la partición de la que quieres crear la imagen. Guárdala en otra partición o en otro disco."
+msgstr "フォルダー「{}」は、イメージを作成しようとしているパーティションの中にあります。別のパーティションか別のディスクに保存してください。"
+
+#: nucleo/src/imaging.rs:1091
+msgid "La carpeta «{}» está en el mismo disco del que quieres crear la imagen. Guárdala en otro disco."
+msgstr "フォルダー「{}」は、イメージを作成しようとしているディスクと同じディスクにあります。別のディスクに保存してください。"
+
+#: nucleo/src/imaging.rs:1099
+msgid "«{}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "「{}」は読み取り専用のボリュームにあります。別のフォルダーを選択してください。"
+
+#: nucleo/src/imaging.rs:1102
+msgid "No tienes permiso para guardar archivos en «{}». Elige otra carpeta."
+msgstr "「{}」にファイルを保存する権限がありません。別のフォルダーを選択してください。"
+
+#: nucleo/src/imaging.rs:1107
+msgid "El destino usa FAT32, que no admite archivos de más de 4 GB, y la imagen ocupa {}. Elige un disco con exFAT, NTFS o ext4."
+msgstr "保存先は FAT32 で、4 GB を超えるファイルを扱えませんが、イメージのサイズは {} です。exFAT、NTFS、ext4 のいずれかのディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:1118
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres. La imagen que ya existe con ese nombre se conserva hasta que la nueva esté completa; si ya no la necesitas, bórrala antes para hacer sitio."
+msgstr "「{path}」の空き領域が足りません。イメージのサイズは {size} ですが、空きは {free} しかありません。同じ名前の既存のイメージは、新しいイメージが完成するまで残されます。不要であれば、先に削除して空きを作ってください。"
+
+#: nucleo/src/imaging.rs:1124
+msgid "No hay espacio suficiente en «{path}»: la imagen ocupa {size} y solo quedan {free} libres."
+msgstr "「{path}」の空き領域が足りません。イメージのサイズは {size} ですが、空きは {free} しかありません。"
+
+#: nucleo/src/imaging.rs:1136
+msgid "Ese archivo es la imagen que está conectada como este disco. Elige otro disco de destino."
+msgstr "そのファイルは、このディスクとして接続されているイメージです。別のコピー先ディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:1139
+msgid "La imagen está guardada en el mismo disco en el que quieres escribirla. Cópiala antes a otro disco."
+msgstr "イメージは、書き込もうとしているディスクと同じディスクに保存されています。先に別のディスクにコピーしてください。"
+
+#: nucleo/src/imaging.rs:1143
+msgid "La imagen ocupa {size} y el disco solo tiene {capacity}. Hace falta un disco más grande."
+msgstr "イメージのサイズは {size} ですが、ディスクの容量は {capacity} しかありません。もっと大きなディスクが必要です。"
+
+#: nucleo/src/imaging.rs:1155
+msgid "El disco de origen es de demostración: no se puede clonar."
+msgstr "コピー元はデモ用ディスクのため、クローンできません。"
+
+#: nucleo/src/imaging.rs:1158
+msgid "El origen y el destino son el mismo disco. Elige un disco de destino distinto."
+msgstr "コピー元とコピー先が同じディスクです。別のコピー先ディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:1162
+msgid "El origen y el destino son la misma imagen, conectada dos veces. Elige un disco de destino distinto."
+msgstr "コピー元とコピー先は、2 回接続された同じイメージです。別のコピー先ディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:1171
+msgid "«{}» contiene el sistema que está en marcha, y una copia hecha mientras se usa no sería fiable. Para clonarlo, arranca el equipo desde otro disco (por ejemplo, un USB de instalación) y hazlo desde allí."
+msgstr "「{}」には稼働中のシステムが含まれており、使用中に作成したコピーは信頼できません。クローンするには、別のディスク（インストール用 USB など）からコンピューターを起動して、そこから実行してください。"
+
+#: nucleo/src/imaging.rs:1177
+msgid "«{}» está en uso: tiene volúmenes montados o abiertos. Desmóntalos antes de clonarlo para que la copia sea fiable."
+msgstr "「{}」は使用中です。マウントされているか、開いているボリュームがあります。信頼できるコピーにするため、クローンの前にマウント解除してください。"
+
+#: nucleo/src/imaging.rs:1183
+msgid "El destino es una imagen guardada dentro del disco de origen. Elige otro destino."
+msgstr "コピー先は、コピー元のディスク内に保存されたイメージです。別のコピー先を選択してください。"
+
+#: nucleo/src/imaging.rs:1188
+msgid "El origen es una imagen guardada dentro del disco de destino. Elige otro destino."
+msgstr "コピー元は、コピー先のディスク内に保存されたイメージです。別のコピー先を選択してください。"
+
+#: nucleo/src/imaging.rs:1193
+msgid "El disco de origen ({source}) es mayor que el de destino ({target}). Hace falta un disco de destino igual o más grande."
+msgstr "コピー元のディスク（{source}）がコピー先（{target}）より大きくなっています。同じかそれ以上の大きさのコピー先ディスクが必要です。"
+
+#: nucleo/src/imaging.rs:1211
+msgid "Es un disco de demostración: no se puede escribir en él."
+msgstr "デモ用ディスクのため、書き込めません。"
+
+#: nucleo/src/imaging.rs:1214
+msgid "«{}» es de solo lectura: no se puede escribir en él."
+msgstr "「{}」は読み取り専用のため、書き込めません。"
+
+#: nucleo/src/imaging.rs:1218
+msgid "«{}» contiene el sistema que está en marcha. No se puede sobrescribir; elige otro disco."
+msgstr "「{}」には稼働中のシステムが含まれています。上書きできないため、別のディスクを選択してください。"
+
+#: nucleo/src/imaging.rs:1223
+msgid "«{}» no tiene ningún medio o su tamaño es cero."
+msgstr "「{}」にはメディアが入っていないか、サイズが 0 です。"
+
+#: nucleo/src/model.rs:19
+msgid "Sin tabla"
+msgstr "テーブルなし"
+
+#: nucleo/src/model.rs:24
+msgid "Tabla de particiones GUID (GPT)"
+msgstr "GUID パーティションテーブル（GPT）"
+
+#: nucleo/src/model.rs:25
+msgid "Registro de arranque maestro (MBR)"
+msgstr "マスターブートレコード（MBR）"
+
+#: nucleo/src/model.rs:48
+#: nucleo/src/model.rs:311
+msgid "Tarjeta de memoria"
+msgstr "メモリカード"
+
+#: nucleo/src/model.rs:50
+msgid "Otro"
+msgstr "その他"
+
+#: nucleo/src/model.rs:136
+#: nucleo/src/ops.rs:53
+msgid "Sin formato"
+msgstr "フォーマットなし"
+
+#: nucleo/src/model.rs:142
+#: nucleo/src/model.rs:200
+msgid "Intercambio"
+msgstr "スワップ"
+
+#: nucleo/src/model.rs:143
+msgid "Cifrado LUKS"
+msgstr "LUKS 暗号化"
+
+#: nucleo/src/model.rs:144
+msgid "Volumen físico LVM"
+msgstr "LVM 物理ボリューム"
+
+#: nucleo/src/model.rs:145
+msgid "Miembro de RAID"
+msgstr "RAID メンバー"
+
+#: nucleo/src/model.rs:203
+#: nucleo/src/sys.rs:690
+msgid "Sistema"
+msgstr "システム"
+
+#: nucleo/src/model.rs:227
+msgid "Volumen de {size}"
+msgstr "{size} のボリューム"
+
+#: nucleo/src/model.rs:310
+msgid "Unidad USB"
+msgstr "USB ドライブ"
+
+#: nucleo/src/model.rs:313
+msgid "Disco {name}"
+msgstr "ディスク {name}"
+
+#: nucleo/src/model.rs:442
+msgid "Sistema EFI"
+msgstr "EFI システム"
+
+#: nucleo/src/model.rs:444
+msgid "Intercambio de Linux"
+msgstr "Linux スワップ"
+
+#: nucleo/src/model.rs:448
+msgid "Raíz de Linux (x86-64)"
+msgstr "Linux ルート（x86-64）"
+
+#: nucleo/src/model.rs:449
+msgid "Arranque de Linux"
+msgstr "Linux ブート"
+
+#: nucleo/src/model.rs:450
+msgid "Datos básicos"
+msgstr "基本データ"
+
+#: nucleo/src/model.rs:451
+msgid "Reservada de Microsoft"
+msgstr "Microsoft 予約"
+
+#: nucleo/src/model.rs:452
+msgid "Recuperación de Windows"
+msgstr "Windows 回復"
+
+#: nucleo/src/model.rs:453
+msgid "Arranque BIOS"
+msgstr "BIOS ブート"
+
+#: nucleo/src/model.rs:460
+msgid "Protección GPT"
+msgstr "GPT 保護"
+
+#: nucleo/src/ops.rs:47
+msgid "FAT32 (compatible)"
+msgstr "FAT32（互換性重視）"
+
+#: nucleo/src/ops.rs:52
+msgid "Intercambio (Linux)"
+msgstr "スワップ（Linux）"
+
+#: nucleo/src/ops.rs:66
+msgid "intercambio"
+msgstr "スワップ"
+
+#: nucleo/src/ops.rs:67
+msgid "sin formato"
+msgstr "フォーマットなし"
+
+#: nucleo/src/ops.rs:202
+msgid "No se puede formatear como {fs} porque falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "「{program}」プログラムがないため、{fs} としてフォーマットできません。「{package}」パッケージをインストールして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:220
+msgid "El nombre no puede contener saltos de línea ni caracteres de control."
+msgstr "名前に改行や制御文字は使えません。"
+
+#: nucleo/src/ops.rs:223
+msgid "El nombre no puede empezar por un guion."
+msgstr "名前の先頭にハイフンは使えません。"
+
+#: nucleo/src/ops.rs:228
+msgid "El nombre no puede contener «/»."
+msgstr "名前に「/」は使えません。"
+
+#: nucleo/src/ops.rs:231
+msgid "El nombre no puede ser «..» ni contenerlo como palabra suelta."
+msgstr "名前を「..」にしたり、単独の語として含めたりすることはできません。"
+
+#: nucleo/src/ops.rs:236
+msgid "En FAT32 el nombre solo admite letras sin tilde, números, espacios, guiones y guiones bajos."
+msgstr "FAT32 では、名前に使えるのはアクセント記号のない英字、数字、スペース、ハイフン、アンダースコアだけです。"
+
+#: nucleo/src/ops.rs:239
+msgid "En FAT32 el nombre no puede contener «{symbol}»."
+msgstr "FAT32 では、名前に「{symbol}」は使えません。"
+
+#: nucleo/src/ops.rs:245
+msgid "En exFAT el nombre no puede contener «{symbol}»."
+msgstr "exFAT では、名前に「{symbol}」は使えません。"
+
+#: nucleo/src/ops.rs:251
+msgid "En XFS el nombre no puede contener espacios."
+msgstr "XFS では、名前にスペースは使えません。"
+
+#: nucleo/src/ops.rs:256
+msgid "En XFS el nombre no puede contener «{symbol}»."
+msgstr "XFS では、名前に「{symbol}」は使えません。"
+
+#: nucleo/src/ops.rs:269
+msgid "El nombre es demasiado largo: el nombre de una partición admite como máximo {max} caracteres."
+msgstr "名前が長すぎます。パーティション名は最大 {max} 文字です。"
+
+#: nucleo/src/ops.rs:271
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres."
+msgstr "名前が長すぎます。{fs} ボリュームの名前は最大 {max} 文字です。"
+
+#: nucleo/src/ops.rs:273
+msgid "El nombre es demasiado largo: un volumen {fs} admite como máximo {max} caracteres, y las letras con tilde y la «ñ» cuentan doble."
+msgstr "名前が長すぎます。{fs} ボリュームの名前は最大 {max} 文字で、英数字以外の文字は 2 文字以上に数えられます。"
+
+#: nucleo/src/ops.rs:361
+msgid "El disco ha cambiado desde la última lectura; actualiza la lista de discos y vuelve a intentarlo."
+msgstr "前回の読み込み以降にディスクが変更されました。ディスクの一覧を再読み込みして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:362
+msgid "Esta operación solo se puede hacer sobre un disco conectado. Si es un archivo de imagen, conéctalo antes como disco."
+msgstr "この操作は接続されたディスクにしか実行できません。イメージファイルの場合は、先にディスクとして接続してください。"
+
+#: nucleo/src/ops.rs:363
+msgid "Es un disco de demostración: sirve para ver cómo funciona DiskNova, pero no se puede modificar."
+msgstr "デモ用ディスクです。DiskNova の動作を見るためのもので、変更はできません。"
+
+#: nucleo/src/ops.rs:364
+msgid "El volumen ha quedado desmontado."
+msgstr "ボリュームはマウント解除されたままです。"
+
+#: nucleo/src/ops.rs:365
+msgid "Para hacer la operación se han desmontado volúmenes de este disco, y siguen desmontados."
+msgstr "この操作のために、このディスクのボリュームをマウント解除しました。マウント解除されたままになっています。"
+
+#: nucleo/src/ops.rs:366
+msgid "El volumen se desconectó sin cerrar bien y tiene cambios pendientes de anotar. Móntalo y desmóntalo una vez para que se ponga al día y vuelve a intentarlo."
+msgstr "ボリュームが正しく閉じられずに取り外されたため、未反映の変更が残っています。一度マウントしてからマウント解除して最新の状態にし、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:367
+msgid "No se han encontrado errores."
+msgstr "エラーは見つかりませんでした。"
+
+#: nucleo/src/ops.rs:368
+msgid "Se han corregido errores."
+msgstr "エラーを修正しました。"
+
+#: nucleo/src/ops.rs:369
+msgid "Hay errores que requieren reparación."
+msgstr "修復が必要なエラーがあります。"
+
+#: nucleo/src/ops.rs:370
+msgid "El sistema no ha podido releer la tabla de particiones: desconecta y vuelve a conectar el disco, o reinicia el equipo, para ver los cambios."
+msgstr "システムがパーティションテーブルを再読み込みできませんでした。変更を反映するには、ディスクを接続し直すか、コンピューターを再起動してください。"
+
+#: nucleo/src/ops.rs:371
+msgid "En NTFS solo se hace una revisión básica; la comprobación completa se hace desde Windows con «chkdsk /f»."
+msgstr "NTFS では基本的な検査しか行いません。完全な検査は Windows の「chkdsk /f」で行ってください。"
+
+#: nucleo/src/ops.rs:372
+msgid "El volumen está en uso, así que el resultado es orientativo: una comprobación fiable exige tenerlo desmontado."
+msgstr "ボリュームが使用中のため、結果は参考値です。信頼できる検査にはマウント解除が必要です。"
+
+#: nucleo/src/ops.rs:377
+msgid "{text} {note}"
+msgstr "{text}{note}"
+
+#: nucleo/src/ops.rs:382
+msgid "{what}. {error}"
+msgstr "{what}。{error}"
+
+#: nucleo/src/ops.rs:387
+msgid "{what}."
+msgstr "{what}。"
+
+#: nucleo/src/ops.rs:417
+msgid "La partición {number} ya no existe en este disco. Actualiza la lista de discos."
+msgstr "パーティション {number} は、このディスクにはもう存在しません。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/ops.rs:445
+msgid "Este disco tiene tabla de particiones: elige una de sus particiones."
+msgstr "このディスクにはパーティションテーブルがあります。パーティションを 1 つ選択してください。"
+
+#: nucleo/src/ops.rs:457
+msgid "partición {number}"
+msgstr "パーティション {number}"
+
+#: nucleo/src/ops.rs:469
+msgid "contiene el sistema que está en marcha"
+msgstr "稼働中のシステムが含まれています"
+
+#: nucleo/src/ops.rs:476
+msgid "es la memoria de intercambio que el sistema está usando"
+msgstr "システムが使用中のスワップ領域です"
+
+#: nucleo/src/ops.rs:477
+msgid "el sistema lo está usando en {mountpoint}"
+msgstr "システムが {mountpoint} で使用しています"
+
+#: nucleo/src/ops.rs:478
+msgid "el sistema lo está usando"
+msgstr "システムが使用しています"
+
+#: nucleo/src/ops.rs:485
+msgid "un volumen cifrado abierto"
+msgstr "開いている暗号化ボリューム"
+
+#: nucleo/src/ops.rs:487
+msgid "volúmenes LVM activos"
+msgstr "有効な LVM ボリューム"
+
+#: nucleo/src/ops.rs:489
+msgid "un RAID activo"
+msgstr "有効な RAID"
+
+#: nucleo/src/ops.rs:491
+msgid "otros dispositivos que dependen de él"
+msgstr "これに依存するほかのデバイス"
+
+#: nucleo/src/ops.rs:497
+msgid "{what} ({names})"
+msgstr "{what}（{names}）"
+
+#: nucleo/src/ops.rs:513
+msgid "No se puede eliminar «{name}»: {reason}."
+msgstr "「{name}」を削除できません：{reason}。"
+
+#: nucleo/src/ops.rs:514
+msgid "No se puede formatear «{name}»: {reason}."
+msgstr "「{name}」をフォーマットできません：{reason}。"
+
+#: nucleo/src/ops.rs:520
+msgid "No se puede eliminar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、削除できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:521
+msgid "No se puede formatear «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、フォーマットできません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:529
+msgid "«{name}» es de solo lectura y no se puede modificar."
+msgstr "「{name}」は読み取り専用のため、変更できません。"
+
+#: nucleo/src/ops.rs:549
+msgid "{fs} necesita al menos {min}; aquí solo hay {size}."
+msgstr "{fs}には {min} 以上が必要ですが、ここには {size} しかありません。"
+
+#: nucleo/src/ops.rs:554
+msgid "{fs} no admite volúmenes de más de {max}; este tendría {size}. Elige exFAT, que tampoco tiene problemas de compatibilidad."
+msgstr "{fs} は {max} を超えるボリュームに対応していません。このボリュームは {size} になります。互換性の面でも問題のない exFAT を選択してください。"
+
+#: nucleo/src/ops.rs:569
+msgid "El intercambio"
+msgstr "スワップ"
+
+#: nucleo/src/ops.rs:570
+msgid "Una partición sin formato"
+msgstr "フォーマットなしのパーティション"
+
+#: nucleo/src/ops.rs:580
+msgid "Borrar «{name}»"
+msgstr "「{name}」を消去"
+
+#: nucleo/src/ops.rs:581
+msgid "Crear partición de {size}"
+msgstr "{size} のパーティションを作成"
+
+#: nucleo/src/ops.rs:582
+msgid "Eliminar «{name}»"
+msgstr "「{name}」を削除"
+
+#: nucleo/src/ops.rs:586
+msgid "Vaciar «{name}»"
+msgstr "「{name}」を空にする"
+
+#: nucleo/src/ops.rs:588
+msgid "Formatear «{name}» como {fs}"
+msgstr "「{name}」を {fs} でフォーマット"
+
+#: nucleo/src/ops.rs:602
+msgid "Ampliar «{name}» a {size}"
+msgstr "「{name}」を {size} に拡大"
+
+#: nucleo/src/ops.rs:604
+msgid "Reducir «{name}» a {size}"
+msgstr "「{name}」を {size} に縮小"
+
+#: nucleo/src/ops.rs:610
+msgid "Quitar el nombre de «{name}»"
+msgstr "「{name}」の名前を削除"
+
+#: nucleo/src/ops.rs:612
+msgid "Renombrar «{name}» como «{label}»"
+msgstr "「{name}」の名前を「{label}」に変更"
+
+#: nucleo/src/ops.rs:618
+msgid "Marcar «{name}» como partición de arranque"
+msgstr "「{name}」にブートフラグを設定"
+
+#: nucleo/src/ops.rs:620
+msgid "Quitar la marca de arranque de «{name}»"
+msgstr "「{name}」のブートフラグを解除"
+
+#: nucleo/src/ops.rs:626
+msgid "Reparar «{name}»"
+msgstr "「{name}」を修復"
+
+#: nucleo/src/ops.rs:628
+msgid "Comprobar «{name}»"
+msgstr "「{name}」を検査"
+
+#: nucleo/src/ops.rs:631
+msgid "Guardar una copia de la tabla de particiones"
+msgstr "パーティションテーブルのバックアップを保存"
+
+#: nucleo/src/ops.rs:632
+msgid "Restaurar la tabla de particiones"
+msgstr "パーティションテーブルを復元"
+
+#: nucleo/src/ops.rs:649
+msgid "Se borrarán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "「{name}」（{size}）のすべてのデータが消去されます。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:652
+msgid "Se borrarán todos los datos y su partición de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "「{name}」（{size}）のすべてのデータとパーティションが消去されます。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:653
+msgid "Se borrarán todos los datos y sus {n} particiones de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "「{name}」（{size}）のすべてのデータと {n} 個のパーティションが消去されます。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:661
+msgid "Se creará una partición vacía en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "空き領域に空のパーティションを作成します。ほかのボリュームには影響しません。"
+
+#: nucleo/src/ops.rs:663
+msgid "Se creará una partición {fs} en el espacio libre. Los demás volúmenes no se tocan."
+msgstr "空き領域に {fs} のパーティションを作成します。ほかのボリュームには影響しません。"
+
+#: nucleo/src/ops.rs:668
+msgid "Se perderán todos los datos de «{name}» ({size}) y su espacio quedará libre. Esta acción no se puede deshacer."
+msgstr "「{name}」（{size}）のすべてのデータが失われ、その領域は空き領域になります。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:670
+msgid "Las particiones lógicas que van detrás cambiarán de número."
+msgstr "後ろにある論理パーティションの番号が変わります。"
+
+#: nucleo/src/ops.rs:678
+msgid "Se perderán todos los datos de «{name}» ({size}). Esta acción no se puede deshacer."
+msgstr "「{name}」（{size}）のすべてのデータが失われます。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:684
+msgid "Los datos se conservan, pero conviene tener una copia de seguridad antes de reducir un volumen. Puede tardar varios minutos: no desconectes el disco."
+msgstr "データは保持されますが、ボリュームを縮小する前にバックアップを取っておくことをおすすめします。数分かかることがあります。ディスクを取り外さないでください。"
+
+#: nucleo/src/ops.rs:686
+msgid "Los datos se conservan. No desconectes el disco hasta que termine."
+msgstr "データは保持されます。完了するまでディスクを取り外さないでください。"
+
+#: nucleo/src/ops.rs:689
+msgid "El volumen se desmontará mientras dure la operación."
+msgstr "操作の間、ボリュームはマウント解除されます。"
+
+#: nucleo/src/ops.rs:699
+msgid "Solo cambia el nombre; los datos no se tocan. El volumen se desmontará para hacerlo."
+msgstr "名前だけが変わり、データには影響しません。実行のためにボリュームはマウント解除されます。"
+
+#: nucleo/src/ops.rs:701
+msgid "Solo cambia el nombre; los datos no se tocan."
+msgstr "名前だけが変わり、データには影響しません。"
+
+#: nucleo/src/ops.rs:708
+msgid "El equipo intentará arrancar desde esta partición. Las demás particiones del disco dejarán de estar marcadas."
+msgstr "コンピューターはこのパーティションから起動を試みます。ディスクのほかのパーティションのブートフラグは解除されます。"
+
+#: nucleo/src/ops.rs:710
+msgid "El disco se quedará sin partición de arranque marcada; algunos equipos antiguos no podrán arrancar desde él."
+msgstr "ディスクにブートフラグ付きのパーティションがなくなります。一部の古いコンピューターでは、このディスクから起動できなくなります。"
+
+#: nucleo/src/ops.rs:716
+msgid "Se revisará el sistema de archivos y se corregirán los errores que se encuentren. Puede tardar varios minutos."
+msgstr "ファイルシステムを検査し、見つかったエラーを修正します。数分かかることがあります。"
+
+#: nucleo/src/ops.rs:718
+msgid "Se revisará el sistema de archivos sin modificar nada. Puede tardar varios minutos."
+msgstr "何も変更せずにファイルシステムを検査します。数分かかることがあります。"
+
+#: nucleo/src/ops.rs:721
+msgid "El volumen se desmontará para hacerlo."
+msgstr "実行のためにボリュームはマウント解除されます。"
+
+#: nucleo/src/ops.rs:726
+msgid "Se guardará la posición y el tamaño de las particiones, no su contenido. Sirve para recuperarlas si la tabla se daña."
+msgstr "パーティションの位置とサイズを保存します。内容は保存されません。テーブルが破損したときの復旧に使えます。"
+
+#: nucleo/src/ops.rs:728
+msgid "La tabla de particiones de «{name}» se sustituirá por la de la copia. Las particiones creadas o cambiadas después de hacer la copia dejarán de ser accesibles. Esta acción no se puede deshacer."
+msgstr "「{name}」のパーティションテーブルは、バックアップのものに置き換えられます。バックアップの作成後に作成または変更したパーティションには、アクセスできなくなります。この操作は取り消せません。"
+
+#: nucleo/src/ops.rs:777
+msgid "La partición extendida contiene particiones lógicas. Elimínalas antes de eliminar la extendida."
+msgstr "拡張パーティションに論理パーティションが含まれています。拡張パーティションを削除する前に、それらを削除してください。"
+
+#: nucleo/src/ops.rs:788
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso: {reason}. Para eliminarla, arranca el equipo desde otro disco o memoria USB."
+msgstr "このパーティションを削除すると後ろのパーティションの番号が変わりますが、「{name}」は使用中です（{reason}）。削除するには、別のディスクか USB メモリからコンピューターを起動してください。"
+
+#: nucleo/src/ops.rs:793
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» está en uso. Desmóntala antes."
+msgstr "このパーティションを削除すると後ろのパーティションの番号が変わりますが、「{name}」は使用中です。先にマウント解除してください。"
+
+#: nucleo/src/ops.rs:796
+msgid "Al eliminar esta partición cambian de número las que van detrás, y «{name}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "このパーティションを削除すると後ろのパーティションの番号が変わりますが、「{name}」には{holders}が含まれています。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:807
+msgid "La partición extendida solo es un contenedor de particiones lógicas y no se puede formatear."
+msgstr "拡張パーティションは論理パーティションの入れ物にすぎないため、フォーマットできません。"
+
+#: nucleo/src/ops.rs:824
+msgid "El tamaño nuevo debe ser un múltiplo del tamaño de sector del disco."
+msgstr "新しいサイズは、ディスクのセクターサイズの倍数にしてください。"
+
+#: nucleo/src/ops.rs:828
+msgid "«{name}» no se puede reducir en este momento; solo se puede ampliar."
+msgstr "「{name}」は現在縮小できません。拡大のみ可能です。"
+
+#: nucleo/src/ops.rs:830
+msgid "«{name}» no se puede reducir por debajo de {min}."
+msgstr "「{name}」は {min} より小さくできません。"
+
+#: nucleo/src/ops.rs:835
+msgid "«{name}» no se puede ampliar: no hay espacio libre justo a continuación."
+msgstr "「{name}」は拡大できません。直後に空き領域がありません。"
+
+#: nucleo/src/ops.rs:837
+msgid "«{name}» no se puede ampliar por encima de {max}: no hay más espacio libre a continuación."
+msgstr "「{name}」は {max} より大きくできません。直後にこれ以上の空き領域がありません。"
+
+#: nucleo/src/ops.rs:841
+msgid "«{name}» ya tiene ese tamaño."
+msgstr "「{name}」はすでにそのサイズです。"
+
+#: nucleo/src/ops.rs:853
+msgid "No se puede cambiar el nombre de «{name}» mientras el sistema lo usa: {reason}."
+msgstr "システムが使用している間は、「{name}」の名前を変更できません：{reason}。"
+
+#: nucleo/src/ops.rs:862
+msgid "La partición extendida no lleva nombre."
+msgstr "拡張パーティションには名前を付けられません。"
+
+#: nucleo/src/ops.rs:868
+msgid "«{name}» no tiene formato, así que no puede llevar nombre. Formatéalo primero."
+msgstr "「{name}」はフォーマットされていないため、名前を付けられません。先にフォーマットしてください。"
+
+#: nucleo/src/ops.rs:870
+msgid "No se puede cambiar el nombre de un volumen de tipo {fs}."
+msgstr "{fs} タイプのボリュームは名前を変更できません。"
+
+#: nucleo/src/ops.rs:878
+msgid "La marca de arranque solo existe en los discos MBR. En un disco GPT el equipo arranca desde la partición «Sistema EFI»."
+msgstr "ブートフラグは MBR ディスクにしかありません。GPT ディスクでは、コンピューターは「EFI システム」パーティションから起動します。"
+
+#: nucleo/src/ops.rs:881
+msgid "Solo las particiones primarias pueden marcarse como partición de arranque."
+msgstr "ブートフラグを設定できるのは基本パーティションだけです。"
+
+#: nucleo/src/ops.rs:886
+msgid "«{name}» ya es la partición de arranque."
+msgstr "「{name}」にはすでにブートフラグが設定されています。"
+
+#: nucleo/src/ops.rs:888
+msgid "«{name}» no está marcada como partición de arranque."
+msgstr "「{name}」にはブートフラグが設定されていません。"
+
+#: nucleo/src/ops.rs:896
+msgid "Este disco no tiene tabla de particiones, así que no hay nada que guardar."
+msgstr "このディスクにはパーティションテーブルがないため、保存するものがありません。"
+
+#: nucleo/src/ops.rs:899
+msgid "Elige dónde guardar la copia."
+msgstr "バックアップの保存先を選択してください。"
+
+#: nucleo/src/ops.rs:902
+msgid "Elige un archivo normal para guardar la copia, no un dispositivo."
+msgstr "バックアップの保存先には、デバイスではなく通常のファイルを選択してください。"
+
+#: nucleo/src/ops.rs:928
+msgid "No se puede borrar «{name}»: {reason}."
+msgstr "「{name}」を消去できません：{reason}。"
+
+#: nucleo/src/ops.rs:929
+msgid "No se puede restaurar la tabla de «{name}»: {reason}."
+msgstr "「{name}」のパーティションテーブルを復元できません：{reason}。"
+
+#: nucleo/src/ops.rs:930
+#: nucleo/src/ops.rs:1897
+msgid "No se puede desmontar «{name}»: {reason}."
+msgstr "「{name}」をマウント解除できません：{reason}。"
+
+#: nucleo/src/ops.rs:937
+msgid "No se puede borrar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "パーティション「{partition}」が使用中のため、「{name}」を消去できません：{reason}。"
+
+#: nucleo/src/ops.rs:939
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "パーティション「{partition}」が使用中のため、「{name}」のパーティションテーブルを復元できません：{reason}。"
+
+#: nucleo/src/ops.rs:941
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» está en uso: {reason}."
+msgstr "パーティション「{partition}」が使用中のため、「{name}」をマウント解除できません：{reason}。"
+
+#: nucleo/src/ops.rs:947
+msgid "No se puede borrar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、消去できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:948
+msgid "No se puede restaurar la tabla de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、パーティションテーブルを復元できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:949
+#: nucleo/src/ops.rs:1892
+msgid "No se puede desmontar «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、マウント解除できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:957
+msgid "No se puede borrar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "パーティション「{partition}」に{holders}が含まれているため、「{name}」を消去できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:960
+msgid "No se puede restaurar la tabla de «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "パーティション「{partition}」に{holders}が含まれているため、「{name}」のパーティションテーブルを復元できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:966
+msgid "No se puede desmontar «{name}» porque su partición «{partition}» contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "パーティション「{partition}」に{holders}が含まれているため、「{name}」をマウント解除できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:984
+msgid "Una tabla MBR no puede usar discos de más de 2 TiB. Elige GPT para este disco."
+msgstr "MBR テーブルは 2 TiB を超えるディスクでは使えません。このディスクには GPT を選択してください。"
+
+#: nucleo/src/ops.rs:991
+msgid "El disco es demasiado pequeño para tener tabla de particiones."
+msgstr "ディスクが小さすぎて、パーティションテーブルを作成できません。"
+
+#: nucleo/src/ops.rs:1001
+msgid "Este disco no tiene tabla de particiones. Usa «Borrar» sobre el disco para prepararlo y después podrás crear particiones."
+msgstr "このディスクにはパーティションテーブルがありません。ディスクに「消去」を実行して準備すると、パーティションを作成できるようになります。"
+
+#: nucleo/src/ops.rs:1004
+msgid "La posición y el tamaño de la partición nueva deben ser múltiplos de 1 MiB."
+msgstr "新しいパーティションの位置とサイズは、1 MiB の倍数にしてください。"
+
+#: nucleo/src/ops.rs:1006
+msgid "El tamaño indicado no es válido."
+msgstr "指定したサイズは無効です。"
+
+#: nucleo/src/ops.rs:1017
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente. Aquí la partición nueva puede medir como máximo {size}."
+msgstr "次の論理パーティションの前に 1 MiB の空きが必要です。ここでは、新しいパーティションは最大 {size} です。"
+
+#: nucleo/src/ops.rs:1021
+msgid "Hay que dejar 1 MiB libre delante de la partición lógica siguiente, y en este hueco no queda sitio."
+msgstr "次の論理パーティションの前に 1 MiB の空きが必要ですが、この空き領域には余裕がありません。"
+
+#: nucleo/src/ops.rs:1024
+msgid "La partición nueva no cabe en el espacio libre elegido. Actualiza la lista de discos y vuelve a intentarlo."
+msgstr "新しいパーティションは、選択した空き領域に収まりません。ディスクの一覧を再読み込みして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:1029
+msgid "Este disco MBR ya tiene sus cuatro particiones primarias. Solo se pueden crear más dentro de la partición extendida."
+msgstr "この MBR ディスクには、すでに基本パーティションが 4 つあります。これ以上は拡張パーティションの中にしか作成できません。"
+
+#: nucleo/src/ops.rs:1031
+msgid "Un disco MBR admite como máximo cuatro particiones y este ya las tiene. Elimina alguna, o borra el disco con una tabla GPT."
+msgstr "MBR ディスクのパーティションは最大 4 つで、このディスクにはすでに 4 つあります。いずれかを削除するか、GPT テーブルでディスクを消去してください。"
+
+#: nucleo/src/ops.rs:1035
+msgid "Este disco ya tiene {max} particiones, el máximo de una tabla GPT."
+msgstr "このディスクにはすでに {max} 個のパーティションがあり、GPT テーブルの上限に達しています。"
+
+#: nucleo/src/ops.rs:1054
+msgid "«{name}» no tiene formato: no hay nada que comprobar."
+msgstr "「{name}」はフォーマットされていないため、検査するものがありません。"
+
+#: nucleo/src/ops.rs:1055
+msgid "El espacio de intercambio no guarda archivos y no necesita comprobación."
+msgstr "スワップ領域にはファイルが保存されないため、検査は不要です。"
+
+#: nucleo/src/ops.rs:1056
+msgid "No se puede comprobar un volumen de tipo {fs}."
+msgstr "{fs} タイプのボリュームは検査できません。"
+
+#: nucleo/src/ops.rs:1060
+msgid "No se puede comprobar «{name}» porque contiene {holders}."
+msgstr "「{name}」には{holders}が含まれているため、検査できません。"
+
+#: nucleo/src/ops.rs:1065
+msgid "Btrfs se repara por sí mismo mientras está en uso; aquí solo se puede comprobar."
+msgstr "Btrfs は使用中に自己修復します。ここでは検査のみ可能です。"
+
+#: nucleo/src/ops.rs:1069
+msgid "No se puede reparar «{name}» mientras el sistema lo usa: {reason}. Arranca el equipo desde otro disco o memoria USB para repararlo."
+msgstr "システムが使用している間は、「{name}」を修復できません：{reason}。修復するには、別のディスクか USB メモリからコンピューターを起動してください。"
+
+#: nucleo/src/ops.rs:1075
+msgid "No se puede comprobar «{name}» mientras el sistema lo usa: {reason}."
+msgstr "システムが使用している間は、「{name}」を検査できません：{reason}。"
+
+#: nucleo/src/ops.rs:1156
+msgid "La partición ya no existe en este disco. Actualiza la lista de discos."
+msgstr "このパーティションは、このディスクにはもう存在しません。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/ops.rs:1160
+msgid "La partición extendida no se puede redimensionar; redimensiona las particiones lógicas que contiene."
+msgstr "拡張パーティションはサイズを変更できません。中の論理パーティションのサイズを変更してください。"
+
+#: nucleo/src/ops.rs:1163
+msgid "No se puede cambiar el tamaño de «{name}» porque contiene {holders}. Ciérralo o desactívalo antes."
+msgstr "「{name}」には{holders}が含まれているため、サイズを変更できません。先に閉じるか無効にしてください。"
+
+#: nucleo/src/ops.rs:1174
+msgid "Los volúmenes {fs} no se pueden redimensionar conservando los datos. Copia su contenido a otro sitio, elimina la partición y créala de nuevo con el tamaño que quieras."
+msgstr "{fs} ボリュームは、データを保持したままサイズを変更できません。内容を別の場所にコピーし、パーティションを削除して、希望のサイズで作成し直してください。"
+
+#: nucleo/src/ops.rs:1178
+msgid "No se puede cambiar el tamaño de un volumen de tipo {fs}."
+msgstr "{fs} タイプのボリュームはサイズを変更できません。"
+
+#: nucleo/src/ops.rs:1181
+msgid "«{name}» está en uso por el sistema, así que solo se puede ampliar, y no hay espacio libre justo a continuación."
+msgstr "「{name}」はシステムが使用中のため拡大しかできませんが、直後に空き領域がありません。"
+
+#: nucleo/src/ops.rs:1185
+msgid "No se puede cambiar el tamaño de «{name}» mientras el sistema lo usa."
+msgstr "システムが使用している間は、「{name}」のサイズを変更できません。"
+
+#: nucleo/src/ops.rs:1193
+msgid "Los volúmenes {fs} solo se pueden ampliar, y no hay espacio libre justo a continuación de «{name}»."
+msgstr "{fs} ボリュームは拡大しかできませんが、「{name}」の直後に空き領域がありません。"
+
+#: nucleo/src/ops.rs:1196
+msgid "Los volúmenes {fs} se amplían mientras están montados. Monta «{name}» y vuelve a intentarlo."
+msgstr "{fs} ボリュームは、マウントされた状態で拡大します。「{name}」をマウントして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:1202
+msgid "«{name}» es memoria de intercambio en uso. Desactívala antes de cambiar su tamaño."
+msgstr "「{name}」は使用中のスワップ領域です。サイズを変更する前に無効にしてください。"
+
+#: nucleo/src/ops.rs:1209
+msgid "«{name}» no se puede cambiar de tamaño: no admite reducirse más y no hay espacio libre justo a continuación."
+msgstr "「{name}」はサイズを変更できません。これ以上縮小できず、直後に空き領域もありません。"
+
+#: nucleo/src/ops.rs:1250
+msgid "No se ha podido interpretar la tabla de particiones del disco."
+msgstr "ディスクのパーティションテーブルを解釈できませんでした。"
+
+#: nucleo/src/ops.rs:1299
+#: nucleo/src/ops.rs:1732
+msgid "No se ha podido abrir {file}: {reason}."
+msgstr "{file} を開けませんでした：{reason}。"
+
+#: nucleo/src/ops.rs:1301
+#: nucleo/src/ops.rs:1304
+msgid "{file} no es una copia de la tabla de particiones."
+msgstr "{file} はパーティションテーブルのバックアップではありません。"
+
+#: nucleo/src/ops.rs:1303
+msgid "No se ha podido leer {file}: {reason}."
+msgstr "{file} を読み取れませんでした：{reason}。"
+
+#: nucleo/src/ops.rs:1309
+msgid "el archivo o la carpeta no existe"
+msgstr "ファイルまたはフォルダーが存在しません"
+
+#: nucleo/src/ops.rs:1312
+msgid "no queda espacio en el destino"
+msgstr "保存先に空き領域がありません"
+
+#: nucleo/src/ops.rs:1313
+msgid "el destino es de solo lectura"
+msgstr "保存先が読み取り専用です"
+
+#: nucleo/src/ops.rs:1346
+msgid "El archivo no es una copia de la tabla de particiones hecha con DiskNova o con sfdisk."
+msgstr "このファイルは、DiskNova または sfdisk で作成したパーティションテーブルのバックアップではありません。"
+
+#: nucleo/src/ops.rs:1372
+msgid "La copia usa un tipo de tabla ({kind}) que DiskNova no gestiona."
+msgstr "このバックアップは、DiskNova が扱えない種類のテーブル（{kind}）を使っています。"
+
+#: nucleo/src/ops.rs:1395
+msgid "La copia es de un disco con sectores de {dump_sector} bytes y este los tiene de {sector}: no se puede restaurar aquí."
+msgstr "このバックアップはセクターが {dump_sector} バイトのディスクのもので、このディスクは {sector} バイトです。ここには復元できません。"
+
+#: nucleo/src/ops.rs:1403
+msgid "La copia es de un disco más grande: necesita al menos {needed} y este tiene {size}."
+msgstr "このバックアップはもっと大きなディスクのものです。{needed} 以上必要ですが、このディスクは {size} です。"
+
+#: nucleo/src/ops.rs:1568
+msgid "Falta el programa «{program}». Instala el paquete «{package}» y vuelve a intentarlo."
+msgstr "「{program}」プログラムがありません。「{package}」パッケージをインストールして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:1575
+msgid "El dispositivo está en uso: cierra los programas que lo estén usando, desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "デバイスが使用中です。使用しているプログラムを閉じ、ボリュームをマウント解除して、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:1577
+msgid "No hay permiso para modificar este dispositivo."
+msgstr "このデバイスを変更する権限がありません。"
+
+#: nucleo/src/ops.rs:1579
+msgid "El disco ya no está conectado. Actualiza la lista de discos."
+msgstr "ディスクはもう接続されていません。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/ops.rs:1581
+msgid "El dispositivo está protegido contra escritura."
+msgstr "デバイスは書き込み保護されています。"
+
+#: nucleo/src/ops.rs:1583
+msgid "Ha habido un error de lectura o escritura: el disco puede estar dañado."
+msgstr "読み取りまたは書き込みエラーが発生しました。ディスクが損傷している可能性があります。"
+
+#: nucleo/src/ops.rs:1612
+msgid "{what} (código de error {code})."
+msgstr "{what}（エラーコード {code}）。"
+
+#: nucleo/src/ops.rs:1615
+msgid ""
+"{what}. {hint}\n"
+"{detail}"
+msgstr ""
+"{what}。{hint}\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1616
+msgid ""
+"{what}:\n"
+"{detail}"
+msgstr ""
+"{what}：\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1704
+msgid "Actualizando la lista de particiones…"
+msgstr "パーティションの一覧を更新中…"
+
+#: nucleo/src/ops.rs:1725
+msgid "No se ha podido leer el tamaño de {device}"
+msgstr "{device} のサイズを読み取れませんでした"
+
+#: nucleo/src/ops.rs:1738
+#: nucleo/src/ops.rs:2643
+msgid "No se ha podido leer la tabla de particiones"
+msgstr "パーティションテーブルを読み取れませんでした"
+
+#: nucleo/src/ops.rs:1752
+msgid "Comprobando el estado del disco…"
+msgstr "ディスクの状態を確認中…"
+
+#: nucleo/src/ops.rs:1810
+msgid "«{name}» está en uso por el sistema y no se puede desmontar."
+msgstr "「{name}」はシステムが使用中のため、マウント解除できません。"
+
+#: nucleo/src/ops.rs:1812
+#: nucleo/src/ops.rs:1915
+msgid "Desmontando «{name}»…"
+msgstr "「{name}」をマウント解除中…"
+
+#: nucleo/src/ops.rs:1813
+msgid "No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo"
+msgstr "「{name}」は使用中のため、マウント解除できませんでした。使用しているプログラムやフォルダーを閉じて、もう一度お試しください"
+
+#: nucleo/src/ops.rs:1856
+msgid "No se ha podido comprobar qué hay montado en el disco"
+msgstr "ディスクで何がマウントされているか確認できませんでした"
+
+#: nucleo/src/ops.rs:1919
+msgid "No se ha podido desactivar el intercambio de «{name}»"
+msgstr "「{name}」のスワップを無効にできませんでした"
+
+#: nucleo/src/ops.rs:1921
+msgid "No se ha podido desmontar «{name}»"
+msgstr "「{name}」をマウント解除できませんでした"
+
+#: nucleo/src/ops.rs:1930
+msgid ""
+"No se ha podido desmontar «{name}» porque está en uso. Cierra los programas y las carpetas que lo estén usando y vuelve a intentarlo.\n"
+"{detail}"
+msgstr ""
+"「{name}」は使用中のため、マウント解除できませんでした。使用しているプログラムやフォルダーを閉じて、もう一度お試しください。\n"
+"{detail}"
+
+#: nucleo/src/ops.rs:1944
+msgid "No se ha podido desmontar todo lo que hay montado en «{name}». Desmonta sus volúmenes a mano y vuelve a intentarlo."
+msgstr "「{name}」でマウントされているものをすべてマウント解除できませんでした。ボリュームを手動でマウント解除して、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:1953
+msgid "No se ha podido borrar el contenido anterior"
+msgstr "以前の内容を消去できませんでした"
+
+#: nucleo/src/ops.rs:1964
+msgid "Formateando como {fs}…"
+msgstr "{fs} でフォーマット中…"
+
+#: nucleo/src/ops.rs:1982
+msgid "No se ha podido formatear como {fs}"
+msgstr "{fs} でフォーマットできませんでした"
+
+#: nucleo/src/ops.rs:1998
+#: nucleo/src/ops.rs:2122
+msgid "Borrando el contenido anterior…"
+msgstr "以前の内容を消去中…"
+
+#: nucleo/src/ops.rs:2014
+msgid "«{name}» se ha borrado por completo y ha quedado vacío."
+msgstr "「{name}」を完全に消去し、空にしました。"
+
+#: nucleo/src/ops.rs:2017
+#: nucleo/src/ops.rs:2039
+msgid "«{name}» se ha borrado y formateado como {fs}."
+msgstr "「{name}」を消去し、{fs} でフォーマットしました。"
+
+#: nucleo/src/ops.rs:2020
+msgid "Creando la tabla de particiones {table}…"
+msgstr "{table} パーティションテーブルを作成中…"
+
+#: nucleo/src/ops.rs:2026
+msgid "No se ha podido crear la tabla de particiones"
+msgstr "パーティションテーブルを作成できませんでした"
+
+#: nucleo/src/ops.rs:2029
+msgid "«{name}» se ha borrado y tiene una tabla de particiones {table} vacía."
+msgstr "「{name}」を消去し、空の {table} パーティションテーブルを作成しました。"
+
+#: nucleo/src/ops.rs:2032
+msgid "No se ha podido poner nombre a la partición"
+msgstr "パーティションに名前を付けられませんでした"
+
+#: nucleo/src/ops.rs:2038
+msgid "El disco se ha borrado y tiene una partición nueva, pero no se ha podido formatear. {error}"
+msgstr "ディスクを消去して新しいパーティションを作成しましたが、フォーマットできませんでした。{error}"
+
+#: nucleo/src/ops.rs:2071
+msgid "Creando la partición…"
+msgstr "パーティションを作成中…"
+
+#: nucleo/src/ops.rs:2074
+msgid "No se ha podido crear la partición"
+msgstr "パーティションを作成できませんでした"
+
+#: nucleo/src/ops.rs:2078
+msgid "La partición se ha creado, pero no se ha podido localizar. Actualiza la lista de discos antes de seguir."
+msgstr "パーティションは作成されましたが、見つけられませんでした。続ける前にディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/ops.rs:2082
+msgid "La partición se ha creado, pero no se le ha podido poner nombre"
+msgstr "パーティションは作成されましたが、名前を付けられませんでした"
+
+#: nucleo/src/ops.rs:2086
+msgid "Se ha creado una partición sin formato de {size}."
+msgstr "{size} のフォーマットなしパーティションを作成しました。"
+
+#: nucleo/src/ops.rs:2089
+msgid "La partición se ha creado, pero no se ha podido formatear. {error}"
+msgstr "パーティションは作成されましたが、フォーマットできませんでした。{error}"
+
+#: nucleo/src/ops.rs:2090
+msgid "Se ha creado una partición {fs} de {size}."
+msgstr "{size} の {fs} パーティションを作成しました。"
+
+#: nucleo/src/ops.rs:2103
+msgid "Borrando el contenido…"
+msgstr "内容を消去中…"
+
+#: nucleo/src/ops.rs:2106
+msgid "Eliminando «{name}»…"
+msgstr "「{name}」を削除中…"
+
+#: nucleo/src/ops.rs:2107
+msgid "No se ha podido eliminar la partición"
+msgstr "パーティションを削除できませんでした"
+
+#: nucleo/src/ops.rs:2109
+msgid "Se ha eliminado «{name}»; su espacio ha quedado libre."
+msgstr "「{name}」を削除しました。その領域は空き領域になりました。"
+
+#: nucleo/src/ops.rs:2126
+msgid "«{name}» se ha vaciado y ha quedado sin formato."
+msgstr "「{name}」を空にしました。フォーマットなしの状態です。"
+
+#: nucleo/src/ops.rs:2136
+msgid "Ajustando el tipo de partición…"
+msgstr "パーティションの種類を設定中…"
+
+#: nucleo/src/ops.rs:2137
+msgid "No se ha podido ajustar el tipo de la partición"
+msgstr "パーティションの種類を設定できませんでした"
+
+#: nucleo/src/ops.rs:2142
+#: nucleo/src/ops.rs:2414
+msgid "No se ha podido cambiar el nombre de la partición"
+msgstr "パーティション名を変更できませんでした"
+
+#: nucleo/src/ops.rs:2149
+msgid "«{name}» ha quedado vacío. {error}"
+msgstr "「{name}」は空になりました。{error}"
+
+#: nucleo/src/ops.rs:2151
+msgid "«{name}» se ha formateado como {fs}."
+msgstr "「{name}」を {fs} でフォーマットしました。"
+
+#: nucleo/src/ops.rs:2158
+msgid "Cambiando el tamaño de la partición…"
+msgstr "パーティションのサイズを変更中…"
+
+#: nucleo/src/ops.rs:2161
+msgid "No se ha podido cambiar el tamaño de la partición"
+msgstr "パーティションのサイズを変更できませんでした"
+
+#: nucleo/src/ops.rs:2168
+#: nucleo/src/ops.rs:2224
+#: nucleo/src/ops.rs:2521
+msgid "Comprobando el sistema de archivos…"
+msgstr "ファイルシステムを検査中…"
+
+#: nucleo/src/ops.rs:2169
+#: nucleo/src/ops.rs:2522
+msgid "No se ha podido comprobar el sistema de archivos"
+msgstr "ファイルシステムを検査できませんでした"
+
+#: nucleo/src/ops.rs:2173
+msgid "El sistema de archivos tiene errores. Repáralo con «Reparar» y vuelve a intentarlo; no se ha cambiado nada."
+msgstr "ファイルシステムにエラーがあります。「修復」で修復してから、もう一度お試しください。何も変更されていません。"
+
+#: nucleo/src/ops.rs:2180
+#: nucleo/src/ops.rs:2243
+#: nucleo/src/ops.rs:2247
+#: nucleo/src/ops.rs:2314
+msgid "Ajustando el sistema de archivos…"
+msgstr "ファイルシステムを調整中…"
+
+#: nucleo/src/ops.rs:2182
+msgid "No se ha podido ajustar el tamaño del sistema de archivos"
+msgstr "ファイルシステムのサイズを調整できませんでした"
+
+#: nucleo/src/ops.rs:2187
+msgid "No se ha podido calcular el tamaño mínimo del volumen"
+msgstr "ボリュームの最小サイズを計算できませんでした"
+
+#: nucleo/src/ops.rs:2225
+msgid "No se ha podido comprobar el volumen NTFS. Si se usa también con Windows, apágalo del todo (sin inicio rápido ni hibernación) y pasa «chkdsk /f» desde Windows"
+msgstr "NTFS ボリュームを検査できませんでした。Windows でも使っている場合は、Windows を完全にシャットダウンし（高速スタートアップと休止状態は使わずに）、Windows で「chkdsk /f」を実行してください"
+
+#: nucleo/src/ops.rs:2232
+msgid "No se ha podido calcular el tamaño mínimo del volumen NTFS."
+msgstr "NTFS ボリュームの最小サイズを計算できませんでした。"
+
+#: nucleo/src/ops.rs:2237
+msgid "No se ha podido ajustar el tamaño del volumen NTFS"
+msgstr "NTFS ボリュームのサイズを調整できませんでした"
+
+#: nucleo/src/ops.rs:2241
+msgid "Simulando el cambio de tamaño…"
+msgstr "サイズ変更をシミュレーション中…"
+
+#: nucleo/src/ops.rs:2264
+msgid "Preparando de nuevo el intercambio…"
+msgstr "スワップを再設定中…"
+
+#: nucleo/src/ops.rs:2273
+msgid "No se ha podido preparar el espacio de intercambio"
+msgstr "スワップ領域を準備できませんでした"
+
+#: nucleo/src/ops.rs:2303
+msgid "Monta «{name}» y vuelve a intentarlo."
+msgstr "「{name}」をマウントして、もう一度お試しください。"
+
+#: nucleo/src/ops.rs:2315
+msgid "No se ha podido ampliar el sistema de archivos"
+msgstr "ファイルシステムを拡大できませんでした"
+
+#: nucleo/src/ops.rs:2328
+msgid "«{name}» no se puede redimensionar."
+msgstr "「{name}」はサイズを変更できません。"
+
+#: nucleo/src/ops.rs:2333
+msgid "«{name}» se ha ampliado a {size}."
+msgstr "「{name}」を {size} に拡大しました。"
+
+#: nucleo/src/ops.rs:2363
+msgid "«{name}» no se puede reducir."
+msgstr "「{name}」は縮小できません。"
+
+#: nucleo/src/ops.rs:2369
+msgid "«{name}» se ha reducido a {size}."
+msgstr "「{name}」を {size} に縮小しました。"
+
+#: nucleo/src/ops.rs:2389
+msgid "Cambiando el nombre…"
+msgstr "名前を変更中…"
+
+#: nucleo/src/ops.rs:2390
+msgid "No se ha podido cambiar el nombre del volumen"
+msgstr "ボリュームの名前を変更できませんでした"
+
+#: nucleo/src/ops.rs:2406
+msgid "«{name}» no puede llevar nombre."
+msgstr "「{name}」には名前を付けられません。"
+
+#: nucleo/src/ops.rs:2413
+msgid "Cambiando el nombre de la partición…"
+msgstr "パーティション名を変更中…"
+
+#: nucleo/src/ops.rs:2420
+msgid "Se ha quitado el nombre de «{name}»."
+msgstr "「{name}」の名前を削除しました。"
+
+#: nucleo/src/ops.rs:2422
+msgid "«{name}» ahora se llama «{label}»."
+msgstr "「{name}」の名前を「{label}」に変更しました。"
+
+#: nucleo/src/ops.rs:2452
+msgid "Cambiando la marca de arranque…"
+msgstr "ブートフラグを変更中…"
+
+#: nucleo/src/ops.rs:2453
+msgid "No se ha podido cambiar la marca de arranque"
+msgstr "ブートフラグを変更できませんでした"
+
+#: nucleo/src/ops.rs:2475
+msgid "«{name}» es ahora la partición de arranque."
+msgstr "「{name}」にブートフラグを設定しました。"
+
+#: nucleo/src/ops.rs:2477
+msgid "«{name}» ya no está marcada como partición de arranque."
+msgstr "「{name}」のブートフラグを解除しました。"
+
+#: nucleo/src/ops.rs:2502
+msgid "No se han podido corregir todos los errores. Copia los datos importantes a otro disco cuanto antes y formatea el volumen."
+msgstr "すべてのエラーを修正することはできませんでした。重要なデータをできるだけ早く別のディスクにコピーして、ボリュームをフォーマットしてください。"
+
+#: nucleo/src/ops.rs:2504
+msgid "No se ha podido completar la comprobación."
+msgstr "検査を完了できませんでした。"
+
+#: nucleo/src/ops.rs:2508
+msgid "Se ha revisado el volumen y ha quedado listo para usarse."
+msgstr "ボリュームを検査しました。問題なく使用できます。"
+
+#: nucleo/src/ops.rs:2521
+msgid "Reparando el sistema de archivos…"
+msgstr "ファイルシステムを修復中…"
+
+#: nucleo/src/ops.rs:2553
+msgid "Comprobando el resultado…"
+msgstr "結果を確認中…"
+
+#: nucleo/src/ops.rs:2600
+#: nucleo/src/ops.rs:2627
+msgid "Reparando a fondo…"
+msgstr "徹底的に修復中…"
+
+#: nucleo/src/ops.rs:2608
+#: nucleo/src/ops.rs:2633
+msgid "No se ha podido reparar el sistema de archivos"
+msgstr "ファイルシステムを修復できませんでした"
+
+#: nucleo/src/ops.rs:2619
+msgid "Este volumen no se puede comprobar."
+msgstr "このボリュームは検査できません。"
+
+#: nucleo/src/ops.rs:2627
+msgid "Repasando la reparación…"
+msgstr "修復結果を再確認中…"
+
+#: nucleo/src/ops.rs:2642
+msgid "Leyendo la tabla de particiones…"
+msgstr "パーティションテーブルを読み取り中…"
+
+#: nucleo/src/ops.rs:2649
+msgid "La tabla de particiones de este disco no se puede copiar."
+msgstr "このディスクのパーティションテーブルはバックアップできません。"
+
+#: nucleo/src/ops.rs:2650
+msgid "Guardando la copia…"
+msgstr "バックアップを保存中…"
+
+#: nucleo/src/ops.rs:2651
+msgid "No se ha podido guardar la copia en {file}: {reason}."
+msgstr "バックアップを {file} に保存できませんでした：{reason}。"
+
+#: nucleo/src/ops.rs:2661
+msgid "Restaurando la tabla de particiones…"
+msgstr "パーティションテーブルを復元中…"
+
+#: nucleo/src/ops.rs:2663
+msgid "No se ha podido restaurar la tabla de particiones"
+msgstr "パーティションテーブルを復元できませんでした"
+
+#: nucleo/src/ops.rs:2666
+msgid "Se ha restaurado una tabla {table} vacía."
+msgstr "空の {table} テーブルを復元しました。"
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} partición."
+msgstr "{n} 個のパーティションを含む {table} テーブルを復元しました。"
+
+#: nucleo/src/ops.rs:2667
+msgid "Se ha restaurado la tabla {table} con {n} particiones."
+msgstr "{n} 個のパーティションを含む {table} テーブルを復元しました。"
+
+#: nucleo/src/ops.rs:2713
+msgid ""
+"{error}\n"
+"Si el problema es el nombre, prueba con uno sin tildes, eñes ni otros caracteres especiales."
+msgstr ""
+"{error}\n"
+"名前が原因の場合は、半角英数字だけの名前でお試しください。"
+
+#: nucleo/src/ops.rs:2719
+msgid "«{name}» no se puede reducir tanto: con los datos que contiene necesita al menos {min}. No se ha cambiado nada."
+msgstr "「{name}」はそこまで縮小できません。含まれているデータのため、{min} 以上が必要です。何も変更されていません。"
+
+#: nucleo/src/ops.rs:2727
+msgid "La partición se ha ampliado, pero su sistema de archivos sigue con el tamaño anterior; los datos están intactos. {error}"
+msgstr "パーティションは拡大されましたが、ファイルシステムは以前のサイズのままです。データは無事です。{error}"
+
+#: nucleo/src/ops.rs:2732
+msgid "El sistema de archivos se ha reducido, pero la partición conserva su tamaño; los datos están intactos. Puedes volver a ampliarla para recuperar el espacio. {error}"
+msgstr "ファイルシステムは縮小されましたが、パーティションは元のサイズのままです。データは無事です。パーティションをもう一度拡大すれば、領域を取り戻せます。{error}"
+
+#: nucleo/src/runner.rs:81
+msgid "No se pudo ejecutar {path}: {error}"
+msgstr "{path} を実行できませんでした：{error}"
+
+#: nucleo/src/runner.rs:115
+msgid "No se pudo esperar a {path}: {error}"
+msgstr "{path} の終了を待てませんでした：{error}"
+
+#: nucleo/src/runner.rs:169
+msgid "No hay permiso para abrir {path}."
+msgstr "{path} を開く権限がありません。"
+
+#: nucleo/src/runner.rs:170
+msgid "{path} está en uso. Desmonta sus volúmenes y vuelve a intentarlo."
+msgstr "{path} は使用中です。ボリュームをマウント解除して、もう一度お試しください。"
+
+#: nucleo/src/runner.rs:171
+msgid "{path} ya no está conectado."
+msgstr "{path} はもう接続されていません。"
+
+#: nucleo/src/runner.rs:172
+msgid "{path} es de solo lectura."
+msgstr "{path} は読み取り専用です。"
+
+#: nucleo/src/runner.rs:173
+msgid "No hay ningún medio en {path}."
+msgstr "{path} にメディアが入っていません。"
+
+#: nucleo/src/runner.rs:174
+msgid "No se pudo abrir {path}: {error}"
+msgstr "{path} を開けませんでした：{error}"
+
+#: nucleo/src/runner.rs:184
+msgid "El programa «{program}» no está instalado."
+msgstr "プログラム「{program}」はインストールされていません。"
+
+#: nucleo/src/sys.rs:75
+msgid "No se encuentra el programa «lsblk», necesario para leer los discos. Instala el paquete util-linux."
+msgstr "ディスクの読み込みに必要な「lsblk」プログラムが見つかりません。util-linux パッケージをインストールしてください。"
+
+#: nucleo/src/sys.rs:99
+msgid "No se ha podido leer la lista de discos: lsblk ha terminado con el código {code}."
+msgstr "ディスクの一覧を読み込めませんでした：lsblk がコード {code} で終了しました。"
+
+#: nucleo/src/sys.rs:101
+msgid "No se ha podido leer la lista de discos: {detail}"
+msgstr "ディスクの一覧を読み込めませんでした：{detail}"
+
+#: nucleo/src/sys.rs:250
+msgid "No se ha podido interpretar la lista de discos que da lsblk: {error}"
+msgstr "lsblk が返したディスクの一覧を解釈できませんでした：{error}"
+
+#: nucleo/src/sys.rs:254
+msgid "No se ha podido interpretar la lista de discos: la respuesta de lsblk no tiene el formato esperado."
+msgstr "ディスクの一覧を解釈できませんでした：lsblk の応答が想定した形式ではありません。"
+
+#: nucleo/src/sys.rs:691
+msgid "Personal"
+msgstr "個人用"
+
+#: nucleo/src/sys.rs:697
+msgid "Nova NV512 de demostración"
+msgstr "Nova NV512（デモ）"
+
+#: nucleo/src/sys.rs:714
+msgid "Multimedia"
+msgstr "マルチメディア"
+
+#: nucleo/src/sys.rs:715
+msgid "Copias"
+msgstr "バックアップ"
+
+#: nucleo/src/sys.rs:719
+msgid "Nova HD2000 de demostración"
+msgstr "Nova HD2000（デモ）"
+
+#: nucleo/src/sys.rs:733
+msgid "FOTOS"
+msgstr "PHOTOS"
+
+#: nucleo/src/sys.rs:738
+msgid "Memoria USB de demostración"
+msgstr "USB メモリ（デモ）"
+
+#: nucleo/src/sys.rs:836
+msgid "Falta el programa «{program}». Instala el paquete {package}."
+msgstr "「{program}」プログラムがありません。{package} パッケージをインストールしてください。"
+
+#: nucleo/src/sys.rs:837
+msgid "Falta el programa «{program}»."
+msgstr "「{program}」プログラムがありません。"
+
+#: nucleo/src/sys.rs:962
+msgid "Falta el servicio de discos del sistema (programa «udisksctl»). Instala el paquete udisks2."
+msgstr "システムのディスクサービス（「udisksctl」プログラム）がありません。udisks2 パッケージをインストールしてください。"
+
+#: nucleo/src/sys.rs:970
+msgid "«{device}» no es un dispositivo válido."
+msgstr "「{device}」は有効なデバイスではありません。"
+
+#: nucleo/src/sys.rs:973
+msgid "{device} ya no está conectado."
+msgstr "{device} はもう接続されていません。"
+
+#: nucleo/src/sys.rs:1197
+msgid "No se ha podido montar {device}: se ha cancelado la autorización."
+msgstr "{device} をマウントできませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1198
+msgid "No se ha podido desmontar {device}: se ha cancelado la autorización."
+msgstr "{device} をマウント解除できませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1199
+msgid "No se ha podido cerrar el volumen cifrado de {device}: se ha cancelado la autorización."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1200
+msgid "No se ha podido expulsar {device}: se ha cancelado la autorización."
+msgstr "{device} を取り出せませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1201
+msgid "No se ha podido conectar la imagen {device}: se ha cancelado la autorización."
+msgstr "イメージ {device} を接続できませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1202
+msgid "No se ha podido desconectar la imagen {device}: se ha cancelado la autorización."
+msgstr "イメージ {device} を取り外せませんでした：認証がキャンセルされました。"
+
+#: nucleo/src/sys.rs:1205
+msgid "No tienes permiso para montar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} をマウントする権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1206
+msgid "No tienes permiso para desmontar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} をマウント解除する権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1207
+msgid "No tienes permiso para cerrar el volumen cifrado de {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} の暗号化ボリュームを閉じる権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1208
+msgid "No tienes permiso para expulsar {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "{device} を取り出す権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1209
+msgid "No tienes permiso para conectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "イメージ {device} を接続する権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1210
+msgid "No tienes permiso para desconectar la imagen {device}. Escribe la contraseña de administrador cuando se pida o habla con quien administra el equipo."
+msgstr "イメージ {device} を取り外す権限がありません。求められたら管理者パスワードを入力するか、コンピューターの管理者に相談してください。"
+
+#: nucleo/src/sys.rs:1213
+msgid "No se ha podido montar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} をマウントできませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1214
+msgid "No se ha podido desmontar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} をマウント解除できませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1215
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1216
+msgid "No se ha podido expulsar {device}: el sistema no lo permite (permiso denegado)."
+msgstr "{device} を取り出せませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1217
+msgid "No se ha podido conectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "イメージ {device} を接続できませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1218
+msgid "No se ha podido desconectar la imagen {device}: el sistema no lo permite (permiso denegado)."
+msgstr "イメージ {device} を取り外せませんでした：システムが許可していません（アクセス拒否）。"
+
+#: nucleo/src/sys.rs:1220
+msgid "{device} está en uso. Cierra los programas y las ventanas que tengan abiertos archivos suyos y vuelve a intentarlo."
+msgstr "{device} は使用中です。このデバイスのファイルを開いているプログラムやウィンドウを閉じて、もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1221
+msgid "{device} ya está montado."
+msgstr "{device} はすでにマウントされています。"
+
+#: nucleo/src/sys.rs:1222
+msgid "{device} no está montado."
+msgstr "{device} はマウントされていません。"
+
+#: nucleo/src/sys.rs:1223
+msgid "{device} ya no está conectado o no tiene ningún medio. Actualiza la lista de discos."
+msgstr "{device} はもう接続されていないか、メディアが入っていません。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/sys.rs:1224
+msgid "{device} no contiene un sistema de archivos que se pueda montar. Si está cifrado, desbloquéalo antes; si está vacío, formatéalo."
+msgstr "{device} には、マウントできるファイルシステムが含まれていません。暗号化されている場合は先にロックを解除し、空の場合はフォーマットしてください。"
+
+#: nucleo/src/sys.rs:1226
+msgid "El sistema no sabe leer el formato de {device}. Puede que falte instalar su soporte (por ejemplo, los paquetes ntfs-3g o exfatprogs)."
+msgstr "システムが {device} のフォーマットを読み取れません。対応するパッケージ（ntfs-3g や exfatprogs など）がインストールされていない可能性があります。"
+
+#: nucleo/src/sys.rs:1229
+msgid "No se ha podido montar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} をマウントできませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1230
+msgid "No se ha podido desmontar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} をマウント解除できませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1231
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1232
+msgid "No se ha podido expulsar {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "{device} を取り出せませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1233
+msgid "No se ha podido conectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "イメージ {device} を接続できませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1234
+msgid "No se ha podido desconectar la imagen {device}: el sistema de archivos parece dañado. Prueba a comprobarlo y repararlo."
+msgstr "イメージ {device} を取り外せませんでした：ファイルシステムが破損しているようです。検査と修復をお試しください。"
+
+#: nucleo/src/sys.rs:1236
+msgid "El servicio de discos del sistema (udisks2) no responde. Comprueba que está instalado y en marcha."
+msgstr "システムのディスクサービス（udisks2）が応答しません。インストールされ、実行されているか確認してください。"
+
+#: nucleo/src/sys.rs:1238
+msgid "No se ha podido montar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} をマウントできませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1239
+msgid "No se ha podido desmontar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} をマウント解除できませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1240
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1241
+msgid "No se ha podido expulsar {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "{device} を取り出せませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1242
+msgid "No se ha podido conectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "イメージ {device} を接続できませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1243
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo ha tardado demasiado en responder. Vuelve a intentarlo."
+msgstr "イメージ {device} を取り外せませんでした：デバイスの応答に時間がかかりすぎました。もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1246
+msgid "No se ha podido montar {device}: el dispositivo no lo admite."
+msgstr "{device} をマウントできませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1247
+msgid "No se ha podido desmontar {device}: el dispositivo no lo admite."
+msgstr "{device} をマウント解除できませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1248
+msgid "No se ha podido cerrar el volumen cifrado de {device}: el dispositivo no lo admite."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1249
+msgid "No se ha podido expulsar {device}: el dispositivo no lo admite."
+msgstr "{device} を取り出せませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1250
+msgid "No se ha podido conectar la imagen {device}: el dispositivo no lo admite."
+msgstr "イメージ {device} を接続できませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1251
+msgid "No se ha podido desconectar la imagen {device}: el dispositivo no lo admite."
+msgstr "イメージ {device} を取り外せませんでした：デバイスが対応していません。"
+
+#: nucleo/src/sys.rs:1257
+msgid "No se ha podido montar {device}."
+msgstr "{device} をマウントできませんでした。"
+
+#: nucleo/src/sys.rs:1258
+msgid "No se ha podido desmontar {device}."
+msgstr "{device} をマウント解除できませんでした。"
+
+#: nucleo/src/sys.rs:1259
+msgid "No se ha podido cerrar el volumen cifrado de {device}."
+msgstr "{device} の暗号化ボリュームを閉じられませんでした。"
+
+#: nucleo/src/sys.rs:1260
+msgid "No se ha podido expulsar {device}."
+msgstr "{device} を取り出せませんでした。"
+
+#: nucleo/src/sys.rs:1261
+msgid "No se ha podido conectar la imagen {device}."
+msgstr "イメージ {device} を接続できませんでした。"
+
+#: nucleo/src/sys.rs:1262
+msgid "No se ha podido desconectar la imagen {device}."
+msgstr "イメージ {device} を取り外せませんでした。"
+
+#: nucleo/src/sys.rs:1266
+msgid "No se ha podido montar {device}: {detail}"
+msgstr "{device} をマウントできませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1267
+msgid "No se ha podido desmontar {device}: {detail}"
+msgstr "{device} をマウント解除できませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1268
+msgid "No se ha podido cerrar el volumen cifrado de {device}: {detail}"
+msgstr "{device} の暗号化ボリュームを閉じられませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1269
+msgid "No se ha podido expulsar {device}: {detail}"
+msgstr "{device} を取り出せませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1270
+msgid "No se ha podido conectar la imagen {device}: {detail}"
+msgstr "イメージ {device} を接続できませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1271
+msgid "No se ha podido desconectar la imagen {device}: {detail}"
+msgstr "イメージ {device} を取り外せませんでした：{detail}"
+
+#: nucleo/src/sys.rs:1319
+msgid "{device} es memoria de intercambio: no contiene archivos y no se puede montar."
+msgstr "{device} はスワップ領域です。ファイルは含まれておらず、マウントできません。"
+
+#: nucleo/src/sys.rs:1326
+msgid "{device} se ha montado, pero no se ha podido averiguar en qué carpeta. Actualiza la lista de discos."
+msgstr "{device} をマウントしましたが、マウント先のフォルダーを特定できませんでした。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/sys.rs:1355
+msgid "Montado en solo lectura: el volumen no admite escritura ahora mismo (no se cerró bien la última vez o el adaptador rechaza las escrituras). Puedes ver y copiar su contenido."
+msgstr "読み取り専用でマウントしました。このボリュームは現在書き込みできません（前回正しく閉じられなかったか、アダプターが書き込みを拒否しています）。内容の表示とコピーはできます。"
+
+#: nucleo/src/sys.rs:1367
+msgid "{device} se está usando como memoria de intercambio y no se puede desmontar desde aquí."
+msgstr "{device} はスワップ領域として使用中のため、ここからはマウント解除できません。"
+
+#: nucleo/src/sys.rs:1369
+msgid "{device} está montado en «{mountpoint}» y el sistema lo necesita para funcionar: no se puede desmontar."
+msgstr "{device} は「{mountpoint}」にマウントされており、システムの動作に必要なため、マウント解除できません。"
+
+#: nucleo/src/sys.rs:1385
+msgid "{device} no está montado como tal, pero tiene volúmenes montados ({list}). Desmóntalos uno a uno."
+msgstr "{device} 自体はマウントされていませんが、マウントされているボリュームがあります（{list}）。1 つずつマウント解除してください。"
+
+#: nucleo/src/sys.rs:1419
+msgid "{device} sigue montado en varias carpetas. Ciérralas y vuelve a intentarlo."
+msgstr "{device} はまだ複数のフォルダーにマウントされています。それらを閉じて、もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1452
+msgid "No se puede expulsar {disk}: contiene memoria de intercambio en uso."
+msgstr "{disk} を取り出せません：使用中のスワップ領域が含まれています。"
+
+#: nucleo/src/sys.rs:1453
+msgid "No se puede desconectar {disk}: contiene memoria de intercambio en uso."
+msgstr "{disk} を取り外せません：使用中のスワップ領域が含まれています。"
+
+#: nucleo/src/sys.rs:1455
+msgid "No se puede expulsar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "{disk} を取り出せません：システムの動作に必要な「{mountpoint}」が含まれています。"
+
+#: nucleo/src/sys.rs:1458
+msgid "No se puede desconectar {disk}: contiene «{mountpoint}», que el sistema necesita para funcionar."
+msgstr "{disk} を取り外せません：システムの動作に必要な「{mountpoint}」が含まれています。"
+
+#: nucleo/src/sys.rs:1506
+msgid "{disk} es una imagen de disco: desconéctala en lugar de expulsarla."
+msgstr "{disk} はディスクイメージです。取り出しではなく、取り外しを行ってください。"
+
+#: nucleo/src/sys.rs:1510
+msgid "{disk} es una partición. Para expulsar, indica el disco entero."
+msgstr "{disk} はパーティションです。取り出すには、ディスク全体を指定してください。"
+
+#: nucleo/src/sys.rs:1517
+msgid "{disk} es un disco interno y no se puede expulsar."
+msgstr "{disk} は内蔵ディスクのため、取り出せません。"
+
+#: nucleo/src/sys.rs:1560
+msgid "La imagen ya está conectada en modo de solo lectura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "このイメージは、すでに {device} として読み取り専用モードで接続されています。取り外してから接続し直してください。"
+
+#: nucleo/src/sys.rs:1562
+msgid "La imagen ya está conectada en modo de lectura y escritura como {device}. Desconéctala y vuelve a conectarla."
+msgstr "このイメージは、すでに {device} として読み書きモードで接続されています。取り外してから接続し直してください。"
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1590
+msgid "No tienes permiso para leer «{file}»."
+msgstr "「{file}」を読み取る権限がありません。"
+
+#: nucleo/src/sys.rs:1570
+#: nucleo/src/sys.rs:1591
+#: nucleo/src/sys.rs:1593
+msgid "No se puede abrir «{file}»: {error}"
+msgstr "「{file}」を開けません：{error}"
+
+#: nucleo/src/sys.rs:1575
+msgid "No tienes permiso de escritura sobre «{file}». Conéctala en modo de solo lectura."
+msgstr "「{file}」への書き込み権限がありません。読み取り専用モードで接続してください。"
+
+#: nucleo/src/sys.rs:1577
+msgid "No se puede abrir «{file}» para escribir en él: {error}"
+msgstr "「{file}」を書き込み用に開けません：{error}"
+
+#: nucleo/src/sys.rs:1589
+msgid "No existe el archivo «{file}»."
+msgstr "ファイル「{file}」は存在しません。"
+
+#: nucleo/src/sys.rs:1595
+msgid "«{file}» es una carpeta, no una imagen de disco."
+msgstr "「{file}」はフォルダーで、ディスクイメージではありません。"
+
+#: nucleo/src/sys.rs:1598
+msgid "«{file}» no es un archivo de imagen de disco."
+msgstr "「{file}」はディスクイメージファイルではありません。"
+
+#: nucleo/src/sys.rs:1601
+msgid "El archivo «{file}» está vacío: no es una imagen de disco."
+msgstr "ファイル「{file}」は空で、ディスクイメージではありません。"
+
+#: nucleo/src/sys.rs:1613
+msgid "El nombre de «{file}» tiene caracteres que no se pueden usar. Cámbiale el nombre y vuelve a intentarlo."
+msgstr "「{file}」の名前に使用できない文字が含まれています。名前を変更して、もう一度お試しください。"
+
+#: nucleo/src/sys.rs:1623
+msgid "La imagen se ha conectado, pero no se ha podido averiguar con qué dispositivo. Actualiza la lista de discos."
+msgstr "イメージは接続されましたが、どのデバイスかを特定できませんでした。ディスクの一覧を再読み込みしてください。"
+
+#: nucleo/src/sys.rs:1635
+msgid "{device} no es una imagen de disco conectada."
+msgstr "{device} は接続されたディスクイメージではありません。"
+
+#: nucleo/src/sys.rs:1653
+msgid "La carpeta «{path}» no existe o ya no está montada."
+msgstr "フォルダー「{path}」は存在しないか、もうマウントされていません。"
+
+#: nucleo/src/sys.rs:1655
+msgid "No se puede abrir la carpeta: falta el programa «xdg-open». Instala el paquete xdg-utils."
+msgstr "フォルダーを開けません：「xdg-open」プログラムがありません。xdg-utils パッケージをインストールしてください。"
+
+#: nucleo/src/sys.rs:1663
+msgid "No se ha podido abrir la carpeta «{path}»: {error}"
+msgstr "フォルダー「{path}」を開けませんでした：{error}"
+
+#: nucleo/src/sys.rs:1672
+msgid "No hay ningún explorador de archivos instalado para abrir «{path}»."
+msgstr "「{path}」を開くためのファイルマネージャーがインストールされていません。"
+
+#: nucleo/src/sys.rs:1673
+msgid "La carpeta «{path}» ya no existe."
+msgstr "フォルダー「{path}」はもう存在しません。"
+
+#: nucleo/src/sys.rs:1674
+msgid "No se ha podido abrir la carpeta «{path}»."
+msgstr "フォルダー「{path}」を開けませんでした。"
+
+#: nucleo/src/tools.rs:186
+msgid "Error de lectura: el dispositivo no responde o tiene sectores dañados."
+msgstr "読み取りエラー：デバイスが応答しないか、不良セクターがあります。"
+
+#: nucleo/src/tools.rs:187
+msgid "El dispositivo se ha desconectado."
+msgstr "デバイスが取り外されました。"
+
+#: nucleo/src/tools.rs:188
+msgid "No hay ningún medio en la unidad."
+msgstr "ドライブにメディアが入っていません。"
+
+#: nucleo/src/tools.rs:189
+msgid "No hay permiso para leer el dispositivo."
+msgstr "デバイスを読み取る権限がありません。"
+
+#: nucleo/src/tools.rs:190
+msgid "El dispositivo ha tardado demasiado en responder."
+msgstr "デバイスの応答に時間がかかりすぎました。"
+
+#: nucleo/src/tools.rs:191
+msgid "No hay memoria suficiente para leer el dispositivo."
+msgstr "デバイスを読み取るためのメモリが足りません。"
+
+#: nucleo/src/tools.rs:192
+msgid "No se pudo leer el dispositivo: {error}"
+msgstr "デバイスを読み取れませんでした：{error}"
+
+#: nucleo/src/tools.rs:198
+msgid "El dispositivo ha dejado de responder (puede haberse desconectado). Se conserva lo analizado hasta ese punto."
+msgstr "デバイスが応答しなくなりました（取り外された可能性があります）。そこまでに分析した結果は保持されます。"
+
+#: nucleo/src/tools.rs:431
+msgid "Lectura secuencial (bloques de 1 MB)"
+msgstr "シーケンシャル読み取り（1 MB ブロック）"
+
+#: nucleo/src/tools.rs:433
+msgid "El dispositivo es demasiado pequeño para medir su velocidad."
+msgstr "デバイスが小さすぎて、速度を測定できません。"
+
+#: nucleo/src/tools.rs:439
+msgid "Prueba detenida"
+msgstr "テストを停止しました"
+
+#: nucleo/src/tools.rs:458
+msgid "No se ha podido leer nada del dispositivo."
+msgstr "デバイスから何も読み取れませんでした。"
+
+#: nucleo/src/tools.rs:484
+msgid "Lectura aleatoria (bloques de 4 KB)"
+msgstr "ランダム読み取り（4 KB ブロック）"
+
+#: nucleo/src/tools.rs:503
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la prueba."
+msgstr "デバイスが想定より小さくなっています。ディスクの一覧を再読み込みして、テストをやり直してください。"
+
+#: nucleo/src/tools.rs:520
+msgid "Prueba completada"
+msgstr "テストが完了しました"
+
+#: nucleo/src/tools.rs:529
+msgid "Excelente"
+msgstr "非常に良好"
+
+#: nucleo/src/tools.rs:529
+msgid "Bueno"
+msgstr "良好"
+
+#: nucleo/src/tools.rs:529
+msgid "Normal"
+msgstr "普通"
+
+#: nucleo/src/tools.rs:529
+msgid "Lento"
+msgstr "遅い"
+
+#: nucleo/src/tools.rs:529
+msgid "Muy lento"
+msgstr "非常に遅い"
+
+#: nucleo/src/tools.rs:529
+msgid "Ilegible"
+msgstr "読み取り不能"
+
+#: nucleo/src/tools.rs:612
+msgid "El dispositivo está vacío: no hay nada que explorar."
+msgstr "デバイスが空です。スキャンするものがありません。"
+
+#: nucleo/src/tools.rs:650
+msgid "El dispositivo es más pequeño de lo esperado; actualiza la lista de discos y repite la exploración."
+msgstr "デバイスが想定より小さくなっています。ディスクの一覧を再読み込みして、スキャンをやり直してください。"
+
+#: nucleo/src/tools.rs:886
+msgid "Fotos JPEG"
+msgstr "JPEG 写真"
+
+#: nucleo/src/tools.rs:887
+msgid "Imágenes PNG"
+msgstr "PNG 画像"
+
+#: nucleo/src/tools.rs:888
+msgid "Imágenes GIF"
+msgstr "GIF 画像"
+
+#: nucleo/src/tools.rs:889
+msgid "Imágenes BMP"
+msgstr "BMP 画像"
+
+#: nucleo/src/tools.rs:890
+msgid "Imágenes WebP"
+msgstr "WebP 画像"
+
+#: nucleo/src/tools.rs:891
+msgid "Documentos PDF"
+msgstr "PDF 文書"
+
+#: nucleo/src/tools.rs:892
+msgid "Archivos ZIP y documentos de ofimática (DOCX, XLSX, PPTX, ODT…)"
+msgstr "ZIP アーカイブとオフィス文書（DOCX、XLSX、PPTX、ODT…）"
+
+#: nucleo/src/tools.rs:893
+msgid "Archivos 7z"
+msgstr "7z アーカイブ"
+
+#: nucleo/src/tools.rs:894
+msgid "Archivos RAR"
+msgstr "RAR アーカイブ"
+
+#: nucleo/src/tools.rs:895
+msgid "Vídeos y audio MP4/MOV, fotos HEIC"
+msgstr "MP4/MOV のビデオとオーディオ、HEIC 写真"
+
+#: nucleo/src/tools.rs:896
+#: nucleo/src/tools.rs:931
+msgid "Música MP3"
+msgstr "MP3 音楽"
+
+#: nucleo/src/tools.rs:897
+#: nucleo/src/tools.rs:932
+msgid "Audio WAV"
+msgstr "WAV オーディオ"
+
+#: nucleo/src/tools.rs:898
+msgid "Vídeos AVI"
+msgstr "AVI ビデオ"
+
+#: nucleo/src/tools.rs:899
+msgid "Bases de datos SQLite"
+msgstr "SQLite データベース"
+
+#: nucleo/src/tools.rs:905
+msgid "Foto JPEG"
+msgstr "JPEG 写真"
+
+#: nucleo/src/tools.rs:906
+msgid "Imagen PNG"
+msgstr "PNG 画像"
+
+#: nucleo/src/tools.rs:907
+msgid "Imagen GIF"
+msgstr "GIF 画像"
+
+#: nucleo/src/tools.rs:908
+msgid "Imagen BMP"
+msgstr "BMP 画像"
+
+#: nucleo/src/tools.rs:909
+msgid "Imagen WebP"
+msgstr "WebP 画像"
+
+#: nucleo/src/tools.rs:910
+msgid "Documento PDF"
+msgstr "PDF 文書"
+
+#: nucleo/src/tools.rs:911
+msgid "Archivo ZIP"
+msgstr "ZIP アーカイブ"
+
+#: nucleo/src/tools.rs:912
+msgid "Documento de texto (DOCX)"
+msgstr "文書（DOCX）"
+
+#: nucleo/src/tools.rs:913
+msgid "Hoja de cálculo (XLSX)"
+msgstr "スプレッドシート（XLSX）"
+
+#: nucleo/src/tools.rs:914
+msgid "Presentación (PPTX)"
+msgstr "プレゼンテーション（PPTX）"
+
+#: nucleo/src/tools.rs:915
+msgid "Documento de texto (ODT)"
+msgstr "文書（ODT）"
+
+#: nucleo/src/tools.rs:916
+msgid "Hoja de cálculo (ODS)"
+msgstr "スプレッドシート（ODS）"
+
+#: nucleo/src/tools.rs:917
+msgid "Presentación (ODP)"
+msgstr "プレゼンテーション（ODP）"
+
+#: nucleo/src/tools.rs:918
+msgid "Dibujo (ODG)"
+msgstr "図形描画（ODG）"
+
+#: nucleo/src/tools.rs:919
+msgid "Libro electrónico (EPUB)"
+msgstr "電子書籍（EPUB）"
+
+#: nucleo/src/tools.rs:920
+msgid "Archivo Java (JAR)"
+msgstr "Java アーカイブ（JAR）"
+
+#: nucleo/src/tools.rs:921
+msgid "Aplicación de Android (APK)"
+msgstr "Android アプリ（APK）"
+
+#: nucleo/src/tools.rs:922
+msgid "Archivo 7z"
+msgstr "7z アーカイブ"
+
+#: nucleo/src/tools.rs:923
+msgid "Archivo RAR"
+msgstr "RAR アーカイブ"
+
+#: nucleo/src/tools.rs:924
+msgid "Vídeo MP4"
+msgstr "MP4 ビデオ"
+
+#: nucleo/src/tools.rs:925
+msgid "Vídeo M4V"
+msgstr "M4V ビデオ"
+
+#: nucleo/src/tools.rs:926
+msgid "Vídeo MOV"
+msgstr "MOV ビデオ"
+
+#: nucleo/src/tools.rs:927
+msgid "Vídeo 3GP"
+msgstr "3GP ビデオ"
+
+#: nucleo/src/tools.rs:928
+msgid "Audio M4A"
+msgstr "M4A オーディオ"
+
+#: nucleo/src/tools.rs:929
+msgid "Foto HEIC"
+msgstr "HEIC 写真"
+
+#: nucleo/src/tools.rs:930
+msgid "Imagen AVIF"
+msgstr "AVIF 画像"
+
+#: nucleo/src/tools.rs:933
+msgid "Vídeo AVI"
+msgstr "AVI ビデオ"
+
+#: nucleo/src/tools.rs:934
+msgid "Base de datos SQLite"
+msgstr "SQLite データベース"
+
+#: nucleo/src/tools.rs:969
+msgid "Buscando archivos…"
+msgstr "ファイルを検索中…"
+
+#: nucleo/src/tools.rs:1168
+msgid "no se ha encontrado ningún archivo"
+msgstr "ファイルは見つかりませんでした"
+
+#: nucleo/src/tools.rs:1169
+msgid "se ha encontrado {n} archivo"
+msgstr "{n} 個のファイルが見つかりました"
+
+#: nucleo/src/tools.rs:1169
+msgid "se han encontrado {n} archivos"
+msgstr "{n} 個のファイルが見つかりました"
+
+#: nucleo/src/tools.rs:1173
+msgid "Búsqueda interrumpida tras analizar {done} de {all}: {files}."
+msgstr "{all} のうち {done} を分析したところで検索が中断されました：{files}。"
+
+#: nucleo/src/tools.rs:1175
+msgid "Búsqueda interrumpida: se ha alcanzado el máximo de {max} archivos tras analizar {done} de {all}. Recupera estos archivos y repite la búsqueda por tipos para ver el resto."
+msgstr "検索が中断されました：{all} のうち {done} を分析したところで、上限の {max} ファイルに達しました。これらのファイルを復旧してから、種類を絞って検索し直すと残りを確認できます。"
+
+#: nucleo/src/tools.rs:1177
+msgid "Búsqueda detenida tras analizar {done} de {all}: {files}."
+msgstr "{all} のうち {done} を分析したところで検索を停止しました：{files}。"
+
+#: nucleo/src/tools.rs:1179
+msgid "El dispositivo es más pequeño de lo esperado: solo se han podido analizar {done} de {all}; {files}. Actualiza la lista de discos y repite la búsqueda."
+msgstr "デバイスが想定より小さく、{all} のうち {done} しか分析できませんでした（{files}）。ディスクの一覧を再読み込みして、検索をやり直してください。"
+
+#: nucleo/src/tools.rs:1181
+msgid "Búsqueda completada: {files}."
+msgstr "検索が完了しました：{files}。"
+
+#: nucleo/src/tools.rs:1186
+msgid "Se ha ignorado {n} cabecera sin un archivo completo detrás (archivo incompleto o fragmentado)."
+msgstr "後ろに完全なファイルがないヘッダー {n} 個を無視しました（不完全または断片化したファイル）。"
+
+#: nucleo/src/tools.rs:1186
+msgid "Se han ignorado {n} cabeceras sin un archivo completo detrás (archivos incompletos o fragmentados)."
+msgstr "後ろに完全なファイルがないヘッダー {n} 個を無視しました（不完全または断片化したファイル）。"
+
+#: nucleo/src/tools.rs:1190
+msgid "No se ha podido leer {n} bloque del disco."
+msgstr "ディスクのブロック {n} 個を読み取れませんでした。"
+
+#: nucleo/src/tools.rs:1190
+msgid "No se han podido leer {n} bloques del disco."
+msgstr "ディスクのブロック {n} 個を読み取れませんでした。"
+
+#: nucleo/src/tools.rs:1308
+msgid "Comprobando un posible archivo grande ({size} leídos)…"
+msgstr "大きなファイルの可能性があるデータを確認中（{size} 読み取り済み）…"
+
+#: nucleo/src/tools.rs:2445
+msgid "No se ha guardado ningún archivo."
+msgstr "ファイルは保存されませんでした。"
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se ha guardado {n} archivo."
+msgstr "それまでに {n} 個のファイルを保存しました。"
+
+#: nucleo/src/tools.rs:2446
+msgid "Antes se han guardado {n} archivos."
+msgstr "それまでに {n} 個のファイルを保存しました。"
+
+#: nucleo/src/tools.rs:2469
+msgid "No tienes permiso para escribir en «{dest}». Elige otra carpeta."
+msgstr "「{dest}」に書き込む権限がありません。別のフォルダーを選択してください。"
+
+#: nucleo/src/tools.rs:2470
+msgid "«{dest}» está en un volumen de solo lectura. Elige otra carpeta."
+msgstr "「{dest}」は読み取り専用のボリュームにあります。別のフォルダーを選択してください。"
+
+#: nucleo/src/tools.rs:2471
+msgid "No se pudo crear la carpeta «{dest}»: {error}"
+msgstr "フォルダー「{dest}」を作成できませんでした：{error}"
+
+#: nucleo/src/tools.rs:2485
+#: nucleo/src/tools.rs:2521
+msgid "No queda espacio en «{dest}»."
+msgstr "「{dest}」に空き領域がありません。"
+
+#: nucleo/src/tools.rs:2487
+#: nucleo/src/tools.rs:2522
+msgid "«{dest}» está en un volumen de solo lectura."
+msgstr "「{dest}」は読み取り専用のボリュームにあります。"
+
+#: nucleo/src/tools.rs:2488
+msgid "No se pudo crear un archivo en «{dest}»: {error}."
+msgstr "「{dest}」にファイルを作成できませんでした：{error}。"
+
+#: nucleo/src/tools.rs:2523
+msgid "No se pudo escribir «{name}»: {error}."
+msgstr "「{name}」を書き込めませんでした：{error}。"
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloque ilegible, rellenado con ceros."
+msgstr "{name}：読み取り不能なブロックが {n} 個あり、ゼロで埋めました。"
+
+#: nucleo/src/tools.rs:2533
+msgid "{name}: contiene {n} bloques ilegibles, rellenados con ceros."
+msgstr "{name}：読み取り不能なブロックが {n} 個あり、ゼロで埋めました。"
+
+#: nucleo/src/tools.rs:2542
+msgid "Archivo {index} ({kind}): no se ha guardado porque queda fuera del dispositivo."
+msgstr "ファイル {index}（{kind}）：デバイスの範囲外にあるため、保存されませんでした。"
+
+#: nucleo/src/tools.rs:2641
+msgid "La carpeta de destino está en «{disk}», el mismo disco que se está analizando. Elige una carpeta de otro disco: si guardas aquí, podrías sobrescribir los archivos que quieres recuperar."
+msgstr "保存先のフォルダーは、分析中のディスクと同じ「{disk}」にあります。別のディスクのフォルダーを選択してください。ここに保存すると、復旧したいファイルを上書きするおそれがあります。"
+
+#: nucleo/src/tools.rs:2717
+msgid "{hours} h ({days} días)"
+msgstr "{hours} h（{days} 日）"
+
+#: nucleo/src/tools.rs:2726
+msgid "Errores de lectura"
+msgstr "読み取りエラー"
+
+#: nucleo/src/tools.rs:2727
+msgid "Rendimiento de transferencia"
+msgstr "転送性能"
+
+#: nucleo/src/tools.rs:2728
+msgid "Tiempo de arranque del motor"
+msgstr "スピンアップ時間"
+
+#: nucleo/src/tools.rs:2729
+msgid "Arranques y paradas del motor"
+msgstr "スピンドルの起動・停止回数"
+
+#: nucleo/src/tools.rs:2731
+msgid "Errores de posicionamiento"
+msgstr "シークエラー"
+
+#: nucleo/src/tools.rs:2732
+msgid "Rendimiento de posicionamiento"
+msgstr "シーク性能"
+
+#: nucleo/src/tools.rs:2733
+#: nucleo/src/tools.rs:2878
+#: nucleo/src/tools.rs:2967
+msgid "Tiempo encendido"
+msgstr "通電時間"
+
+#: nucleo/src/tools.rs:2734
+msgid "Reintentos de arranque del motor"
+msgstr "スピンアップ再試行回数"
+
+#: nucleo/src/tools.rs:2735
+msgid "Reintentos de calibración"
+msgstr "キャリブレーション再試行回数"
+
+#: nucleo/src/tools.rs:2736
+#: nucleo/src/tools.rs:2879
+#: nucleo/src/tools.rs:2968
+msgid "Ciclos de encendido"
+msgstr "電源投入回数"
+
+#: nucleo/src/tools.rs:2737
+msgid "Reserva de bloques disponible"
+msgstr "利用可能な予備ブロック"
+
+#: nucleo/src/tools.rs:2738
+msgid "Fallos de programación"
+msgstr "プログラム失敗回数"
+
+#: nucleo/src/tools.rs:2739
+msgid "Fallos de borrado"
+msgstr "消去失敗回数"
+
+#: nucleo/src/tools.rs:2740
+msgid "Nivelación de desgaste"
+msgstr "ウェアレベリング"
+
+#: nucleo/src/tools.rs:2741
+#: nucleo/src/tools.rs:2880
+msgid "Apagados inesperados"
+msgstr "予期しない電源断"
+
+#: nucleo/src/tools.rs:2742
+msgid "Fallos de protección ante cortes de luz"
+msgstr "電源断保護の失敗"
+
+#: nucleo/src/tools.rs:2743
+msgid "Bloques de reserva usados"
+msgstr "使用済み予備ブロック"
+
+#: nucleo/src/tools.rs:2744
+msgid "Errores de conexión SATA"
+msgstr "SATA 接続エラー"
+
+#: nucleo/src/tools.rs:2745
+msgid "Errores de extremo a extremo"
+msgstr "エンドツーエンドエラー"
+
+#: nucleo/src/tools.rs:2746
+msgid "Errores no corregibles notificados"
+msgstr "報告された訂正不能エラー"
+
+#: nucleo/src/tools.rs:2747
+msgid "Órdenes sin respuesta a tiempo"
+msgstr "コマンドタイムアウト"
+
+#: nucleo/src/tools.rs:2748
+msgid "Escrituras a altura incorrecta"
+msgstr "ヘッド浮上高異常での書き込み"
+
+#: nucleo/src/tools.rs:2750
+msgid "Errores por golpes o vibración"
+msgstr "衝撃・振動によるエラー"
+
+#: nucleo/src/tools.rs:2751
+msgid "Ciclos de aparcado de cabezales"
+msgstr "ヘッド退避回数"
+
+#: nucleo/src/tools.rs:2752
+msgid "Errores corregidos por hardware"
+msgstr "ハードウェアで訂正されたエラー"
+
+#: nucleo/src/tools.rs:2753
+msgid "Operaciones de reasignación"
+msgstr "代替処理の実行回数"
+
+#: nucleo/src/tools.rs:2754
+msgid "Sectores pendientes de reasignar"
+msgstr "代替処理保留中のセクター"
+
+#: nucleo/src/tools.rs:2755
+msgid "Sectores no corregibles"
+msgstr "訂正不能セクター"
+
+#: nucleo/src/tools.rs:2756
+msgid "Errores de comunicación con el cable"
+msgstr "ケーブルの通信エラー"
+
+#: nucleo/src/tools.rs:2757
+msgid "Errores de escritura"
+msgstr "書き込みエラー"
+
+#: nucleo/src/tools.rs:2758
+msgid "Vida útil restante"
+msgstr "残り寿命"
+
+#: nucleo/src/tools.rs:2759
+msgid "Bloques válidos y defectuosos"
+msgstr "有効ブロックと不良ブロック"
+
+#: nucleo/src/tools.rs:2760
+msgid "Tiempo de cabezales en movimiento"
+msgstr "ヘッド移動時間"
+
+#: nucleo/src/tools.rs:2761
+msgid "Total escrito"
+msgstr "総書き込み量"
+
+#: nucleo/src/tools.rs:2762
+msgid "Total leído"
+msgstr "総読み取り量"
+
+#: nucleo/src/tools.rs:2768
+msgid "Atributo {id}"
+msgstr "属性 {id}"
+
+#: nucleo/src/tools.rs:2798
+msgid "Hace falta autorización de administrador para consultar el estado del disco."
+msgstr "ディスクの状態を確認するには、管理者の認証が必要です。"
+
+#: nucleo/src/tools.rs:2800
+msgid "El adaptador USB de este disco no permite consultar su estado SMART."
+msgstr "このディスクの USB アダプターでは、SMART の状態を確認できません。"
+
+#: nucleo/src/tools.rs:2802
+msgid "El disco ya no está conectado."
+msgstr "ディスクはもう接続されていません。"
+
+#: nucleo/src/tools.rs:2804
+msgid "El disco está en reposo. Accede a él y vuelve a intentarlo."
+msgstr "ディスクがスリープ中です。ディスクにアクセスしてから、もう一度お試しください。"
+
+#: nucleo/src/tools.rs:2806
+msgid "Este disco no ofrece información SMART."
+msgstr "このディスクは SMART 情報を提供していません。"
+
+#: nucleo/src/tools.rs:2808
+msgid "SMART está desactivado en este disco."
+msgstr "このディスクでは SMART が無効になっています。"
+
+#: nucleo/src/tools.rs:2811
+msgid "No se ha podido leer el estado SMART de este disco ({detail})."
+msgstr "このディスクの SMART の状態を読み取れませんでした（{detail}）。"
+
+#: nucleo/src/tools.rs:2812
+msgid "No se ha podido leer el estado SMART de este disco."
+msgstr "このディスクの SMART の状態を読み取れませんでした。"
+
+#: nucleo/src/tools.rs:2822
+msgid "No se ha recibido información SMART. Comprueba que el paquete «smartmontools» está instalado."
+msgstr "SMART 情報を受け取れませんでした。「smartmontools」パッケージがインストールされているか確認してください。"
+
+#: nucleo/src/tools.rs:2828
+msgid "No se ha podido interpretar la información SMART del disco."
+msgstr "ディスクの SMART 情報を解釈できませんでした。"
+
+#: nucleo/src/tools.rs:2874
+msgid "Reserva disponible"
+msgstr "利用可能な予備領域"
+
+#: nucleo/src/tools.rs:2875
+msgid "Umbral mínimo de reserva"
+msgstr "予備領域の最小しきい値"
+
+#: nucleo/src/tools.rs:2876
+msgid "Datos escritos"
+msgstr "書き込みデータ量"
+
+#: nucleo/src/tools.rs:2877
+msgid "Datos leídos"
+msgstr "読み取りデータ量"
+
+#: nucleo/src/tools.rs:2881
+msgid "Errores de integridad de datos"
+msgstr "データ整合性エラー"
+
+#: nucleo/src/tools.rs:2882
+msgid "Entradas en el registro de errores"
+msgstr "エラーログのエントリ数"
+
+#: nucleo/src/tools.rs:2883
+msgid "Tiempo por encima de la temperatura de aviso"
+msgstr "警告温度を超えていた時間"
+
+#: nucleo/src/tools.rs:2884
+msgid "Tiempo a temperatura crítica"
+msgstr "危険温度だった時間"
+
+#: nucleo/src/tools.rs:2887
+msgid "queda poca reserva de bloques"
+msgstr "予備ブロックの残りが少ない"
+
+#: nucleo/src/tools.rs:2888
+msgid "temperatura fuera de los límites"
+msgstr "温度が範囲外"
+
+#: nucleo/src/tools.rs:2889
+msgid "la fiabilidad se ha degradado"
+msgstr "信頼性が低下している"
+
+#: nucleo/src/tools.rs:2890
+msgid "el disco ha pasado a solo lectura"
+msgstr "ディスクが読み取り専用になった"
+
+#: nucleo/src/tools.rs:2891
+msgid "ha fallado la protección de la memoria volátil"
+msgstr "揮発性メモリの保護に失敗した"
+
+#: nucleo/src/tools.rs:2892
+msgid "la memoria persistente no es fiable"
+msgstr "永続メモリが信頼できない"
+
+#: nucleo/src/tools.rs:2898
+msgid "Avisos críticos"
+msgstr "重大な警告"
+
+#: nucleo/src/tools.rs:2898
+msgid "código {code}"
+msgstr "コード {code}"
+
+#: nucleo/src/tools.rs:2950
+msgid "{value} — por debajo del umbral de fallo"
+msgstr "{value} — 故障しきい値未満"
+
+#: nucleo/src/tools.rs:2951
+msgid "{value} — estuvo por debajo del umbral de fallo"
+msgstr "{value} — 過去に故障しきい値を下回った"
+
+#: nucleo/src/tools.rs:2969
+msgid "Sectores defectuosos reasignados"
+msgstr "代替処理された不良セクター"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sector reasignado"
+msgstr "代替処理済みセクター {count} 個"
+
+#: nucleo/src/tools.rs:2974
+msgid "{count} sectores reasignados"
+msgstr "代替処理済みセクター {count} 個"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sector pendiente de reasignar"
+msgstr "代替処理保留中のセクター {count} 個"
+
+#: nucleo/src/tools.rs:2977
+msgid "{count} sectores pendientes de reasignar"
+msgstr "代替処理保留中のセクター {count} 個"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} error de integridad de datos"
+msgstr "データ整合性エラー {count} 件"
+
+#: nucleo/src/tools.rs:2980
+msgid "{count} errores de integridad de datos"
+msgstr "データ整合性エラー {count} 件"
+
+#: nucleo/src/tools.rs:2983
+msgid "desgaste del {percent} %"
+msgstr "消耗度 {percent}%"
+
+#: nucleo/src/tools.rs:2986
+msgid "temperatura alta ({degrees} °C)"
+msgstr "高温（{degrees} °C）"
+
+#: nucleo/src/tools.rs:2989
+msgid "El disco avisa de un fallo. Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "ディスクが故障を警告しています。できるだけ早くデータをバックアップして、ディスクを交換してください。"
+
+#: nucleo/src/tools.rs:2990
+msgid "El disco avisa de un fallo ({concerns}). Haz una copia de seguridad de tus datos cuanto antes y sustitúyelo."
+msgstr "ディスクが故障を警告しています（{concerns}）。できるだけ早くデータをバックアップして、ディスクを交換してください。"
+
+#: nucleo/src/tools.rs:2991
+msgid "El disco funciona correctamente."
+msgstr "ディスクは正常に動作しています。"
+
+#: nucleo/src/tools.rs:2992
+msgid "El disco no indica su estado general, pero no se aprecian problemas."
+msgstr "ディスクは全体の状態を報告していませんが、問題は見当たりません。"
+
+#: nucleo/src/tools.rs:2993
+msgid "El disco funciona, pero conviene vigilarlo: {concerns}. Mantén una copia de seguridad al día."
+msgstr "ディスクは動作していますが、注意が必要です：{concerns}。バックアップを常に最新にしておいてください。"
+
+#: nucleo/src/usage.rs:542
+msgid "El análisis se ha interrumpido por un error interno. Vuelve a intentarlo."
+msgstr "内部エラーにより分析が中断されました。もう一度お試しください。"
+
+#: nucleo/src/usage.rs:561
+msgid "No se pudo iniciar el análisis porque el sistema no admite más tareas en este momento. Cierra algún programa y vuelve a intentarlo."
+msgstr "現在システムがこれ以上タスクを実行できないため、分析を開始できませんでした。プログラムをいくつか閉じて、もう一度お試しください。"
+
+#: nucleo/src/usage.rs:569
+msgid "La carpeta «{path}» no existe. Puede que se haya movido, borrado o que el disco ya no esté conectado."
+msgstr "フォルダー「{path}」は存在しません。移動または削除されたか、ディスクが接続されていない可能性があります。"
+
+#: nucleo/src/usage.rs:570
+msgid "No tienes permiso para leer «{path}». Elige otra carpeta."
+msgstr "「{path}」を読み取る権限がありません。別のフォルダーを選択してください。"
+
+#: nucleo/src/usage.rs:571
+msgid "«{path}» no es una carpeta."
+msgstr "「{path}」はフォルダーではありません。"
+
+#: nucleo/src/usage.rs:572
+msgid "No se pudo abrir «{path}»: hay un bucle de enlaces simbólicos que se apuntan entre sí. Elige la carpeta real."
+msgstr "「{path}」を開けませんでした：シンボリックリンクが互いを指してループしています。実際のフォルダーを選択してください。"
+
+#: nucleo/src/usage.rs:573
+msgid "No se pudo abrir «{path}»: la ruta o alguno de sus nombres es demasiado largo. Elige otra carpeta."
+msgstr "「{path}」を開けませんでした：パスまたはその中の名前が長すぎます。別のフォルダーを選択してください。"
+
+#: nucleo/src/usage.rs:574
+msgid "La ruta «{path}» no es válida. Elige otra carpeta."
+msgstr "パス「{path}」は無効です。別のフォルダーを選択してください。"
+
+#: nucleo/src/usage.rs:575
+msgid "Error de lectura del disco al abrir «{path}». El disco puede estar dañado: copia cuanto antes lo que necesites."
+msgstr "「{path}」を開くときにディスクの読み取りエラーが発生しました。ディスクが損傷している可能性があります。必要なものをできるだけ早くコピーしてください。"
+
+#: nucleo/src/usage.rs:577
+msgid "«{path}» ya no responde. Si es una carpeta de red o un disco externo, comprueba la conexión y vuelve a intentarlo."
+msgstr "「{path}」が応答しなくなりました。ネットワークフォルダーや外部ディスクの場合は、接続を確認して、もう一度お試しください。"
+
+#: nucleo/src/usage.rs:579
+msgid "El sistema no tiene recursos libres para leer «{path}» ahora mismo. Cierra algún programa y vuelve a intentarlo."
+msgstr "現在、システムに「{path}」を読み取るための空きリソースがありません。プログラムをいくつか閉じて、もう一度お試しください。"
+
+#: nucleo/src/usage.rs:580
+msgid "No se pudo leer «{path}» (código de error {code}). Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "「{path}」を読み取れませんでした（エラーコード {code}）。ディスクが接続されているか確認して、もう一度お試しください。"
+
+#: nucleo/src/usage.rs:581
+msgid "No se pudo leer «{path}». Comprueba que el disco sigue conectado y vuelve a intentarlo."
+msgstr "「{path}」を読み取れませんでした。ディスクが接続されているか確認して、もう一度お試しください。"

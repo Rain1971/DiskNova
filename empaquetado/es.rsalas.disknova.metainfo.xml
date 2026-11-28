@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>es.rsalas.disknova</id>
+  <name>DiskNova</name>
+  <summary>Disk utility with a glass look</summary>
+  <summary xml:lang="es">Utilidad de discos de cristal</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="es.rsalas"><name>Rafael Salas</name></developer>
+  <description>
+    <p>Partition, format, check and image your disks from a simple window.</p>
+    <p xml:lang="es">Crea y redimensiona particiones, formatea, comprueba discos, crea y restaura imágenes y analiza qué ocupa el espacio, desde una ventana sencilla.</p>
+  </description>
+  <launchable type="desktop-id">es.rsalas.disknova.desktop</launchable>
+  <url type="homepage">https://github.com/Rain1971/DiskNova</url>
+  <url type="bugtracker">https://github.com/Rain1971/DiskNova/issues</url>
+  <categories><category>System</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="2.0.0" date="2026-11-28"/></releases>
+</component>

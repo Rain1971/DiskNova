@@ -1,0 +1,30 @@
+[workspace]
+members = ["nucleo"]
+
+[package]
+name = "disknova"
+version = "2.0.0"
+edition = "2021"
+rust-version = "1.89"
+authors = ["Rafael Salas"]
+license = "MIT"
+description = "Utilidad de discos de cristal para Linux: particiones, formato, imágenes y diagnóstico"
+repository = "https://github.com/Rain1971/DiskNova"
+
+[[bin]]
+name = "disknova"
+path = "src/main.rs"
+
+[dependencies]
+nucleo = { package = "disknova-nucleo", path = "nucleo" }
+eframe = "0.29"
+egui = "0.29"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.15"
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
